@@ -15,6 +15,11 @@
   <title>Yörünge</title>
   <style>
     html, body { margin: 0; height: 100%; background: #030611; }
+    /* In the flow of the page: iOS cuts fixed content off at the short height. */
+    .standalone, .standalone body, .standalone #splash { height: var(--app-height) !important; }
+    .standalone body, .standalone #splash {
+      position: absolute !important; bottom: auto !important;
+    }
     /* Covers the app until it has drawn its first screens. */
     #splash {
       position: fixed; inset: 0; z-index: 1; background: #030611;
@@ -31,6 +36,29 @@
     <img class="icon" src="splash_icon.webp" alt="">
     <img class="branding" src="splash_branding.webp" alt="">
   </div>
+  <script>
+    // iOS tells an app opened from the home screen that the screen is shorter
+    // by the status bar, which leaves an empty strip at the bottom. Flutter
+    // takes its height from the root element, so that reports the whole screen.
+    if (navigator.standalone) {
+      const root = document.documentElement;
+      const reported = Object.getOwnPropertyDescriptor(Element.prototype, 'clientHeight').get;
+      const probe = document.body.appendChild(document.createElement('div'));
+      probe.style.cssText = 'display: none; padding-top: env(safe-area-inset-top)';
+      const wholeHeight = () => {
+        const height = reported.call(root);
+        const missing = screen.height - height;
+        const statusBar = parseFloat(getComputedStyle(probe).paddingTop);
+        const upright = innerWidth < height;
+        return upright && missing > 0 && Math.abs(missing - statusBar) <= 1 ? screen.height : height;
+      };
+      Object.defineProperty(root, 'clientHeight', { get: wholeHeight });
+      const fit = () => root.style.setProperty('--app-height', `${wholeHeight()}px`);
+      fit();
+      addEventListener('resize', fit);
+      root.classList.add('standalone');
+    }
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

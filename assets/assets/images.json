@@ -1400,13 +1400,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1582_PanS.jpg",
-      "modified": true,
-      "caption": [
-        589,
-        95,
-        671,
-        117
-      ]
+      "modified": true
     },
     "deep-ngc1647": {
       "file": "images/ngc1647.jpg",
@@ -1476,13 +1470,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1857_PanS.jpg",
-      "modified": true,
-      "caption": [
-        564,
-        118,
-        641,
-        139
-      ]
+      "modified": true
     },
     "deep-ngc1893": {
       "file": "images/ngc1893.jpg",
@@ -1902,8 +1890,7 @@
       "license": "Public domain",
       "licenseUrl": "",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_405_(2MASS).png",
-      "modified": true,
-      "drawnStars": 2
+      "modified": true
     },
     "deep-ngc4103": {
       "file": "images/ngc4103.jpg",
@@ -1933,13 +1920,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_4463_2MASS.jpg",
-      "modified": true,
-      "caption": [
-        544,
-        156,
-        628,
-        178
-      ]
+      "modified": true
     },
     "deep-ngc0457": {
       "file": "images/ngc0457.jpg",
@@ -2159,13 +2140,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6169_2MASS.jpg",
-      "modified": true,
-      "caption": [
-        529,
-        101,
-        632,
-        127
-      ]
+      "modified": true
     },
     "deep-ngc6200": {
       "file": "images/ngc6200.jpg",
@@ -2295,13 +2270,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6605_PanS.jpg",
-      "modified": true,
-      "caption": [
-        227,
-        41,
-        315,
-        71
-      ]
+      "modified": true
     },
     "deep-ngc0663": {
       "file": "images/ngc0663.jpg",
@@ -2601,13 +2570,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_744_PanS.jpg",
-      "modified": true,
-      "caption": [
-        539,
-        161,
-        621,
-        184
-      ]
+      "modified": true
     },
     "deep-ngc7510": {
       "file": "images/ngc7510.jpg",
@@ -2937,13 +2900,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2520_DSS.jpg",
-      "modified": true,
-      "caption": [
-        501,
-        126,
-        611,
-        187
-      ]
+      "modified": true
     },
     "deep-ic1287": {
       "file": "images/ic1287.jpg",
@@ -2963,13 +2920,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1778_DSS.jpg",
-      "modified": true,
-      "caption": [
-        466,
-        220,
-        548,
-        242
-      ]
+      "modified": true
     },
     "deep-ngc2251": {
       "file": "images/ngc2251.jpg",
@@ -2979,13 +2930,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2251.jpg",
-      "modified": true,
-      "caption": [
-        436,
-        225,
-        537,
-        250
-      ]
+      "modified": true
     },
     "deep-ngc2252": {
       "file": "images/ngc2252.jpg",
@@ -2995,13 +2940,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2252.jpg",
-      "modified": true,
-      "caption": [
-        416,
-        240,
-        514,
-        265
-      ]
+      "modified": true
     },
     "deep-ngc2286": {
       "file": "images/ngc2286.jpg",
@@ -3011,13 +2950,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2286.jpg",
-      "modified": true,
-      "caption": [
-        482,
-        146,
-        594,
-        172
-      ]
+      "modified": true
     },
     "deep-ngc2335": {
       "file": "images/ngc2335.jpg",
@@ -3027,13 +2960,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2335_DSS.jpg",
-      "modified": true,
-      "caption": [
-        482,
-        191,
-        578,
-        215
-      ]
+      "modified": true
     },
     "deep-ngc2345": {
       "file": "images/ngc2345.jpg",
@@ -3043,13 +2970,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2345_DSS.jpg",
-      "modified": true,
-      "caption": [
-        428,
-        161,
-        524,
-        185
-      ]
+      "modified": true
     },
     "deep-ngc2414": {
       "file": "images/ngc2414.jpg",
@@ -3059,13 +2980,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2414_DSS.jpg",
-      "modified": true,
-      "caption": [
-        518,
-        176,
-        615,
-        210
-      ]
+      "modified": true
     },
     "deep-ngc2482": {
       "file": "images/ngc2482.jpg",
@@ -3075,13 +2990,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2482_DSS.jpg",
-      "modified": true,
-      "caption": [
-        472,
-        142,
-        571,
-        167
-      ]
+      "modified": true
     },
     "deep-ngc2483": {
       "file": "images/ngc2483.jpg",
@@ -3091,13 +3000,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2483_DSS.jpg",
-      "modified": true,
-      "caption": [
-        428,
-        138,
-        528,
-        162
-      ]
+      "modified": true
     },
     "deep-ngc2489": {
       "file": "images/ngc2489.jpg",
@@ -3107,13 +3010,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2489_DSS.jpg",
-      "modified": true,
-      "caption": [
-        455,
-        148,
-        555,
-        173
-      ]
+      "modified": true
     },
     "deep-ngc2645": {
       "file": "images/ngc2645.jpg",
@@ -3123,13 +3020,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2645_DSS.jpg",
-      "modified": true,
-      "caption": [
-        506,
-        223,
-        585,
-        244
-      ]
+      "modified": true
     },
     "deep-ngc2669": {
       "file": "images/ngc2669.jpg",
@@ -3139,13 +3030,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2669_DSS.jpg",
-      "modified": true,
-      "caption": [
-        507,
-        230,
-        593,
-        253
-      ]
+      "modified": true
     },
     "deep-ngc2670": {
       "file": "images/ngc2670.jpg",
@@ -3155,13 +3040,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2670_DSS.jpg",
-      "modified": true,
-      "caption": [
-        521,
-        227,
-        608,
-        249
-      ]
+      "modified": true
     },
     "deep-ngc2910": {
       "file": "images/ngc2910.jpg",
@@ -3171,13 +3050,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2910_DSS.jpg",
-      "modified": true,
-      "caption": [
-        547,
-        192,
-        623,
-        221
-      ]
+      "modified": true
     },
     "deep-ngc3330": {
       "file": "images/ngc3330.jpg",
@@ -3187,8 +3060,7 @@
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_3330_DSS_Positioin.jpg",
-      "modified": true,
-      "drawnStars": 170
+      "modified": true
     },
     "deep-ngc3519": {
       "file": "images/ngc3519.jpg",
@@ -3198,13 +3070,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_3519_DSS.jpg",
-      "modified": true,
-      "caption": [
-        475,
-        262,
-        546,
-        283
-      ]
+      "modified": true
     },
     "deep-ngc6235": {
       "file": "images/ngc6235.jpg",
@@ -3214,13 +3080,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6235_SDSS2.jpg",
-      "modified": true,
-      "caption": [
-        624,
-        93,
-        724,
-        121
-      ]
+      "modified": true
     },
     "deep-ngc6259": {
       "file": "images/ngc6259.jpg",
@@ -3230,8 +3090,7 @@
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6250_59_DSS_Position.png",
-      "modified": true,
-      "drawnStars": 170
+      "modified": true
     },
     "deep-ngc6546": {
       "file": "images/ngc6546.jpg",
@@ -3241,13 +3100,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6546_PanS.jpg",
-      "modified": true,
-      "caption": [
-        567,
-        89,
-        658,
-        115
-      ]
+      "modified": true
     },
     "deep-ngc6647": {
       "file": "images/ngc6647.jpg",
@@ -3257,13 +3110,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6647_PanS.jpg",
-      "modified": true,
-      "caption": [
-        586,
-        70,
-        683,
-        94
-      ]
+      "modified": true
     },
     "deep-ngc6716": {
       "file": "images/ngc6716.jpg",
@@ -3283,13 +3130,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6883_2MASS.jpg",
-      "modified": true,
-      "caption": [
-        562,
-        101,
-        647,
-        123
-      ]
+      "modified": true
     },
     "deep-ngc7039": {
       "file": "images/ngc7039.jpg",
@@ -3299,13 +3140,7 @@
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7039_PanS.jpg",
-      "modified": true,
-      "caption": [
-        586,
-        134,
-        675,
-        165
-      ]
+      "modified": true
     },
     "deep-ngc7234": {
       "file": "images/ngc7234.jpg",
@@ -3315,13 +3150,7 @@
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7234_35_SDDS2.jpg",
-      "modified": true,
-      "caption": [
-        434,
-        247,
-        596,
-        293
-      ]
+      "modified": true
     },
     "deep-ngc2396": {
       "file": "images/ngc2396.jpg",
@@ -3331,13 +3160,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2396_DSS.png",
-      "modified": true,
-      "caption": [
-        503,
-        142,
-        614,
-        172
-      ]
+      "modified": true
     },
     "deep-ngc2533": {
       "file": "images/ngc2533.jpg",
@@ -3347,13 +3170,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2533_DSS.jpg",
-      "modified": true,
-      "caption": [
-        496,
-        243,
-        600,
-        269
-      ]
+      "modified": true
     },
     "deep-ngc6374": {
       "file": "images/ngc6374.jpg",

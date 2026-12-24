@@ -16,26 +16,11 @@
   <style>
     html, body { margin: 0; height: 100%; background: #030611; }
     /* In the flow of the page: iOS cuts fixed content off at the short height. */
-    .standalone, .standalone body, .standalone #splash { height: var(--app-height) !important; }
-    .standalone body, .standalone #splash {
-      position: absolute !important; bottom: auto !important;
-    }
-    /* Covers the app until it has drawn its first screens. */
-    #splash {
-      position: fixed; inset: 0; z-index: 1; background: #030611;
-      transition: opacity .3s;
-    }
-    #splash.done { opacity: 0; pointer-events: none; }
-    #splash img { position: absolute; left: 50%; transform: translate(-50%, -50%); }
-    #splash .icon { top: 50%; width: 162px; height: 164px; }
-    #splash .branding { bottom: 48px; width: 200px; height: 80px; transform: translateX(-50%); }
+    .standalone, .standalone body { height: var(--app-height) !important; }
+    .standalone body { position: absolute !important; bottom: auto !important; }
   </style>
 </head>
 <body>
-  <div id="splash">
-    <img class="icon" src="splash_icon.webp" alt="">
-    <img class="branding" src="splash_branding.webp" alt="">
-  </div>
   <script>
     // iOS tells an app opened from the home screen that the screen is shorter
     // by the status bar, which leaves an empty strip at the bottom. Flutter

@@ -1,0 +1,242 @@
+{
+  "events": [
+    {
+      "id": "geminids-2026",
+      "title": "Geminid meteor yağmuru",
+      "start": "2026-12-14T02:00:00Z",
+      "end": "2026-12-14T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 7.47,
+        "dec": 32.3
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Saatte 100'e yakın meteor verebilen yılın en güçlü yağmurlarından biri. Işıklardan uzak, açık bir gökyüzünde İkizler yönüne bak.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "quadrantids-2027",
+      "title": "Quadrantid meteor yağmuru",
+      "start": "2027-01-03T20:00:00Z",
+      "end": "2027-01-04T02:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 15.3,
+        "dec": 49.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Kısa ve keskin bir pik yapan kış meteor yağmuru. Gece yarısına doğru kuzeydoğuya bak.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "penumbral-lunar-eclipse-2027",
+      "title": "Yarı gölgeli Ay tutulması",
+      "start": "2027-02-20T21:00:00Z",
+      "end": "2027-02-21T01:00:00Z",
+      "target": {
+        "kind": "body",
+        "body": "moon"
+      },
+      "minAltitude": 5,
+      "maxSunAltitude": -6,
+      "kind": "eclipse",
+      "description": "Ay, Dünya'nın yarı gölgesinden geçecek. Daha yumuşak bir kararma yaratır; sabırlı bir gözlemle fark edilir.",
+      "source": "NASA GSFC Eclipse Catalog"
+    },
+    {
+      "id": "lyrids-2027",
+      "title": "Lyrid meteor yağmuru",
+      "start": "2027-04-22T22:00:00Z",
+      "end": "2027-04-23T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 18.1,
+        "dec": 34.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Hızlı ve parlak meteorlarıyla bilinen ilkbahar yağmuru. Gece yarısından sonra Lyra yönüne bak.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "eta-aquariids-2027",
+      "title": "Eta Aquariid meteor yağmuru",
+      "start": "2027-05-06T02:00:00Z",
+      "end": "2027-05-06T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 22.5,
+        "dec": -1.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Halley Kuyruklu Yıldızı'nın tozundan gelen hızlı meteorlar. Sabaha karşı doğu ufkuna bak.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "delta-aquariids-2027",
+      "title": "Delta Aquariid meteor yağmuru",
+      "start": "2027-07-30T01:00:00Z",
+      "end": "2027-07-30T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 22.67,
+        "dec": -16.4
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Temmuz sonunda geniş bir zaman aralığına yayılan, düşük yoğunluklu bir yağmur. Gece yarısından sonra güney ufkunu tara.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "solar-eclipse-2027",
+      "title": "Güneş tutulması (kısmi)",
+      "start": "2027-08-02T10:00:00Z",
+      "end": "2027-08-02T12:00:00Z",
+      "target": {
+        "kind": "body",
+        "body": "sun"
+      },
+      "minAltitude": 10,
+      "maxSunAltitude": 90,
+      "kind": "eclipse",
+      "description": "Türkiye'den kısmi olarak izlenebilecek güneş tutulması. Güneş'e asla doğrudan bakma; sertifikalı filtre kullan.",
+      "source": "NASA GSFC Eclipse Catalog"
+    },
+    {
+      "id": "perseids-2027",
+      "title": "Perseid meteor yağmuru",
+      "start": "2027-08-12T22:00:00Z",
+      "end": "2027-08-13T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.1,
+        "dec": 58.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Yazın en sevilen meteor yağmuru. Karanlık bir yerde gece boyunca saatte onlarca meteor görebilirsin.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "draconids-2027",
+      "title": "Draconid meteor yağmuru",
+      "start": "2027-10-08T18:00:00Z",
+      "end": "2027-10-08T22:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 17.47,
+        "dec": 54.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Akşam saatlerinde kuzeybatıya bakan kısa ve değişken bir pik. Bazı yıllarda sürpriz patlamalar yapabilir.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "orionids-2027",
+      "title": "Orionid meteor yağmuru",
+      "start": "2027-10-21T20:00:00Z",
+      "end": "2027-10-22T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 6.35,
+        "dec": 15.5
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Halley Kuyruklu Yıldızı'nın tozundan gelen meteorlar. Gece yarısından sonra Orion yönüne bak.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "southern-taurids-2027",
+      "title": "Güney Taurid meteor yağmuru",
+      "start": "2027-11-05T00:00:00Z",
+      "end": "2027-11-05T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.53,
+        "dec": 13.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Yavaş ve parlak meteorlarıyla bilinen Taurid akımının güney kolu; gece yarısı civarında doğuda yükselir.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "northern-taurids-2027",
+      "title": "Kuzey Taurid meteor yağmuru",
+      "start": "2027-11-12T00:00:00Z",
+      "end": "2027-11-12T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.87,
+        "dec": 22.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Güney Tauridleriyle aynı dönemde görülen yavaş, parlak meteorlar; gece yarısından sonra doğu-güneydoğu.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "leonids-2027",
+      "title": "Leonid meteor yağmuru",
+      "start": "2027-11-17T23:00:00Z",
+      "end": "2027-11-18T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 10.2,
+        "dec": 21.6
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Aslan Takımyıldızı'ndan saçılan hızlı meteorlar. Gece yarısından sonra doğuya doğru bak.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "geminids-2027",
+      "title": "Geminid meteor yağmuru",
+      "start": "2027-12-14T02:00:00Z",
+      "end": "2027-12-14T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 7.47,
+        "dec": 32.3
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Yılın en güçlü meteor yağmurlarından biri. İkizler yönüne, ışıklardan uzak bir noktadan bak.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "ursids-2027",
+      "title": "Ursid meteor yağmuru",
+      "start": "2027-12-22T00:00:00Z",
+      "end": "2027-12-22T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 14.47,
+        "dec": 75.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Kuzey gökyüzünde, Büyük Ayı civarında küçük ama net bir kış yağmuru. Gece boyunca kuzeye bak.",
+      "source": "IMO Meteor Shower Calendar"
+    }
+  ]
+}

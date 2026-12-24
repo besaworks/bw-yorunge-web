@@ -1,0 +1,242 @@
+{
+  "events": [
+    {
+      "id": "geminids-2026",
+      "title": "Lluvia de meteoros Gemínidas",
+      "start": "2026-12-14T02:00:00Z",
+      "end": "2026-12-14T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 7.47,
+        "dec": 32.3
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Una de las lluvias más intensas del año, con hasta 100 meteoros por hora. Mira hacia Géminis desde un lugar oscuro.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "quadrantids-2027",
+      "title": "Lluvia de meteoros Cuadrántidas",
+      "start": "2027-01-03T20:00:00Z",
+      "end": "2027-01-04T02:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 15.3,
+        "dec": 49.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Una lluvia invernal con un pico breve e intenso. Mira hacia el noreste alrededor de medianoche.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "penumbral-lunar-eclipse-2027",
+      "title": "Eclipse penumbral de Luna",
+      "start": "2027-02-20T21:00:00Z",
+      "end": "2027-02-21T01:00:00Z",
+      "target": {
+        "kind": "body",
+        "body": "moon"
+      },
+      "minAltitude": 5,
+      "maxSunAltitude": -6,
+      "kind": "eclipse",
+      "description": "La Luna pasa por la penumbra terrestre. El oscurecimiento es sutil; observa con paciencia.",
+      "source": "NASA GSFC Eclipse Catalog"
+    },
+    {
+      "id": "lyrids-2027",
+      "title": "Lluvia de meteoros Líridas",
+      "start": "2027-04-22T22:00:00Z",
+      "end": "2027-04-23T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 18.1,
+        "dec": 34.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Una lluvia de primavera conocida por sus meteoros rápidos y brillantes. Mira hacia Lira después de medianoche.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "eta-aquariids-2027",
+      "title": "Lluvia de meteoros Eta Acuáridas",
+      "start": "2027-05-06T02:00:00Z",
+      "end": "2027-05-06T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 22.5,
+        "dec": -1.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteoros rápidos del polvo del cometa Halley. Mira hacia el horizonte este antes del amanecer.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "delta-aquariids-2027",
+      "title": "Lluvia de meteoros Delta Acuáridas",
+      "start": "2027-07-30T01:00:00Z",
+      "end": "2027-07-30T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 22.67,
+        "dec": -16.4
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Una lluvia de baja intensidad repartida a finales de julio. Explora el horizonte sur después de medianoche.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "solar-eclipse-2027",
+      "title": "Eclipse solar parcial",
+      "start": "2027-08-02T10:00:00Z",
+      "end": "2027-08-02T12:00:00Z",
+      "target": {
+        "kind": "body",
+        "body": "sun"
+      },
+      "minAltitude": 10,
+      "maxSunAltitude": 90,
+      "kind": "eclipse",
+      "description": "Un eclipse solar parcial visible desde Turquía. Nunca mires directamente al Sol; usa un filtro certificado.",
+      "source": "NASA GSFC Eclipse Catalog"
+    },
+    {
+      "id": "perseids-2027",
+      "title": "Lluvia de meteoros Perseidas",
+      "start": "2027-08-12T22:00:00Z",
+      "end": "2027-08-13T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.1,
+        "dec": 58.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "La lluvia de verano más popular. Desde un lugar oscuro se ven decenas de meteoros por hora.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "draconids-2027",
+      "title": "Lluvia de meteoros Dracónidas",
+      "start": "2027-10-08T18:00:00Z",
+      "end": "2027-10-08T22:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 17.47,
+        "dec": 54.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Un pico breve y variable por la tarde hacia el noroeste. Algunos años traen sorpresas.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "orionids-2027",
+      "title": "Lluvia de meteoros Oriónidas",
+      "start": "2027-10-21T20:00:00Z",
+      "end": "2027-10-22T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 6.35,
+        "dec": 15.5
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteoros del polvo del cometa Halley. Mira hacia Orión después de medianoche.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "southern-taurids-2027",
+      "title": "Táuridas del Sur",
+      "start": "2027-11-05T00:00:00Z",
+      "end": "2027-11-05T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.53,
+        "dec": 13.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteoros lentos y brillantes de la rama sur de las Táuridas; salen por el este hacia medianoche.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "northern-taurids-2027",
+      "title": "Táuridas del Norte",
+      "start": "2027-11-12T00:00:00Z",
+      "end": "2027-11-12T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.87,
+        "dec": 22.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteoros lentos y brillantes al mismo tiempo que las Táuridas del Sur; mira al este-sureste después de medianoche.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "leonids-2027",
+      "title": "Lluvia de meteoros Leónidas",
+      "start": "2027-11-17T23:00:00Z",
+      "end": "2027-11-18T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 10.2,
+        "dec": 21.6
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteoros rápidos que irradian desde Leo. Mira al este después de medianoche.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "geminids-2027",
+      "title": "Lluvia de meteoros Gemínidas",
+      "start": "2027-12-14T02:00:00Z",
+      "end": "2027-12-14T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 7.47,
+        "dec": 32.3
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Una de las lluvias más intensas del año. Mira hacia Géminis desde un lugar oscuro.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "ursids-2027",
+      "title": "Lluvia de meteoros Úrsidas",
+      "start": "2027-12-22T00:00:00Z",
+      "end": "2027-12-22T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 14.47,
+        "dec": 75.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Una pequeña y nítida lluvia invernal alrededor de la Osa Mayor. Mira al norte durante la noche.",
+      "source": "IMO Meteor Shower Calendar"
+    }
+  ]
+}

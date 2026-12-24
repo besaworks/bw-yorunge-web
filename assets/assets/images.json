@@ -1,0 +1,3379 @@
+{
+  "source": "Wikipedia/Wikimedia Commons lead images; public domain, CC0, CC BY or CC BY-SA",
+  "images": {
+    "body-sun": {
+      "file": "images/sun.jpg",
+      "label": "Güneş",
+      "kind": "solar",
+      "credit": "NASA/SDO (AIA)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+      "modified": true
+    },
+    "body-moon": {
+      "file": "images/moon.jpg",
+      "label": "Ay",
+      "kind": "solar",
+      "credit": "Gregory H. Revera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "modified": true
+    },
+    "body-mercury": {
+      "file": "images/mercury.jpg",
+      "label": "Merkür",
+      "kind": "solar",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+      "modified": true
+    },
+    "body-venus": {
+      "file": "images/venus.jpg",
+      "label": "Venüs",
+      "kind": "solar",
+      "credit": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+      "modified": true
+    },
+    "body-mars": {
+      "file": "images/mars.jpg",
+      "label": "Mars",
+      "kind": "solar",
+      "credit": "Kevin Gill from Los Angeles, CA, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+      "modified": true
+    },
+    "body-jupiter": {
+      "file": "images/jupiter.jpg",
+      "label": "Jüpiter",
+      "kind": "solar",
+      "credit": "NASA/STSCI (S.T.A.R.S)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+      "modified": true
+    },
+    "body-saturn": {
+      "file": "images/saturn.jpg",
+      "label": "Satürn",
+      "kind": "solar",
+      "credit": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+      "modified": true
+    },
+    "body-uranus": {
+      "file": "images/uranus.jpg",
+      "label": "Uranüs",
+      "kind": "solar",
+      "credit": "Ardenau4",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png",
+      "modified": true
+    },
+    "body-neptune": {
+      "file": "images/neptune.jpg",
+      "label": "Neptün",
+      "kind": "solar",
+      "credit": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+      "modified": true
+    },
+    "deep-m1": {
+      "file": "images/m1.jpg",
+      "label": "M1",
+      "kind": "messier",
+      "credit": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+      "modified": true
+    },
+    "deep-m2": {
+      "file": "images/m2.jpg",
+      "label": "M2",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, G. Piotto et al.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier2_-_HST_-_Potw1913a.jpg",
+      "modified": true
+    },
+    "deep-m3": {
+      "file": "images/m3.jpg",
+      "label": "M3",
+      "kind": "messier",
+      "credit": "NASA, ESA, and A. Sarajedini (Florida Atlantic University); Processing: Gladys Kober (NASA/Catholic University of America)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Hubble_Spots_Star-Spangled_Cosmic_Scene_(M3).jpg",
+      "modified": true
+    },
+    "deep-m4": {
+      "file": "images/m4.jpg",
+      "label": "M4",
+      "kind": "messier",
+      "credit": "ESO Imaging Survey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Globular_star_cluster_Messier_4.jpg",
+      "modified": true
+    },
+    "deep-m5": {
+      "file": "images/m5.jpg",
+      "label": "M5",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M5-Messier-5.png",
+      "modified": true
+    },
+    "deep-m6": {
+      "file": "images/m6.jpg",
+      "label": "M6",
+      "kind": "messier",
+      "credit": "Giuseppe Donatiello from Oria (Brindisi), Italy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_6_-_The_Butterfly_Cluster.jpg",
+      "modified": true
+    },
+    "deep-m7": {
+      "file": "images/m7.jpg",
+      "label": "M7",
+      "kind": "messier",
+      "credit": "ESO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_star_cluster_Messier_7.jpg",
+      "modified": true
+    },
+    "deep-m8": {
+      "file": "images/m8.jpg",
+      "label": "M8",
+      "kind": "messier",
+      "credit": "ESO/VPHAS+ team",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VST_images_the_Lagoon_Nebula.jpg",
+      "modified": true
+    },
+    "deep-m9": {
+      "file": "images/m9.jpg",
+      "label": "M9",
+      "kind": "messier",
+      "credit": "NASA & ESA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Globular_cluster_Messier_9_(captured_by_the_Hubble_Space_Telescope).tif",
+      "modified": true
+    },
+    "deep-m10": {
+      "file": "images/m10.jpg",
+      "label": "M10",
+      "kind": "messier",
+      "credit": "Manfred Höcherl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M10_H%C3%B6cherl.jpg",
+      "modified": true
+    },
+    "deep-m11": {
+      "file": "images/m11.jpg",
+      "label": "M11",
+      "kind": "messier",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eso1430a.jpg",
+      "modified": true
+    },
+    "deep-m12": {
+      "file": "images/m12.jpg",
+      "label": "M12",
+      "kind": "messier",
+      "credit": "Adam Block",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M12_Adam_Block.jpg",
+      "modified": true
+    },
+    "deep-m13": {
+      "file": "images/m13.jpg",
+      "label": "M13",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M13-Globular-Cluster.png",
+      "modified": true
+    },
+    "deep-m14": {
+      "file": "images/m14.jpg",
+      "label": "M14",
+      "kind": "messier",
+      "credit": "NOIRLAB / NSF / AURA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_14.jpg",
+      "modified": true
+    },
+    "deep-m15": {
+      "file": "images/m15.jpg",
+      "label": "M15",
+      "kind": "messier",
+      "credit": "Ngc1535",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M15_Globular_Cluster_from_the_Mount_Lemmon_SkyCenter_Schulman_Telescope_courtesy_Adam_Block.jpg",
+      "modified": true
+    },
+    "deep-m16": {
+      "file": "images/m16.jpg",
+      "label": "M16",
+      "kind": "messier",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eagle_Nebula_from_ESO.jpg",
+      "modified": true
+    },
+    "deep-m17": {
+      "file": "images/m17.jpg",
+      "label": "M17",
+      "kind": "messier",
+      "credit": "ESO/INAF-VST/OmegaCAM. Acknowledgement: OmegaCen/Astro-WISE/Kapteyn Institute",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VST_image_of_the_spectacular_star-forming_region_Messier_17_(Omega_Nebula).jpg",
+      "modified": true
+    },
+    "deep-m18": {
+      "file": "images/m18.jpg",
+      "label": "M18",
+      "kind": "messier",
+      "credit": "Fabian Rodriguez Frustaglia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_18.jpg",
+      "modified": true
+    },
+    "deep-m19": {
+      "file": "images/m19.jpg",
+      "label": "M19",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M19-Cluster.png",
+      "modified": true
+    },
+    "deep-m20": {
+      "file": "images/m20.jpg",
+      "label": "M20",
+      "kind": "messier",
+      "credit": "RubinObs/NOIRLab/SLAC/NSF/DOE/AURA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trifid_Nebula_(noirlab2521ah).jpg",
+      "modified": true
+    },
+    "deep-m21": {
+      "file": "images/m21.jpg",
+      "label": "M21",
+      "kind": "messier",
+      "credit": "RubinObs/NOIRLab/SLAC/NSF/DOE/AURA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trifid_and_Lagoon_Nebulae_Excerpt-_Messier_21_(noirlab2521ag).jpg",
+      "modified": true
+    },
+    "deep-m22": {
+      "file": "images/m22.jpg",
+      "label": "M22",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_crammed_centre_of_Messier_22.jpg",
+      "modified": true
+    },
+    "deep-m23": {
+      "file": "images/m23.jpg",
+      "label": "M23",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M23_Open_Star_Cluster.png",
+      "modified": true
+    },
+    "deep-m25": {
+      "file": "images/m25.jpg",
+      "label": "M25",
+      "kind": "messier",
+      "credit": "Starhopper",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M025.jpg",
+      "modified": true
+    },
+    "deep-m26": {
+      "file": "images/m26.jpg",
+      "label": "M26",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_26_Cluster.png",
+      "modified": true
+    },
+    "deep-m27": {
+      "file": "images/m27.jpg",
+      "label": "M27",
+      "kind": "messier",
+      "credit": "REU program/NOIRLab/NSF/AURA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M27_-_Noao-m27.jpg",
+      "modified": true
+    },
+    "deep-m28": {
+      "file": "images/m28.jpg",
+      "label": "M28",
+      "kind": "messier",
+      "credit": "NASA, ESA, STScI, R. Buonanno (Universita di Roma Tor Vergata), K. Gebhardt (University of Texas at Austin), J. Grindlay (Harvard University), and F. Ferraro (Universita di Bologna)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M28_-_HST-U-V-IR.jpg",
+      "modified": true
+    },
+    "deep-m29": {
+      "file": "images/m29.jpg",
+      "label": "M29",
+      "kind": "messier",
+      "credit": "Veryoldphotons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_29.jpg",
+      "modified": true
+    },
+    "deep-m30": {
+      "file": "images/m30.jpg",
+      "label": "M30",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, M. Libralato, G. Piotto, A. Sarajedini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lessons_from_a_stellar_instructor_(potm2610a).jpg",
+      "modified": true
+    },
+    "deep-m31": {
+      "file": "images/m31.jpg",
+      "label": "M31",
+      "kind": "messier",
+      "credit": "Lviatour",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg",
+      "modified": true
+    },
+    "deep-m32": {
+      "file": "images/m32.jpg",
+      "label": "M32",
+      "kind": "messier",
+      "credit": "Fabrizio Francione",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M32_Francione_inverted.jpg",
+      "modified": true
+    },
+    "deep-m33": {
+      "file": "images/m33.jpg",
+      "label": "M33",
+      "kind": "messier",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VST_snaps_a_very_detailed_view_of_the_Triangulum_Galaxy.jpg",
+      "modified": true
+    },
+    "deep-m34": {
+      "file": "images/m34.jpg",
+      "label": "M34",
+      "kind": "messier",
+      "credit": "Jim Mazur",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M34_Mazur.jpg",
+      "modified": true
+    },
+    "deep-m35": {
+      "file": "images/m35.jpg",
+      "label": "M35",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M35_and_NGC_2158.png",
+      "modified": true
+    },
+    "deep-m36": {
+      "file": "images/m36.jpg",
+      "label": "M36",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M36-pinwheel-cluster.png",
+      "modified": true
+    },
+    "deep-m37": {
+      "file": "images/m37.jpg",
+      "label": "M37",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M37_Star_Cluster.png",
+      "modified": true
+    },
+    "deep-m38": {
+      "file": "images/m38.jpg",
+      "label": "M38",
+      "kind": "messier",
+      "credit": "gjdonatiello",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_410_-_IC_417_-_NGC_1912_in_Auriga.jpg",
+      "modified": true
+    },
+    "deep-m39": {
+      "file": "images/m39.jpg",
+      "label": "M39",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M39-Star-Cluster.png",
+      "modified": true
+    },
+    "deep-m41": {
+      "file": "images/m41.jpg",
+      "label": "M41",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M41-Open-Cluster-of-Stars.png",
+      "modified": true
+    },
+    "deep-m42": {
+      "file": "images/m42.jpg",
+      "label": "M42",
+      "kind": "messier",
+      "credit": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+      "modified": true
+    },
+    "deep-m43": {
+      "file": "images/m43.jpg",
+      "label": "M43",
+      "kind": "messier",
+      "credit": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M43_HST.jpg",
+      "modified": true
+    },
+    "deep-m44": {
+      "file": "images/m44.jpg",
+      "label": "M44",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M44-Star-Cluster.png",
+      "modified": true
+    },
+    "deep-m46": {
+      "file": "images/m46.jpg",
+      "label": "M46",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M46-star-cluster.png",
+      "modified": true
+    },
+    "deep-m47": {
+      "file": "images/m47.jpg",
+      "label": "M47",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M47-Star-Cluster.png",
+      "modified": true
+    },
+    "deep-m48": {
+      "file": "images/m48.jpg",
+      "label": "M48",
+      "kind": "messier",
+      "credit": "Jim Mazur",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M48_Mazur.jpg",
+      "modified": true
+    },
+    "deep-m49": {
+      "file": "images/m49.jpg",
+      "label": "M49",
+      "kind": "messier",
+      "credit": "RubinObs/NOIRLab/SLAC/NSF/DOE/AURA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_49-Rubin_Observatory.png",
+      "modified": true
+    },
+    "deep-m50": {
+      "file": "images/m50.jpg",
+      "label": "M50",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M50_Open_Star_Cluster.png",
+      "modified": true
+    },
+    "deep-m51": {
+      "file": "images/m51.jpg",
+      "label": "M51",
+      "kind": "messier",
+      "credit": "NASA and European Space Agency",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg",
+      "modified": true
+    },
+    "deep-m52": {
+      "file": "images/m52.jpg",
+      "label": "M52",
+      "kind": "messier",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M52atlas.jpg",
+      "modified": true
+    },
+    "deep-m53": {
+      "file": "images/m53.jpg",
+      "label": "M53",
+      "kind": "messier",
+      "credit": "Sloan Digital Sky Survey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier53_-_SDSS_DR14_(panorama).jpg",
+      "modified": true
+    },
+    "deep-m54": {
+      "file": "images/m54.jpg",
+      "label": "M54",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_54_HST.jpg",
+      "modified": true
+    },
+    "deep-m55": {
+      "file": "images/m55.jpg",
+      "label": "M55",
+      "kind": "messier",
+      "credit": "ESO/J. Emerson/VISTA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_55_VISTA.jpg",
+      "modified": true
+    },
+    "deep-m56": {
+      "file": "images/m56.jpg",
+      "label": "M56",
+      "kind": "messier",
+      "credit": "NASA, STScI, WikiSky",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_56_Hubble_WikiSky.jpg",
+      "modified": true
+    },
+    "deep-m57": {
+      "file": "images/m57.jpg",
+      "label": "M57",
+      "kind": "messier",
+      "credit": "ESA/Webb, NASA, CSA, M. Barlow, N. Cox, R. Wesson",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Webb_captures_detailed_beauty_of_Ring_Nebula_(NIRCam_image)_(weic2320b).jpg",
+      "modified": true
+    },
+    "deep-m58": {
+      "file": "images/m58.jpg",
+      "label": "M58",
+      "kind": "messier",
+      "credit": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+      "license": "CC BY-SA 3.0 us",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M58s_(visible).jpg",
+      "modified": true
+    },
+    "deep-m59": {
+      "file": "images/m59.jpg",
+      "label": "M59",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, L. Ho et al.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier59_-_HST_-_Potw1921a.jpg",
+      "modified": true
+    },
+    "deep-m60": {
+      "file": "images/m60.jpg",
+      "label": "M60",
+      "kind": "messier",
+      "credit": "NASA, ESA",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arp116_Hubble.jpg",
+      "modified": true
+    },
+    "deep-m61": {
+      "file": "images/m61.jpg",
+      "label": "M61",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA Acknowledgement: Det58",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_hungry_starburst_galaxy.jpg",
+      "modified": true
+    },
+    "deep-m62": {
+      "file": "images/m62.jpg",
+      "label": "M62",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, S. Anderson et al.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier62_-_HST_-_Potw1915a.jpg",
+      "modified": true
+    },
+    "deep-m63": {
+      "file": "images/m63.jpg",
+      "label": "M63",
+      "kind": "messier",
+      "credit": "NASA/ESA - The Hubble Legacy Archive (HLA): Space Telescope Science Institute (STScI), the Space Telescope European Coordinating Facility (ST-ECF), and the Canadian Astronomy Data Centre (CADC) - zoranknez (Aladin software)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M63_(NGC_5055).jpg",
+      "modified": true
+    },
+    "deep-m64": {
+      "file": "images/m64.jpg",
+      "label": "M64",
+      "kind": "messier",
+      "credit": "Judy Schmidt from USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_4826_-_HST.png",
+      "modified": true
+    },
+    "deep-m65": {
+      "file": "images/m65.jpg",
+      "label": "M65",
+      "kind": "messier",
+      "credit": "NOIRLab/ NSF /AURA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M65,_NGC_3623_(noao-m65).jpg",
+      "modified": true
+    },
+    "deep-m66": {
+      "file": "images/m66.jpg",
+      "label": "M66",
+      "kind": "messier",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phot-33c-03-fullres.jpg",
+      "modified": true
+    },
+    "deep-m67": {
+      "file": "images/m67.jpg",
+      "label": "M67",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M67-Star-Cluster.png",
+      "modified": true
+    },
+    "deep-m68": {
+      "file": "images/m68.jpg",
+      "label": "M68",
+      "kind": "messier",
+      "credit": "NASA, STScI, WikiSky",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_68_Hubble_WikiSky.jpg",
+      "modified": true
+    },
+    "deep-m69": {
+      "file": "images/m69.jpg",
+      "label": "M69",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cosmic_riches.jpg",
+      "modified": true
+    },
+    "deep-m70": {
+      "file": "images/m70.jpg",
+      "label": "M70",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier70-HST-Potw1215a.jpg",
+      "modified": true
+    },
+    "deep-m71": {
+      "file": "images/m71.jpg",
+      "label": "M71",
+      "kind": "messier",
+      "credit": "ESA/Hubble and NASA",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_71,_an_Unusual_Globular_Cluster.jpg",
+      "modified": true
+    },
+    "deep-m72": {
+      "file": "images/m72.jpg",
+      "label": "M72",
+      "kind": "messier",
+      "credit": "NASA, STScI, WikiSky",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M72_Hubble_WikiSky.jpg",
+      "modified": true
+    },
+    "deep-m73": {
+      "file": "images/m73.jpg",
+      "label": "M73",
+      "kind": "messier",
+      "credit": "Digitized Sky Survey 2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_73_wikisky.jpg",
+      "modified": true
+    },
+    "deep-m74": {
+      "file": "images/m74.jpg",
+      "label": "M74",
+      "kind": "messier",
+      "credit": "NASA, ESA, CSA, STScI, Janice Lee (STScI), Thomas Williams (Oxford), PHANGS Team",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Webb_and_Hubble%E2%80%99s_Views_of_Spiral_Galaxy_NGC_628_(2024-105).png",
+      "modified": true
+    },
+    "deep-m75": {
+      "file": "images/m75.jpg",
+      "label": "M75",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, F. Ferraro et al.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crowded_cluster_Messier_75.jpg",
+      "modified": true
+    },
+    "deep-m76": {
+      "file": "images/m76.jpg",
+      "label": "M76",
+      "kind": "messier",
+      "credit": "Göran Nilsson, Wim van Berlo & The Liverpool Telescope",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Dumbbell_Nebula_M76_by_Goran_Nilsson,_Wim_van_Berlo_%26_Liverpool_Telescope.jpg",
+      "modified": true
+    },
+    "deep-m77": {
+      "file": "images/m77.jpg",
+      "label": "M77",
+      "kind": "messier",
+      "credit": "NASA, ESA & A. van der Hoeven",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_77_spiral_galaxy_by_HST.jpg",
+      "modified": true
+    },
+    "deep-m78": {
+      "file": "images/m78.jpg",
+      "label": "M78",
+      "kind": "messier",
+      "credit": "ESO/Igor Chekalin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_78.jpg",
+      "modified": true
+    },
+    "deep-m79": {
+      "file": "images/m79.jpg",
+      "label": "M79",
+      "kind": "messier",
+      "credit": "NASA and ESA Acknowledgement: S. Djorgovski (Caltech) and F. Ferraro (University of Bologna)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_snowstorm_of_stars.jpg",
+      "modified": true
+    },
+    "deep-m80": {
+      "file": "images/m80.jpg",
+      "label": "M80",
+      "kind": "messier",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_80_Cluster.png",
+      "modified": true
+    },
+    "deep-m81": {
+      "file": "images/m81.jpg",
+      "label": "M81",
+      "kind": "messier",
+      "credit": "NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_81_HST.jpg",
+      "modified": true
+    },
+    "deep-m82": {
+      "file": "images/m82.jpg",
+      "label": "M82",
+      "kind": "messier",
+      "credit": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M82_HST_ACS_2006-14-a-large_web.jpg",
+      "modified": true
+    },
+    "deep-m83": {
+      "file": "images/m83.jpg",
+      "label": "M83",
+      "kind": "messier",
+      "credit": "CTIO/NOIRLab/DOE/NSF/AURA Image processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin (NSF NOIRLab) & M. Zamani (NSF NOIRLab)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Outskirts_of_the_Southern_Pinwheel_Galaxy_(noirlab2429a).jpg",
+      "modified": true
+    },
+    "deep-m84": {
+      "file": "images/m84.jpg",
+      "label": "M84",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_fascinating_core.jpg",
+      "modified": true
+    },
+    "deep-m85": {
+      "file": "images/m85.jpg",
+      "label": "M85",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, R. O'Connell",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier85_-_HST_-_Potw1905a.jpg",
+      "modified": true
+    },
+    "deep-m86": {
+      "file": "images/m86.jpg",
+      "label": "M86",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, P. Cote et al.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beacon_of_Light_Messier_86.jpg",
+      "modified": true
+    },
+    "deep-m87": {
+      "file": "images/m87.jpg",
+      "label": "M87",
+      "kind": "messier",
+      "credit": "NASA and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M87_jet.jpg",
+      "modified": true
+    },
+    "deep-m88": {
+      "file": "images/m88.jpg",
+      "label": "M88",
+      "kind": "messier",
+      "credit": "Ngc1535",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M88_2022_revision.jpg",
+      "modified": true
+    },
+    "deep-m89": {
+      "file": "images/m89.jpg",
+      "label": "M89",
+      "kind": "messier",
+      "credit": "ESA/Hubble and NASA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier89_-_HST_-_Potw1902a.tif",
+      "modified": true
+    },
+    "deep-m90": {
+      "file": "images/m90.jpg",
+      "label": "M90",
+      "kind": "messier",
+      "credit": "Judy Schmidt from USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_90_-_HST.png",
+      "modified": true
+    },
+    "deep-m91": {
+      "file": "images/m91.jpg",
+      "label": "M91",
+      "kind": "messier",
+      "credit": "NASA, ESA, and J. Lee (California Institute of Technology)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M91_wfc3_4_crop_v2_final.jpg",
+      "modified": true
+    },
+    "deep-m92": {
+      "file": "images/m92.jpg",
+      "label": "M92",
+      "kind": "messier",
+      "credit": "NASA, STScI, WikiSky",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M92_Hubble_WikiSky.jpg",
+      "modified": true
+    },
+    "deep-m93": {
+      "file": "images/m93.jpg",
+      "label": "M93",
+      "kind": "messier",
+      "credit": "Sergio Eguivar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M93_Eguivar.jpg",
+      "modified": true
+    },
+    "deep-m94": {
+      "file": "images/m94.jpg",
+      "label": "M94",
+      "kind": "messier",
+      "credit": "R Jay Gabany (Blackbird Obs.)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_94.jpg",
+      "modified": true
+    },
+    "deep-m95": {
+      "file": "images/m95.jpg",
+      "label": "M95",
+      "kind": "messier",
+      "credit": "ESO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_VLT_goes_lion_hunting.jpg",
+      "modified": true
+    },
+    "deep-m96": {
+      "file": "images/m96.jpg",
+      "label": "M96",
+      "kind": "messier",
+      "credit": "DESI Legacy Imaging Surveys/LBNL/DOE & KPNO/CTIO/NOIRLab/NSF/AURA Image processing: M. Rodriguez (Gemini Observatory/NSF NOIRLab), J. Miller (Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab) & M. Zamani (NSF NOIRLab)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_96_as_Seen_with_DESI_Legacy_Survey_(noirlab2620a).jpg",
+      "modified": true
+    },
+    "deep-m97": {
+      "file": "images/m97.jpg",
+      "label": "M97",
+      "kind": "messier",
+      "credit": "NOIRLab / NSF / AURA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noao-m97.tif",
+      "modified": true
+    },
+    "deep-m98": {
+      "file": "images/m98.jpg",
+      "label": "M98",
+      "kind": "messier",
+      "credit": "ESO Acknowledgements: Flickr user jbarring",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_98.jpg",
+      "modified": true
+    },
+    "deep-m99": {
+      "file": "images/m99.jpg",
+      "label": "M99",
+      "kind": "messier",
+      "credit": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M99s_crop.jpg",
+      "modified": true
+    },
+    "deep-m100": {
+      "file": "images/m100.jpg",
+      "label": "M100",
+      "kind": "messier",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_100_%E2%80%94_Grand_Design_Splendour.jpg",
+      "modified": true
+    },
+    "deep-m101": {
+      "file": "images/m101.jpg",
+      "label": "M101",
+      "kind": "messier",
+      "credit": "Image: European Space Agency & NASA Acknowledgements: Project Investigators for the original Hubble data: K.D. Kuntz (GSFC), F. Bresolin (University of Hawaii), J. Trauger (JPL), J. Mould (NOAO), and Y.-H. Chu (University of Illinois, Urbana) Image processing: Davide De Martin (ESA/Hubble) CFHT image: Canada-France-Hawaii Telescope/J.-C. Cuillandre/Coelum NOAO image: George Jacoby, Bruce Bohannan, Mark Hanna/NOAO/AURA/NSF",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M101_hires_STScI-PRC2006-10a.jpg",
+      "modified": true
+    },
+    "deep-m103": {
+      "file": "images/m103.jpg",
+      "label": "M103",
+      "kind": "messier",
+      "credit": "Jim Mazur",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M103_Mazur.jpg",
+      "modified": true
+    },
+    "deep-m104": {
+      "file": "images/m104.jpg",
+      "label": "M104",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, K. Noll",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sombrero_Galaxy_(heic2506a).jpg",
+      "modified": true
+    },
+    "deep-m105": {
+      "file": "images/m105.jpg",
+      "label": "M105",
+      "kind": "messier",
+      "credit": "ESA/Hubble & NASA, C. Sarazin et al.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier105_-_HST_-_Potw1901a.jpg",
+      "modified": true
+    },
+    "deep-m106": {
+      "file": "images/m106.jpg",
+      "label": "M106",
+      "kind": "messier",
+      "credit": "NASA, ESA, the Hubble Heritage Team (STScI/AURA), and R. Gendler (for the Hubble Heritage Team). Acknowledgment: J. GaBany",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_106_visible_and_infrared_composite.jpg",
+      "modified": true
+    },
+    "deep-m107": {
+      "file": "images/m107.jpg",
+      "label": "M107",
+      "kind": "messier",
+      "credit": "NASA, STScI, WikiSky",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_107_Hubble_WikiSky.jpg",
+      "modified": true
+    },
+    "deep-m108": {
+      "file": "images/m108.jpg",
+      "label": "M108",
+      "kind": "messier",
+      "credit": "Sloan Digital Sky Survey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier108_-_SDSS_DR_14_(panorama).jpg",
+      "modified": true
+    },
+    "deep-m109": {
+      "file": "images/m109.jpg",
+      "label": "M109",
+      "kind": "messier",
+      "credit": "KPNO/NOIRLab/NSF/AURA/George Hatfield and Flynn Haase",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M109_(noao-m109hatfield).jpg",
+      "modified": true
+    },
+    "deep-m110": {
+      "file": "images/m110.jpg",
+      "label": "M110",
+      "kind": "messier",
+      "credit": "European Space Agency",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Not_So_Dead_After_All_(48763200193).jpg",
+      "modified": true
+    },
+    "generic-starfield": {
+      "file": "images/starfield.jpg",
+      "label": "Hyades yıldız kümesi",
+      "kind": "generic",
+      "credit": "NOIRLab/NSF/AURA/Digitized Sky Survey 2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hyades_star_cluster_(noirlab2018e).jpg",
+      "modified": true,
+      "representative": true
+    },
+    "deep-ic1284": {
+      "file": "images/ic1284.jpg",
+      "label": "IC 1284",
+      "kind": "deep-sky",
+      "credit": "ESO/VPHAS+ team",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC1284_(NGC6589,_NGC6590)_-_VST_-_Glowing_rosy_in_the_dark_(potw2340a).jpg",
+      "modified": true
+    },
+    "deep-ic1805": {
+      "file": "images/ic1805.jpg",
+      "label": "IC 1805",
+      "kind": "deep-sky",
+      "credit": "Ram samudrala",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heart_Nebula_(2020-08-11).jpg",
+      "modified": true
+    },
+    "deep-ic1848": {
+      "file": "images/ic1848.jpg",
+      "label": "IC 1848",
+      "kind": "deep-sky",
+      "credit": "NASA/JPL-Caltech/Harvard-Smithsonian",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Celestial_Valentine.jpg",
+      "modified": true
+    },
+    "deep-ic2391": {
+      "file": "images/ic2391.jpg",
+      "label": "IC 2391",
+      "kind": "deep-sky",
+      "credit": "YayLol123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:O_Velorum_Cluster_iTelescope.png",
+      "modified": true
+    },
+    "deep-ic2395": {
+      "file": "images/ic2395.jpg",
+      "label": "IC 2395",
+      "kind": "deep-sky",
+      "credit": "DECaPS / Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_2395_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ic2944": {
+      "file": "images/ic2944.jpg",
+      "label": "IC 2944",
+      "kind": "deep-sky",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Very_Large_Telescope_Snaps_a_Stellar_Nursery_and_Celebrates_Fifteen_Years_of_Operations.jpg",
+      "modified": true
+    },
+    "deep-ic0444": {
+      "file": "images/ic0444.jpg",
+      "label": "IC 444",
+      "kind": "deep-sky",
+      "credit": "Credit Line and Copyright Adam Block/Mount Lemmon SkyCenter/University of Arizona",
+      "license": "CC BY-SA 3.0 us",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ic444s.jpg",
+      "modified": true
+    },
+    "deep-ic0447": {
+      "file": "images/ic0447.jpg",
+      "label": "IC 447",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_447_-_Dreyer%27s_Nebula.png",
+      "modified": true
+    },
+    "deep-ic4592": {
+      "file": "images/ic4592.jpg",
+      "label": "IC 4592",
+      "kind": "deep-sky",
+      "credit": "Giuseppe Donatiello",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_4592_Blue_Horsehead_Nebula.jpg",
+      "modified": true
+    },
+    "deep-ic4651": {
+      "file": "images/ic4651.jpg",
+      "label": "IC 4651",
+      "kind": "deep-sky",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_rich_star_cluster_IC_4651.jpg",
+      "modified": true
+    },
+    "deep-ic4703": {
+      "file": "images/ic4703.jpg",
+      "label": "IC 4703",
+      "kind": "deep-sky",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eagle_Nebula_from_ESO.jpg",
+      "modified": true
+    },
+    "deep-ic4756": {
+      "file": "images/ic4756.jpg",
+      "label": "IC 4756",
+      "kind": "deep-sky",
+      "credit": "Giuseppe Donatiello",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_4756_(55485794486).jpg",
+      "modified": true
+    },
+    "deep-ic4996": {
+      "file": "images/ic4996.jpg",
+      "label": "IC 4996",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_4996_July_11_2026.png",
+      "modified": true
+    },
+    "deep-ic5070": {
+      "file": "images/ic5070.jpg",
+      "label": "IC 5070",
+      "kind": "deep-sky",
+      "credit": "Miodrag Sekulic",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelican_nebula_ic5070_ic5067.jpg",
+      "modified": true
+    },
+    "deep-ic5146": {
+      "file": "images/ic5146.jpg",
+      "label": "IC 5146",
+      "kind": "deep-sky",
+      "credit": "Outten Astrophotography",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_5146_LRGB.png",
+      "modified": true
+    },
+    "deep-ngc1027": {
+      "file": "images/ngc1027.jpg",
+      "label": "NGC 1027",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1027.png",
+      "modified": true
+    },
+    "deep-ngc0104": {
+      "file": "images/ngc0104.jpg",
+      "label": "NGC 104",
+      "kind": "deep-sky",
+      "credit": "Credit: NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration Acknowledgment: J. Mack (STScI) and G. Piotto (University of Padova, Italy)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heic1510a.tif",
+      "modified": true
+    },
+    "deep-ngc0129": {
+      "file": "images/ngc0129.jpg",
+      "label": "NGC 129",
+      "kind": "deep-sky",
+      "credit": "IGAPS & Melina Thévenot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_129_IGAPS.jpg",
+      "modified": true
+    },
+    "deep-ngc1342": {
+      "file": "images/ngc1342.jpg",
+      "label": "NGC 1342",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Scorpion_Cluster,_August_16_2026.png",
+      "modified": true
+    },
+    "deep-ngc1444": {
+      "file": "images/ngc1444.jpg",
+      "label": "NGC 1444",
+      "kind": "deep-sky",
+      "credit": "Yu-Hang Kuo",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1444.jpg",
+      "modified": true
+    },
+    "deep-ngc1499": {
+      "file": "images/ngc1499.jpg",
+      "label": "NGC 1499",
+      "kind": "deep-sky",
+      "credit": "Aroughroad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NCG1499CalNeb.jpg",
+      "modified": true
+    },
+    "deep-ngc1528": {
+      "file": "images/ngc1528.jpg",
+      "label": "NGC 1528",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1528_amd_Nebula.png",
+      "modified": true
+    },
+    "deep-ngc1545": {
+      "file": "images/ngc1545.jpg",
+      "label": "NGC 1545",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1545.png",
+      "modified": true
+    },
+    "deep-ngc1582": {
+      "file": "images/ngc1582.jpg",
+      "label": "NGC 1582",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1582_PanS.jpg",
+      "modified": true,
+      "caption": [
+        589,
+        95,
+        671,
+        117
+      ]
+    },
+    "deep-ngc1647": {
+      "file": "images/ngc1647.jpg",
+      "label": "NGC 1647",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pirate_Moon_Cluster_December_1_2025.png",
+      "modified": true
+    },
+    "deep-ngc1662": {
+      "file": "images/ngc1662.jpg",
+      "label": "NGC 1662",
+      "kind": "deep-sky",
+      "credit": "Yu-Hang Kuo",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1662.jpg",
+      "modified": true
+    },
+    "deep-ngc1664": {
+      "file": "images/ngc1664.jpg",
+      "label": "NGC 1664",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kite_Clust_NGC_1664.png",
+      "modified": true
+    },
+    "deep-ngc1788": {
+      "file": "images/ngc1788.jpg",
+      "label": "NGC 1788",
+      "kind": "deep-sky",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESO-NGC1788.jpg",
+      "modified": true
+    },
+    "deep-ngc1807": {
+      "file": "images/ngc1807.jpg",
+      "label": "NGC 1807",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1807-1817.png",
+      "modified": true
+    },
+    "deep-ngc1817": {
+      "file": "images/ngc1817.jpg",
+      "label": "NGC 1817",
+      "kind": "deep-sky",
+      "credit": "Markarianuk",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1807_and_NGC_1817_separation.jpg",
+      "modified": true
+    },
+    "deep-ngc1857": {
+      "file": "images/ngc1857.jpg",
+      "label": "NGC 1857",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1857_PanS.jpg",
+      "modified": true,
+      "caption": [
+        564,
+        118,
+        641,
+        139
+      ]
+    },
+    "deep-ngc1893": {
+      "file": "images/ngc1893.jpg",
+      "label": "NGC 1893",
+      "kind": "deep-sky",
+      "credit": "NASA/Spitzer",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1893_Spitzer_View.jpg",
+      "modified": true
+    },
+    "deep-ngc1973": {
+      "file": "images/ngc1973.jpg",
+      "label": "NGC 1973",
+      "kind": "deep-sky",
+      "credit": "Ngc1535",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC1977_Running_Man_Nebula_from_the_Mount_Lemmon_SkyCenter_Schulman_Telescope_courtesy_Adam_Block.jpg",
+      "modified": true
+    },
+    "deep-ngc1975": {
+      "file": "images/ngc1975.jpg",
+      "label": "NGC 1975",
+      "kind": "deep-sky",
+      "credit": "Ngc1535",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC1977_Running_Man_Nebula_from_the_Mount_Lemmon_SkyCenter_Schulman_Telescope_courtesy_Adam_Block.jpg",
+      "modified": true
+    },
+    "deep-ngc1980": {
+      "file": "images/ngc1980.jpg",
+      "label": "NGC 1980",
+      "kind": "deep-sky",
+      "credit": "Rawastrodata",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Orion_Nebula_M42.jpg",
+      "modified": true
+    },
+    "deep-ngc1981": {
+      "file": "images/ngc1981.jpg",
+      "label": "NGC 1981",
+      "kind": "deep-sky",
+      "credit": "David St. Louis",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M42_HaRGB_Composite_Feb_2012_P.jpg",
+      "modified": true
+    },
+    "deep-ngc2070": {
+      "file": "images/ngc2070.jpg",
+      "label": "NGC 2070",
+      "kind": "deep-sky",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2070_ESO.jpg",
+      "modified": true
+    },
+    "deep-ngc2071": {
+      "file": "images/ngc2071.jpg",
+      "label": "NGC 2071",
+      "kind": "deep-sky",
+      "credit": "ESO/Igor Chekalin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_78.jpg",
+      "modified": true
+    },
+    "deep-ngc2129": {
+      "file": "images/ngc2129.jpg",
+      "label": "NGC 2129",
+      "kind": "deep-sky",
+      "credit": "Sloan Digital Sky Survey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2129_-_SDSS_DR14_(panorama).jpg",
+      "modified": true
+    },
+    "deep-ngc2169": {
+      "file": "images/ngc2169.jpg",
+      "label": "NGC 2169",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:37-Star-Cluster.png",
+      "modified": true
+    },
+    "deep-ngc2175": {
+      "file": "images/ngc2175.jpg",
+      "label": "NGC 2175",
+      "kind": "deep-sky",
+      "credit": "Stephen Rahn from Macon, GA, USA",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monkey_Head_Nebula_(49545230921).jpg",
+      "modified": true
+    },
+    "deep-ngc2232": {
+      "file": "images/ngc2232.jpg",
+      "label": "NGC 2232",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2232.png",
+      "modified": true
+    },
+    "deep-ngc2238": {
+      "file": "images/ngc2238.jpg",
+      "label": "NGC 2238",
+      "kind": "deep-sky",
+      "credit": "Siderevs nuncivs",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SHO_Final_with_copyright.jpg",
+      "modified": true
+    },
+    "deep-ngc2239": {
+      "file": "images/ngc2239.jpg",
+      "label": "NGC 2239",
+      "kind": "deep-sky",
+      "credit": "Lviatour",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2244-HOO-LViatour-Hamois-16-12-2022.jpg",
+      "modified": true
+    },
+    "deep-ngc0225": {
+      "file": "images/ngc0225.jpg",
+      "label": "NGC 225",
+      "kind": "deep-sky",
+      "credit": "Hewholooks",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC225HunterWilson.jpg",
+      "modified": true
+    },
+    "deep-ngc2264": {
+      "file": "images/ngc2264.jpg",
+      "label": "NGC 2264",
+      "kind": "deep-sky",
+      "credit": "NASA - NASA/JPL-Caltech/P.S. Teixeira (Center for Astrophysics)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2264.jpg",
+      "modified": true
+    },
+    "deep-ngc2281": {
+      "file": "images/ngc2281.jpg",
+      "label": "NGC 2281",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2281_Broken_Heart.png",
+      "modified": true
+    },
+    "deep-ngc2301": {
+      "file": "images/ngc2301.jpg",
+      "label": "NGC 2301",
+      "kind": "deep-sky",
+      "credit": "X-ray: NASA/CXC/Penn State Univ/K. Getman; Optical/IR: PanSTARRS; Image Processing: NASA/CXC/SAO/N. Wolk",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_Finds_Young_Stars_Dim_in_X-rays_Surprisingly_Quickly_(NGC_2301).jpg",
+      "modified": true
+    },
+    "deep-ngc2353": {
+      "file": "images/ngc2353.jpg",
+      "label": "NGC 2353",
+      "kind": "deep-sky",
+      "credit": "X-ray: NASA/CXC/Penn State Univ/K. Getman; Optical/IR: PanSTARRS; Image Processing: NASA/CXC/SAO/N. Wolk",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_Finds_Young_Stars_Dim_in_X-rays_Surprisingly_Quickly_(NGC_2353).jpg",
+      "modified": true
+    },
+    "deep-ngc2354": {
+      "file": "images/ngc2354.jpg",
+      "label": "NGC 2354",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2354.png",
+      "modified": true
+    },
+    "deep-ngc2360": {
+      "file": "images/ngc2360.jpg",
+      "label": "NGC 2360",
+      "kind": "deep-sky",
+      "credit": "Sloan Digital Sky Survey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2360_-_SDSS_DR14_(panorama).jpg",
+      "modified": true
+    },
+    "deep-ngc2374": {
+      "file": "images/ngc2374.jpg",
+      "label": "NGC 2374",
+      "kind": "deep-sky",
+      "credit": "Sloan Digital Sky Survey",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2374_-_SDSS_DR14_(panorama).jpg",
+      "modified": true
+    },
+    "deep-ngc2423": {
+      "file": "images/ngc2423.jpg",
+      "label": "NGC 2423",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2423_December_21_2025.png",
+      "modified": true
+    },
+    "deep-ngc2439": {
+      "file": "images/ngc2439.jpg",
+      "label": "NGC 2439",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2439.png",
+      "modified": true
+    },
+    "deep-ngc2477": {
+      "file": "images/ngc2477.jpg",
+      "label": "NGC 2477",
+      "kind": "deep-sky",
+      "credit": "Guillermo Abramson",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2477.jpg",
+      "modified": true
+    },
+    "deep-ngc2506": {
+      "file": "images/ngc2506.jpg",
+      "label": "NGC 2506",
+      "kind": "deep-sky",
+      "credit": "YayLol123",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2506_composite.png",
+      "modified": true
+    },
+    "deep-ngc2516": {
+      "file": "images/ngc2516.jpg",
+      "label": "NGC 2516",
+      "kind": "deep-sky",
+      "credit": "G Furtado",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2516.jpg",
+      "modified": true
+    },
+    "deep-ngc2539": {
+      "file": "images/ngc2539.jpg",
+      "label": "NGC 2539",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2539.png",
+      "modified": true
+    },
+    "deep-ngc2546": {
+      "file": "images/ngc2546.jpg",
+      "label": "NGC 2546",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2546.png",
+      "modified": true
+    },
+    "deep-ngc2547": {
+      "file": "images/ngc2547.jpg",
+      "label": "NGC 2547",
+      "kind": "deep-sky",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Star_cluster_NGC_2547.jpg",
+      "modified": true
+    },
+    "deep-ngc2567": {
+      "file": "images/ngc2567.jpg",
+      "label": "NGC 2567",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2567.jpg",
+      "modified": true
+    },
+    "deep-ngc0292": {
+      "file": "images/ngc0292.jpg",
+      "label": "NGC 292",
+      "kind": "deep-sky",
+      "credit": "ESA/Hubble and Digitized Sky Survey 2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Small_Magellanic_Cloud_(Digitized_Sky_Survey_2).jpg",
+      "modified": true
+    },
+    "deep-ngc3114": {
+      "file": "images/ngc3114.jpg",
+      "label": "NGC 3114",
+      "kind": "deep-sky",
+      "credit": "Sergio Eguivar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_3114_Eguivar-crop.jpg",
+      "modified": true
+    },
+    "deep-ngc3242": {
+      "file": "images/ngc3242.jpg",
+      "label": "NGC 3242",
+      "kind": "deep-sky",
+      "credit": "Judy Schmidt",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_3242_%22Ghost_of_Jupiter%22.png",
+      "modified": true
+    },
+    "deep-ngc3247": {
+      "file": "images/ngc3247.jpg",
+      "label": "NGC 3247",
+      "kind": "deep-sky",
+      "credit": "NASA/JPL-Caltech/E. Churchwell (University of Wisconsin)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rcw49_spitzer_c1.jpg",
+      "modified": true
+    },
+    "deep-ngc3293": {
+      "file": "images/ngc3293.jpg",
+      "label": "NGC 3293",
+      "kind": "deep-sky",
+      "credit": "ESO/G. Beccari",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eso1422a.jpg",
+      "modified": true
+    },
+    "deep-ngc3324": {
+      "file": "images/ngc3324.jpg",
+      "label": "NGC 3324",
+      "kind": "deep-sky",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_star_formation_region_NGC_3324.jpg",
+      "modified": true
+    },
+    "deep-ngc3372": {
+      "file": "images/ngc3372.jpg",
+      "label": "NGC 3372",
+      "kind": "deep-sky",
+      "credit": "Harel Boren",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carina_Nebula_by_Harel_Boren_(151851961,_modified).jpg",
+      "modified": true
+    },
+    "deep-ngc3532": {
+      "file": "images/ngc3532.jpg",
+      "label": "NGC 3532",
+      "kind": "deep-sky",
+      "credit": "ESO/G. Beccari",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eso1439a.jpg",
+      "modified": true
+    },
+    "deep-ngc0362": {
+      "file": "images/ngc0362.jpg",
+      "label": "NGC 362",
+      "kind": "deep-sky",
+      "credit": "NASA/JPL-Caltech/University of Virginia/R. Schiavon (Univ. of Virginia)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GALEX_image_of_NGC_362.jpg",
+      "modified": true
+    },
+    "deep-ngc3766": {
+      "file": "images/ngc3766.jpg",
+      "label": "NGC 3766",
+      "kind": "deep-sky",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Star_cluster_NGC_3766.jpg",
+      "modified": true
+    },
+    "deep-ngc3918": {
+      "file": "images/ngc3918.jpg",
+      "label": "NGC 3918",
+      "kind": "deep-sky",
+      "credit": "ESA/Hubble and NASA",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planetary_nebula_NGC_3918.jpg",
+      "modified": true
+    },
+    "deep-ngc0405": {
+      "file": "images/ngc0405.jpg",
+      "label": "NGC 405",
+      "kind": "deep-sky",
+      "credit": "2 Micron All-Sky Survey (2MASS)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_405_(2MASS).png",
+      "modified": true,
+      "drawnStars": 2
+    },
+    "deep-ngc4103": {
+      "file": "images/ngc4103.jpg",
+      "label": "NGC 4103",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_4103.png",
+      "modified": true
+    },
+    "deep-ngc4349": {
+      "file": "images/ngc4349.jpg",
+      "label": "NGC 4349",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_4349.png",
+      "modified": true
+    },
+    "deep-ngc4463": {
+      "file": "images/ngc4463.jpg",
+      "label": "NGC 4463",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_4463_2MASS.jpg",
+      "modified": true,
+      "caption": [
+        544,
+        156,
+        628,
+        178
+      ]
+    },
+    "deep-ngc0457": {
+      "file": "images/ngc0457.jpg",
+      "label": "NGC 457",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BGC_457Cluster.png",
+      "modified": true
+    },
+    "deep-ngc4609": {
+      "file": "images/ngc4609.jpg",
+      "label": "NGC 4609",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_4609_large.png",
+      "modified": true
+    },
+    "deep-ngc5128": {
+      "file": "images/ngc5128.jpg",
+      "label": "NGC 5128",
+      "kind": "deep-sky",
+      "credit": "ESO/WFI (Optical); MPIfR/ESO/APEX/A.Weiss et al. (Submillimetre); NASA/CXC/CfA/R.Kraft et al. (X-ray)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESO_Centaurus_A_LABOCA.jpg",
+      "modified": true
+    },
+    "deep-ngc5139": {
+      "file": "images/ngc5139.jpg",
+      "label": "NGC 5139",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omega_Centauri_Stars.png",
+      "modified": true
+    },
+    "deep-ngc5281": {
+      "file": "images/ngc5281.jpg",
+      "label": "NGC 5281",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_5269_NGC_5281_legacy_dr10.jpg",
+      "modified": true
+    },
+    "deep-ngc5316": {
+      "file": "images/ngc5316.jpg",
+      "label": "NGC 5316",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_5316.png",
+      "modified": true
+    },
+    "deep-ngc5460": {
+      "file": "images/ngc5460.jpg",
+      "label": "NGC 5460",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_5460.png",
+      "modified": true
+    },
+    "deep-ngc5617": {
+      "file": "images/ngc5617.jpg",
+      "label": "NGC 5617",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_5617.png",
+      "modified": true
+    },
+    "deep-ngc5662": {
+      "file": "images/ngc5662.jpg",
+      "label": "NGC 5662",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC5662.jpg",
+      "modified": true
+    },
+    "deep-ngc5822": {
+      "file": "images/ngc5822.jpg",
+      "label": "NGC 5822",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_5822.png",
+      "modified": true
+    },
+    "deep-ngc5823": {
+      "file": "images/ngc5823.jpg",
+      "label": "NGC 5823",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_5823_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc5986": {
+      "file": "images/ngc5986.jpg",
+      "label": "NGC 5986",
+      "kind": "deep-sky",
+      "credit": "NASA, STScI, WikiSky",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_5986_Hubble_WikiSky.jpg",
+      "modified": true
+    },
+    "deep-ngc6025": {
+      "file": "images/ngc6025.jpg",
+      "label": "NGC 6025",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6025_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc6067": {
+      "file": "images/ngc6067.jpg",
+      "label": "NGC 6067",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6067_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc6087": {
+      "file": "images/ngc6087.jpg",
+      "label": "NGC 6087",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6087_full.png",
+      "modified": true
+    },
+    "deep-ngc6124": {
+      "file": "images/ngc6124.jpg",
+      "label": "NGC 6124",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6124_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc6134": {
+      "file": "images/ngc6134.jpg",
+      "label": "NGC 6134",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6134_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc6152": {
+      "file": "images/ngc6152.jpg",
+      "label": "NGC 6152",
+      "kind": "deep-sky",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ngc_6152.jpg",
+      "modified": true
+    },
+    "deep-ngc6164": {
+      "file": "images/ngc6164.jpg",
+      "label": "NGC 6164",
+      "kind": "deep-sky",
+      "credit": "Dylan O'Donnell ( deography.com )",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6164_-_The_Dragon%27s_Egg_(Dylan_O%27Donnell).jpg",
+      "modified": true
+    },
+    "deep-ngc6165": {
+      "file": "images/ngc6165.jpg",
+      "label": "NGC 6165",
+      "kind": "deep-sky",
+      "credit": "Dylan O'Donnell ( deography.com )",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6164_-_The_Dragon%27s_Egg_(Dylan_O%27Donnell).jpg",
+      "modified": true
+    },
+    "deep-ngc6167": {
+      "file": "images/ngc6167.jpg",
+      "label": "NGC 6167",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6167_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc6169": {
+      "file": "images/ngc6169.jpg",
+      "label": "NGC 6169",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6169_2MASS.jpg",
+      "modified": true,
+      "caption": [
+        529,
+        101,
+        632,
+        127
+      ]
+    },
+    "deep-ngc6200": {
+      "file": "images/ngc6200.jpg",
+      "label": "NGC 6200",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6200.png",
+      "modified": true
+    },
+    "deep-ngc6208": {
+      "file": "images/ngc6208.jpg",
+      "label": "NGC 6208",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6208.png",
+      "modified": true
+    },
+    "deep-ngc6231": {
+      "file": "images/ngc6231.jpg",
+      "label": "NGC 6231",
+      "kind": "deep-sky",
+      "credit": "Lithopsian",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6231_crop.jpg",
+      "modified": true
+    },
+    "deep-ngc6242": {
+      "file": "images/ngc6242.jpg",
+      "label": "NGC 6242",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6242_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc6250": {
+      "file": "images/ngc6250.jpg",
+      "label": "NGC 6250",
+      "kind": "deep-sky",
+      "credit": "Credit Line and Copyright Adam Block, Data provided by Jose Joaquin Perez",
+      "license": "CC BY-SA 3.0 us",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N6250s.jpg",
+      "modified": true
+    },
+    "deep-ngc6281": {
+      "file": "images/ngc6281.jpg",
+      "label": "NGC 6281",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6281_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc6284": {
+      "file": "images/ngc6284.jpg",
+      "label": "NGC 6284",
+      "kind": "deep-sky",
+      "credit": "NASA/ESA Hubble WFC3; Francesco Ferraro et al. & Melina Thévenot",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6284_WFC3.jpg",
+      "modified": true
+    },
+    "deep-ngc6356": {
+      "file": "images/ngc6356.jpg",
+      "label": "NGC 6356",
+      "kind": "deep-sky",
+      "credit": "Azuma Ayu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6356_%D0%B2_%D0%BB%D0%B8%D0%BD%D0%B7%D0%B5_PanSTARRS.jpg",
+      "modified": true
+    },
+    "deep-ngc6397": {
+      "file": "images/ngc6397.jpg",
+      "label": "NGC 6397",
+      "kind": "deep-sky",
+      "credit": "NASA/ESA and the Hubble Heritage Team (AURA/STScI)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P0321a.jpg",
+      "modified": true
+    },
+    "deep-ngc6520": {
+      "file": "images/ngc6520.jpg",
+      "label": "NGC 6520",
+      "kind": "deep-sky",
+      "credit": "International Gemini Observatory",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Starry_Dandelion_and_the_Cosmic_Gecko_NGC_6520_(gemini-20070806-ngc6520gem-clnflattrim).tiff",
+      "modified": true
+    },
+    "deep-ngc6530": {
+      "file": "images/ngc6530.jpg",
+      "label": "NGC 6530",
+      "kind": "deep-sky",
+      "credit": "The original uploader was Rbruels at English Wikipedia.",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M8_rvb.jpg",
+      "modified": true
+    },
+    "deep-ngc0654": {
+      "file": "images/ngc0654.jpg",
+      "label": "NGC 654",
+      "kind": "deep-sky",
+      "credit": "Antonio F. Sánchez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_654,VdB6,LDN_1332,1334,1337_(Cassiopeia).jpg",
+      "modified": true
+    },
+    "deep-ngc6605": {
+      "file": "images/ngc6605.jpg",
+      "label": "NGC 6605",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6605_PanS.jpg",
+      "modified": true,
+      "caption": [
+        227,
+        41,
+        315,
+        71
+      ]
+    },
+    "deep-ngc0663": {
+      "file": "images/ngc0663.jpg",
+      "label": "NGC 663",
+      "kind": "deep-sky",
+      "credit": "Hewholooks",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC663HunterWilson.jpg",
+      "modified": true
+    },
+    "deep-ngc6633": {
+      "file": "images/ngc6633.jpg",
+      "label": "NGC 6633",
+      "kind": "deep-sky",
+      "credit": "BobFranke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ngc6633.jpg",
+      "modified": true
+    },
+    "deep-ngc6664": {
+      "file": "images/ngc6664.jpg",
+      "label": "NGC 6664",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6664.png",
+      "modified": true
+    },
+    "deep-ngc6709": {
+      "file": "images/ngc6709.jpg",
+      "label": "NGC 6709",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_Unicorn_Cluster_July_10_2026.png",
+      "modified": true
+    },
+    "deep-ngc6752": {
+      "file": "images/ngc6752.jpg",
+      "label": "NGC 6752",
+      "kind": "deep-sky",
+      "credit": "NASA, STScI, WikiSky",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6752_Hubble_WikiSky.jpg",
+      "modified": true
+    },
+    "deep-ngc6755": {
+      "file": "images/ngc6755.jpg",
+      "label": "NGC 6755",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6755.png",
+      "modified": true
+    },
+    "deep-ngc6811": {
+      "file": "images/ngc6811.jpg",
+      "label": "NGC 6811",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hole_in_a_cluster_July_11_2026.png",
+      "modified": true
+    },
+    "deep-ngc6819": {
+      "file": "images/ngc6819.jpg",
+      "label": "NGC 6819",
+      "kind": "deep-sky",
+      "credit": "Tom Wildoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6819_%E2%80%93_An_Open_Cluster_in_the_Constellation_Cygnus.jpg",
+      "modified": true
+    },
+    "deep-ngc6823": {
+      "file": "images/ngc6823.jpg",
+      "label": "NGC 6823",
+      "kind": "deep-sky",
+      "credit": "Jeffjnet ( http://jeffjastro.com )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC6820_JeffJohnson.jpg",
+      "modified": true
+    },
+    "deep-ngc6830": {
+      "file": "images/ngc6830.jpg",
+      "label": "NGC 6830",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poodle_Cluster_August_11_2025.png",
+      "modified": true
+    },
+    "deep-ngc6834": {
+      "file": "images/ngc6834.jpg",
+      "label": "NGC 6834",
+      "kind": "deep-sky",
+      "credit": "Hein Hundal ( Irchans )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ngc_6834.jpg",
+      "modified": true
+    },
+    "deep-ngc6866": {
+      "file": "images/ngc6866.jpg",
+      "label": "NGC 6866",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6866.png",
+      "modified": true
+    },
+    "deep-ngc6871": {
+      "file": "images/ngc6871.jpg",
+      "label": "NGC 6871",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6871_July_11_2026.png",
+      "modified": true
+    },
+    "deep-ngc6888": {
+      "file": "images/ngc6888.jpg",
+      "label": "NGC 6888",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6888.png",
+      "modified": true
+    },
+    "deep-ngc6910": {
+      "file": "images/ngc6910.jpg",
+      "label": "NGC 6910",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inchworm_Cluster_July_15_2025.png",
+      "modified": true
+    },
+    "deep-ngc6939": {
+      "file": "images/ngc6939.jpg",
+      "label": "NGC 6939",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6939_Cluster.png",
+      "modified": true
+    },
+    "deep-ngc6940": {
+      "file": "images/ngc6940.jpg",
+      "label": "NGC 6940",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mothra_Cluster_July_11_2026.png",
+      "modified": true
+    },
+    "deep-ngc6960": {
+      "file": "images/ngc6960.jpg",
+      "label": "NGC 6960",
+      "kind": "deep-sky",
+      "credit": "Ken Crawford",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veil_Nebula_-_NGC6960.jpg",
+      "modified": true
+    },
+    "deep-ngc6992": {
+      "file": "images/ngc6992.jpg",
+      "label": "NGC 6992",
+      "kind": "deep-sky",
+      "credit": "Ken Crawford",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veil_Nebula_-_NGC6960.jpg",
+      "modified": true
+    },
+    "deep-ngc6995": {
+      "file": "images/ngc6995.jpg",
+      "label": "NGC 6995",
+      "kind": "deep-sky",
+      "credit": "Ken Crawford",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veil_Nebula_-_NGC6960.jpg",
+      "modified": true
+    },
+    "deep-ngc7000": {
+      "file": "images/ngc7000.jpg",
+      "label": "NGC 7000",
+      "kind": "deep-sky",
+      "credit": "gjdonatiello",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7000_%2B_IC_5070.jpg",
+      "modified": true
+    },
+    "deep-ngc7009": {
+      "file": "images/ngc7009.jpg",
+      "label": "NGC 7009",
+      "kind": "deep-sky",
+      "credit": "ESO/J. Walsh",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MUSE_image_of_the_Saturn_Nebula.jpg",
+      "modified": true
+    },
+    "deep-ngc7023": {
+      "file": "images/ngc7023.jpg",
+      "label": "NGC 7023",
+      "kind": "deep-sky",
+      "credit": "Andreigusan This is a featured picture on the Persian language Wikipedia ( نگاره‌های برگزیده ) and is considered one of the finest images. See its nomination here. If you think this file should be featured on Wikimedia Commons as well, feel free to nominate it. If you have an image of similar quality that can be published under a suitable copyright license, be sure to upload it, tag it, and nominate it.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iris_Nebula_-_NGC_7023_-_Caldwell_4.jpg",
+      "modified": true
+    },
+    "deep-ngc7063": {
+      "file": "images/ngc7063.jpg",
+      "label": "NGC 7063",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7063,_August_16_2026.png",
+      "modified": true
+    },
+    "deep-ngc7160": {
+      "file": "images/ngc7160.jpg",
+      "label": "NGC 7160",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7160.png",
+      "modified": true
+    },
+    "deep-ngc7209": {
+      "file": "images/ngc7209.jpg",
+      "label": "NGC 7209",
+      "kind": "deep-sky",
+      "credit": "David Ritter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7209.jpg",
+      "modified": true
+    },
+    "deep-ngc7243": {
+      "file": "images/ngc7243.jpg",
+      "label": "NGC 7243",
+      "kind": "deep-sky",
+      "credit": "Egres73",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7243_.jpg",
+      "modified": true
+    },
+    "deep-ngc7293": {
+      "file": "images/ngc7293.jpg",
+      "label": "NGC 7293",
+      "kind": "deep-sky",
+      "credit": "NASA, ESA, C.R. O'Dell (Vanderbilt University), M. Meixner and P. McCullough (STScI)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC7293_(2004).jpg",
+      "modified": true
+    },
+    "deep-ngc7380": {
+      "file": "images/ngc7380.jpg",
+      "label": "NGC 7380",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wizard_Nebula,_NGC_7380.jpg",
+      "modified": true
+    },
+    "deep-ngc0744": {
+      "file": "images/ngc0744.jpg",
+      "label": "NGC 744",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_744_PanS.jpg",
+      "modified": true,
+      "caption": [
+        539,
+        161,
+        621,
+        184
+      ]
+    },
+    "deep-ngc7510": {
+      "file": "images/ngc7510.jpg",
+      "label": "NGC 7510",
+      "kind": "deep-sky",
+      "credit": "Stub Mandrel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC7510_Open_Cluster.png",
+      "modified": true
+    },
+    "deep-ngc0752": {
+      "file": "images/ngc0752.jpg",
+      "label": "NGC 752",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_752.png",
+      "modified": true
+    },
+    "deep-ngc7686": {
+      "file": "images/ngc7686.jpg",
+      "label": "NGC 7686",
+      "kind": "deep-sky",
+      "credit": "Chuck Ayoub",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7686_-_Cluster.png",
+      "modified": true
+    },
+    "deep-ngc7789": {
+      "file": "images/ngc7789.jpg",
+      "label": "NGC 7789",
+      "kind": "deep-sky",
+      "credit": "Bortle7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ngc_7789_carolines_rose_2024_10_04_95x180s_iso640_bortle4.jpg",
+      "modified": true
+    },
+    "deep-ngc0869": {
+      "file": "images/ngc0869.jpg",
+      "label": "NGC 869",
+      "kind": "deep-sky",
+      "credit": "Markus Pössel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H_and_%CF%87_Persei.jpg",
+      "modified": true
+    },
+    "deep-ngc0884": {
+      "file": "images/ngc0884.jpg",
+      "label": "NGC 884",
+      "kind": "deep-sky",
+      "credit": "Genuson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Double_Cluster.jpg",
+      "modified": true
+    },
+    "deep-ngc0957": {
+      "file": "images/ngc0957.jpg",
+      "label": "NGC 957",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_957.png",
+      "modified": true
+    },
+    "deep-ngc0188": {
+      "file": "images/ngc0188.jpg",
+      "label": "NGC 188",
+      "kind": "deep-sky",
+      "credit": "NOIRLab/ NSF /AURA",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_188,_Caldwell_1_(noao0906a).jpg",
+      "modified": true
+    },
+    "deep-ngc1746": {
+      "file": "images/ngc1746.jpg",
+      "label": "NGC 1746",
+      "kind": "deep-sky",
+      "credit": "Astrophoto Andy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1746,_1748,_1750.jpg",
+      "modified": true
+    },
+    "deep-ngc3228": {
+      "file": "images/ngc3228.jpg",
+      "label": "NGC 3228",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_3228_DECaPS.jpg",
+      "modified": true
+    },
+    "deep-ic4665": {
+      "file": "images/ic4665.jpg",
+      "label": "IC 4665",
+      "kind": "deep-sky",
+      "credit": "C messier",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_4665_GraXpert.jpg",
+      "modified": true
+    },
+    "deep-ngc0659": {
+      "file": "images/ngc0659.jpg",
+      "label": "NGC 659",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_659.png",
+      "modified": true
+    },
+    "deep-ic2581": {
+      "file": "images/ic2581.jpg",
+      "label": "IC 2581",
+      "kind": "deep-sky",
+      "credit": "DECaPS / Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_2581_%26_NGC_3247_decaps_dr2.jpg",
+      "modified": true
+    },
+    "deep-ic4605": {
+      "file": "images/ic4605.jpg",
+      "label": "IC 4605",
+      "kind": "deep-sky",
+      "credit": "Jschulman555",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_4605_reflection_nebula_in_32_inch_Schulman_telescope.jpg",
+      "modified": true
+    },
+    "deep-ic4604": {
+      "file": "images/ic4604.jpg",
+      "label": "IC 4604",
+      "kind": "deep-sky",
+      "credit": "Ivan Bok",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VdB_105_and_106.jpg",
+      "modified": true
+    },
+    "deep-ngc5138": {
+      "file": "images/ngc5138.jpg",
+      "label": "NGC 5138",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_5138_legacy_dr10.jpg",
+      "modified": true
+    },
+    "deep-ngc6322": {
+      "file": "images/ngc6322.jpg",
+      "label": "NGC 6322",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6322_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc3572": {
+      "file": "images/ngc3572.jpg",
+      "label": "NGC 3572",
+      "kind": "deep-sky",
+      "credit": "ESO/G. Beccari",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_star_cluster_NGC_3572_and_its_dramatic_surroundings.jpg",
+      "modified": true
+    },
+    "deep-ngc2343": {
+      "file": "images/ngc2343.jpg",
+      "label": "NGC 2343",
+      "kind": "deep-sky",
+      "credit": "NASA/JPL Spitzer /GLIMPSE & Melina Thévenot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2343_Spitzer.jpg",
+      "modified": true
+    },
+    "deep-ngc1502": {
+      "file": "images/ngc1502.jpg",
+      "label": "NGC 1502",
+      "kind": "deep-sky",
+      "credit": "StudentAstronomyGroupUoC",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1502_AOFPK.jpg",
+      "modified": true
+    },
+    "deep-ngc2571": {
+      "file": "images/ngc2571.jpg",
+      "label": "NGC 2571",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2571.jpg",
+      "modified": true
+    },
+    "deep-ngc6178": {
+      "file": "images/ngc6178.jpg",
+      "label": "NGC 6178",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6178_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc6425": {
+      "file": "images/ngc6425.jpg",
+      "label": "NGC 6425",
+      "kind": "deep-sky",
+      "credit": "Legacy Surveys / D.Lang (Perimeter Institute) & Meli thev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6425_DECaPS_DR2.jpg",
+      "modified": true
+    },
+    "deep-ngc7082": {
+      "file": "images/ngc7082.jpg",
+      "label": "NGC 7082",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC7082.jpg",
+      "modified": true
+    },
+    "deep-ngc2409": {
+      "file": "images/ngc2409.jpg",
+      "label": "NGC 2409",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2409.jpg",
+      "modified": true
+    },
+    "deep-ic2488": {
+      "file": "images/ic2488.jpg",
+      "label": "IC 2488",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_2488.jpg",
+      "modified": true
+    },
+    "deep-ngc2384": {
+      "file": "images/ngc2384.jpg",
+      "label": "NGC 2384",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2384.jpg",
+      "modified": true
+    },
+    "deep-ngc3680": {
+      "file": "images/ngc3680.jpg",
+      "label": "NGC 3680",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC3680.jpg",
+      "modified": true
+    },
+    "deep-ngc2367": {
+      "file": "images/ngc2367.jpg",
+      "label": "NGC 2367",
+      "kind": "deep-sky",
+      "credit": "ESO/G. Beccari",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_colourful_star_cluster_NGC_2367.jpg",
+      "modified": true
+    },
+    "deep-ngc2395": {
+      "file": "images/ngc2395.jpg",
+      "label": "NGC 2395",
+      "kind": "deep-sky",
+      "credit": "Minnastronomer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2395_October_17_2026.png",
+      "modified": true
+    },
+    "deep-m24": {
+      "file": "images/m24.jpg",
+      "label": "M24",
+      "kind": "messier",
+      "credit": "Roberto Colombari",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier_24_Colombari_crop_invert.jpg",
+      "modified": true
+    },
+    "deep-m45": {
+      "file": "images/m45.jpg",
+      "label": "M45",
+      "kind": "messier",
+      "credit": "NASA, ESA, AURA/Caltech, Palomar Observatory The science team consists of: D. Soderblom and E. Nelan (STScI), F. Benedict and B. Arthur (U. Texas), and B. Jones (Lick Obs.)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pleiades_large.jpg",
+      "modified": true
+    },
+    "deep-ngc2520": {
+      "file": "images/ngc2520.jpg",
+      "label": "NGC 2520",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2520_DSS.jpg",
+      "modified": true,
+      "caption": [
+        501,
+        126,
+        611,
+        187
+      ]
+    },
+    "deep-ic1287": {
+      "file": "images/ic1287.jpg",
+      "label": "IC 1287",
+      "kind": "deep-sky",
+      "credit": "Roberto Mura",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IC_1287_DSS.png",
+      "modified": true
+    },
+    "deep-ngc1778": {
+      "file": "images/ngc1778.jpg",
+      "label": "NGC 1778",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_1778_DSS.jpg",
+      "modified": true,
+      "caption": [
+        466,
+        220,
+        548,
+        242
+      ]
+    },
+    "deep-ngc2251": {
+      "file": "images/ngc2251.jpg",
+      "label": "NGC 2251",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2251.jpg",
+      "modified": true,
+      "caption": [
+        436,
+        225,
+        537,
+        250
+      ]
+    },
+    "deep-ngc2252": {
+      "file": "images/ngc2252.jpg",
+      "label": "NGC 2252",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2252.jpg",
+      "modified": true,
+      "caption": [
+        416,
+        240,
+        514,
+        265
+      ]
+    },
+    "deep-ngc2286": {
+      "file": "images/ngc2286.jpg",
+      "label": "NGC 2286",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2286.jpg",
+      "modified": true,
+      "caption": [
+        482,
+        146,
+        594,
+        172
+      ]
+    },
+    "deep-ngc2335": {
+      "file": "images/ngc2335.jpg",
+      "label": "NGC 2335",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2335_DSS.jpg",
+      "modified": true,
+      "caption": [
+        482,
+        191,
+        578,
+        215
+      ]
+    },
+    "deep-ngc2345": {
+      "file": "images/ngc2345.jpg",
+      "label": "NGC 2345",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2345_DSS.jpg",
+      "modified": true,
+      "caption": [
+        428,
+        161,
+        524,
+        185
+      ]
+    },
+    "deep-ngc2414": {
+      "file": "images/ngc2414.jpg",
+      "label": "NGC 2414",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2414_DSS.jpg",
+      "modified": true,
+      "caption": [
+        518,
+        176,
+        615,
+        210
+      ]
+    },
+    "deep-ngc2482": {
+      "file": "images/ngc2482.jpg",
+      "label": "NGC 2482",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2482_DSS.jpg",
+      "modified": true,
+      "caption": [
+        472,
+        142,
+        571,
+        167
+      ]
+    },
+    "deep-ngc2483": {
+      "file": "images/ngc2483.jpg",
+      "label": "NGC 2483",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2483_DSS.jpg",
+      "modified": true,
+      "caption": [
+        428,
+        138,
+        528,
+        162
+      ]
+    },
+    "deep-ngc2489": {
+      "file": "images/ngc2489.jpg",
+      "label": "NGC 2489",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2489_DSS.jpg",
+      "modified": true,
+      "caption": [
+        455,
+        148,
+        555,
+        173
+      ]
+    },
+    "deep-ngc2645": {
+      "file": "images/ngc2645.jpg",
+      "label": "NGC 2645",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2645_DSS.jpg",
+      "modified": true,
+      "caption": [
+        506,
+        223,
+        585,
+        244
+      ]
+    },
+    "deep-ngc2669": {
+      "file": "images/ngc2669.jpg",
+      "label": "NGC 2669",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2669_DSS.jpg",
+      "modified": true,
+      "caption": [
+        507,
+        230,
+        593,
+        253
+      ]
+    },
+    "deep-ngc2670": {
+      "file": "images/ngc2670.jpg",
+      "label": "NGC 2670",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2670_DSS.jpg",
+      "modified": true,
+      "caption": [
+        521,
+        227,
+        608,
+        249
+      ]
+    },
+    "deep-ngc2910": {
+      "file": "images/ngc2910.jpg",
+      "label": "NGC 2910",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2910_DSS.jpg",
+      "modified": true,
+      "caption": [
+        547,
+        192,
+        623,
+        221
+      ]
+    },
+    "deep-ngc3330": {
+      "file": "images/ngc3330.jpg",
+      "label": "NGC 3330",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_3330_DSS_Positioin.jpg",
+      "modified": true,
+      "drawnStars": 170
+    },
+    "deep-ngc3519": {
+      "file": "images/ngc3519.jpg",
+      "label": "NGC 3519",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_3519_DSS.jpg",
+      "modified": true,
+      "caption": [
+        475,
+        262,
+        546,
+        283
+      ]
+    },
+    "deep-ngc6235": {
+      "file": "images/ngc6235.jpg",
+      "label": "NGC 6235",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6235_SDSS2.jpg",
+      "modified": true,
+      "caption": [
+        624,
+        93,
+        724,
+        121
+      ]
+    },
+    "deep-ngc6259": {
+      "file": "images/ngc6259.jpg",
+      "label": "NGC 6259",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6250_59_DSS_Position.png",
+      "modified": true,
+      "drawnStars": 170
+    },
+    "deep-ngc6546": {
+      "file": "images/ngc6546.jpg",
+      "label": "NGC 6546",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6546_PanS.jpg",
+      "modified": true,
+      "caption": [
+        567,
+        89,
+        658,
+        115
+      ]
+    },
+    "deep-ngc6647": {
+      "file": "images/ngc6647.jpg",
+      "label": "NGC 6647",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6647_PanS.jpg",
+      "modified": true,
+      "caption": [
+        586,
+        70,
+        683,
+        94
+      ]
+    },
+    "deep-ngc6716": {
+      "file": "images/ngc6716.jpg",
+      "label": "NGC 6716",
+      "kind": "deep-sky",
+      "credit": "Yu-Hang Kuo",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6716.jpg",
+      "modified": true
+    },
+    "deep-ngc6883": {
+      "file": "images/ngc6883.jpg",
+      "label": "NGC 6883",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6883_2MASS.jpg",
+      "modified": true,
+      "caption": [
+        562,
+        101,
+        647,
+        123
+      ]
+    },
+    "deep-ngc7039": {
+      "file": "images/ngc7039.jpg",
+      "label": "NGC 7039",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7039_PanS.jpg",
+      "modified": true,
+      "caption": [
+        586,
+        134,
+        675,
+        165
+      ]
+    },
+    "deep-ngc7234": {
+      "file": "images/ngc7234.jpg",
+      "label": "NGC 7234",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_7234_35_SDDS2.jpg",
+      "modified": true,
+      "caption": [
+        434,
+        247,
+        596,
+        293
+      ]
+    },
+    "deep-ngc2396": {
+      "file": "images/ngc2396.jpg",
+      "label": "NGC 2396",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2396_DSS.png",
+      "modified": true,
+      "caption": [
+        503,
+        142,
+        614,
+        172
+      ]
+    },
+    "deep-ngc2533": {
+      "file": "images/ngc2533.jpg",
+      "label": "NGC 2533",
+      "kind": "deep-sky",
+      "credit": "Donald Pelletier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_2533_DSS.jpg",
+      "modified": true,
+      "caption": [
+        496,
+        243,
+        600,
+        269
+      ]
+    },
+    "deep-ngc6374": {
+      "file": "images/ngc6374.jpg",
+      "label": "NGC 6374",
+      "kind": "deep-sky",
+      "credit": "Yu-Hang Kuo",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6383.jpg",
+      "modified": true
+    },
+    "deep-ngc5866": {
+      "file": "images/ngc5866.jpg",
+      "label": "NGC 5866",
+      "kind": "deep-sky",
+      "credit": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ngc5866_hst_big.jpg",
+      "modified": true
+    }
+  }
+}

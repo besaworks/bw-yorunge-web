@@ -1,0 +1,242 @@
+{
+  "events": [
+    {
+      "id": "geminids-2026",
+      "title": "Geminid meteor shower",
+      "start": "2026-12-14T02:00:00Z",
+      "end": "2026-12-14T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 7.47,
+        "dec": 32.3
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "One of the strongest showers of the year, with up to 100 meteors per hour. Look toward Gemini from a dark site.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "quadrantids-2027",
+      "title": "Quadrantid meteor shower",
+      "start": "2027-01-03T20:00:00Z",
+      "end": "2027-01-04T02:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 15.3,
+        "dec": 49.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "A winter shower with a short, sharp peak. Look northeast around midnight.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "penumbral-lunar-eclipse-2027",
+      "title": "Penumbral lunar eclipse",
+      "start": "2027-02-20T21:00:00Z",
+      "end": "2027-02-21T01:00:00Z",
+      "target": {
+        "kind": "body",
+        "body": "moon"
+      },
+      "minAltitude": 5,
+      "maxSunAltitude": -6,
+      "kind": "eclipse",
+      "description": "The Moon passes through Earth's penumbra. The dimming is subtle; observe patiently.",
+      "source": "NASA GSFC Eclipse Catalog"
+    },
+    {
+      "id": "lyrids-2027",
+      "title": "Lyrid meteor shower",
+      "start": "2027-04-22T22:00:00Z",
+      "end": "2027-04-23T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 18.1,
+        "dec": 34.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "A spring shower known for fast, bright meteors. Look toward Lyra after midnight.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "eta-aquariids-2027",
+      "title": "Eta Aquariid meteor shower",
+      "start": "2027-05-06T02:00:00Z",
+      "end": "2027-05-06T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 22.5,
+        "dec": -1.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Fast meteors from Halley's Comet dust. Look toward the eastern horizon before dawn.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "delta-aquariids-2027",
+      "title": "Delta Aquariid meteor shower",
+      "start": "2027-07-30T01:00:00Z",
+      "end": "2027-07-30T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 22.67,
+        "dec": -16.4
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "A low-rate shower spread over late July. Scan the southern horizon after midnight.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "solar-eclipse-2027",
+      "title": "Partial solar eclipse",
+      "start": "2027-08-02T10:00:00Z",
+      "end": "2027-08-02T12:00:00Z",
+      "target": {
+        "kind": "body",
+        "body": "sun"
+      },
+      "minAltitude": 10,
+      "maxSunAltitude": 90,
+      "kind": "eclipse",
+      "description": "A partial solar eclipse visible from Türkiye. Never look at the Sun directly; use a certified filter.",
+      "source": "NASA GSFC Eclipse Catalog"
+    },
+    {
+      "id": "perseids-2027",
+      "title": "Perseid meteor shower",
+      "start": "2027-08-12T22:00:00Z",
+      "end": "2027-08-13T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.1,
+        "dec": 58.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "The most popular summer shower. From a dark site you can see dozens of meteors per hour.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "draconids-2027",
+      "title": "Draconid meteor shower",
+      "start": "2027-10-08T18:00:00Z",
+      "end": "2027-10-08T22:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 17.47,
+        "dec": 54.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "A short, variable evening peak toward the northwest. Some years bring surprise outbursts.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "orionids-2027",
+      "title": "Orionid meteor shower",
+      "start": "2027-10-21T20:00:00Z",
+      "end": "2027-10-22T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 6.35,
+        "dec": 15.5
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteors from Halley's Comet dust. Look toward Orion after midnight.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "southern-taurids-2027",
+      "title": "Southern Taurid meteor shower",
+      "start": "2027-11-05T00:00:00Z",
+      "end": "2027-11-05T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.53,
+        "dec": 13.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Slow, bright meteors from the southern branch of the Taurid stream; they rise in the east around midnight.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "northern-taurids-2027",
+      "title": "Northern Taurid meteor shower",
+      "start": "2027-11-12T00:00:00Z",
+      "end": "2027-11-12T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.87,
+        "dec": 22.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Slow, bright meteors at the same time as the Southern Taurids; look east-southeast after midnight.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "leonids-2027",
+      "title": "Leonid meteor shower",
+      "start": "2027-11-17T23:00:00Z",
+      "end": "2027-11-18T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 10.2,
+        "dec": 21.6
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Fast meteors radiating from Leo. Look east after midnight.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "geminids-2027",
+      "title": "Geminid meteor shower",
+      "start": "2027-12-14T02:00:00Z",
+      "end": "2027-12-14T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 7.47,
+        "dec": 32.3
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "One of the strongest showers of the year. Look toward Gemini from a dark site.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "ursids-2027",
+      "title": "Ursid meteor shower",
+      "start": "2027-12-22T00:00:00Z",
+      "end": "2027-12-22T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 14.47,
+        "dec": 75.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "A small, crisp winter shower around Ursa Major. Look north through the night.",
+      "source": "IMO Meteor Shower Calendar"
+    }
+  ]
+}

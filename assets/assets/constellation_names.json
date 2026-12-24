@@ -1,0 +1,797 @@
+{
+ "source": "d3-celestial (BSD-3-Clause); en = IAU Latin names; pt maintained in-repo",
+ "names": {
+  "And": {
+   "en": "Andromeda",
+   "de": "Andromeda",
+   "es": "Andrómeda",
+   "fr": "Andromède",
+   "it": "Andromeda",
+   "tr": "Andromeda",
+   "pt": "Andrômeda"
+  },
+  "Ant": {
+   "en": "Antlia",
+   "de": "Luftpumpe",
+   "es": "Máquina Neumática",
+   "fr": "Machine Pneumatique",
+   "it": "Macchina Pneumatica",
+   "tr": "Pompa",
+   "pt": "Máquina Pneumática"
+  },
+  "Aps": {
+   "en": "Apus",
+   "de": "Paradiesvogel",
+   "es": "Ave del Paraíso",
+   "fr": "Oiseau de Paradis",
+   "it": "Uccello del Paradiso",
+   "tr": "Cennetkuşu",
+   "pt": "Ave-do-Paraíso"
+  },
+  "Aqr": {
+   "en": "Aquarius",
+   "de": "Wassermann",
+   "es": "Acuario",
+   "fr": "Verseau",
+   "it": "Acquario",
+   "tr": "Kova",
+   "pt": "Aquário"
+  },
+  "Aql": {
+   "en": "Aquila",
+   "de": "Adler",
+   "es": "Águila",
+   "fr": "Aigle",
+   "it": "Aquila",
+   "tr": "Kartal",
+   "pt": "Águia"
+  },
+  "Ara": {
+   "en": "Ara",
+   "de": "Altar",
+   "es": "Altar",
+   "fr": "Autel",
+   "it": "Altare",
+   "tr": "Sunak",
+   "pt": "Altar"
+  },
+  "Ari": {
+   "en": "Aries",
+   "de": "Widder",
+   "es": "Carnero",
+   "fr": "Bélier",
+   "it": "Ariete",
+   "tr": "Koç",
+   "pt": "Carneiro"
+  },
+  "Aur": {
+   "en": "Auriga",
+   "de": "Fuhrmann",
+   "es": "Cochero",
+   "fr": "Cocher",
+   "it": "Auriga",
+   "tr": "Arabacı",
+   "pt": "Cocheiro"
+  },
+  "Boo": {
+   "en": "Boötes",
+   "de": "Bärenhüter",
+   "es": "Boyero",
+   "fr": "Bouvier",
+   "it": "Boote",
+   "tr": "Çoban",
+   "pt": "Boieiro"
+  },
+  "Cae": {
+   "en": "Caelum",
+   "de": "Grabstichel",
+   "es": "Cincel",
+   "fr": "Burin",
+   "it": "Bulino dello Incisore",
+   "tr": "Çelikkalem",
+   "pt": "Buril"
+  },
+  "Cam": {
+   "en": "Camelopardalis",
+   "de": "Giraffe",
+   "es": "Jirafa",
+   "fr": "Girafe",
+   "it": "Giraffa",
+   "tr": "Zürafa",
+   "pt": "Girafa"
+  },
+  "Cnc": {
+   "en": "Cancer",
+   "de": "Krebs",
+   "es": "Cangrejo",
+   "fr": "Cancer",
+   "it": "Cancro",
+   "tr": "Yengeç",
+   "pt": "Caranguejo"
+  },
+  "CVn": {
+   "en": "Canes Venatici",
+   "de": "Jagdhunde",
+   "es": "Lebreles",
+   "fr": "Chiens de Chasse",
+   "it": "Cani da Caccia",
+   "tr": "Av Köpekleri",
+   "pt": "Cães de Caça"
+  },
+  "CMa": {
+   "en": "Canis Major",
+   "de": "Großer Hund",
+   "es": "Perro Mayor",
+   "fr": "Grand Chien",
+   "it": "Cane Maggiore",
+   "tr": "Büyük Köpek",
+   "pt": "Cão Maior"
+  },
+  "CMi": {
+   "en": "Canis Minor",
+   "de": "Kleiner Hund",
+   "es": "Perro Menor",
+   "fr": "Petit Chien",
+   "it": "Cane Minore",
+   "tr": "Küçük Köpek",
+   "pt": "Cão Menor"
+  },
+  "Cap": {
+   "en": "Capricornus",
+   "de": "Steinbock",
+   "es": "Capricornio",
+   "fr": "Capricorne",
+   "it": "Capricorno",
+   "tr": "Oğlak",
+   "pt": "Capricórnio"
+  },
+  "Car": {
+   "en": "Carina",
+   "de": "Kiel des Schiffs",
+   "es": "Carina",
+   "fr": "Carène",
+   "it": "Carena",
+   "tr": "Karina",
+   "pt": "Quilha"
+  },
+  "Cas": {
+   "en": "Cassiopeia",
+   "de": "Kassiopeia",
+   "es": "Casiopea",
+   "fr": "Cassiopée",
+   "it": "Cassiopeia",
+   "tr": "Koltuk",
+   "pt": "Cassiopeia"
+  },
+  "Cen": {
+   "en": "Centaurus",
+   "de": "Zentaur",
+   "es": "Centauro",
+   "fr": "Centaure",
+   "it": "Centauro",
+   "tr": "Erboğa",
+   "pt": "Centauro"
+  },
+  "Cep": {
+   "en": "Cepheus",
+   "de": "Kepheus",
+   "es": "Cefeo",
+   "fr": "Céphée",
+   "it": "Cefeo",
+   "tr": "Kral",
+   "pt": "Cefeu"
+  },
+  "Cet": {
+   "en": "Cetus",
+   "de": "Walfisch",
+   "es": "Ballena",
+   "fr": "Baleine",
+   "it": "Balena",
+   "tr": "Balina",
+   "pt": "Baleia"
+  },
+  "Cha": {
+   "en": "Chamaeleon",
+   "de": "Chamäleon",
+   "es": "Camaleón",
+   "fr": "Caméléon",
+   "it": "Camaleonte",
+   "tr": "Bukalemun",
+   "pt": "Camaleão"
+  },
+  "Cir": {
+   "en": "Circinus",
+   "de": "Zirkel",
+   "es": "Compás",
+   "fr": "Compas",
+   "it": "Compasso",
+   "tr": "Pergel",
+   "pt": "Compasso"
+  },
+  "Col": {
+   "en": "Columba",
+   "de": "Taube",
+   "es": "Paloma",
+   "fr": "Colombe",
+   "it": "Colomba",
+   "tr": "Güvercin",
+   "pt": "Pomba"
+  },
+  "Com": {
+   "en": "Coma Berenices",
+   "de": "Haar der Berenike",
+   "es": "Pelo de Berenice",
+   "fr": "Chevelure de Bérénice",
+   "it": "Chioma di Berenice",
+   "tr": "Berenis'in Saçı",
+   "pt": "Cabeleira de Berenice"
+  },
+  "CrA": {
+   "en": "Corona Austrina",
+   "de": "Südliche Krone",
+   "es": "Corona Austral",
+   "fr": "Couronne Australe",
+   "it": "Corona Australe",
+   "tr": "Güneytacı",
+   "pt": "Coroa Austral"
+  },
+  "CrB": {
+   "en": "Corona Borealis",
+   "de": "Nördliche Krone",
+   "es": "Corona Boreal",
+   "fr": "Couronne Boréale",
+   "it": "Corona Boreale",
+   "tr": "Kuzeytacı",
+   "pt": "Coroa Boreal"
+  },
+  "Crv": {
+   "en": "Corvus",
+   "de": "Rabe",
+   "es": "Cuervo",
+   "fr": "Corbeau",
+   "it": "Corvo",
+   "tr": "Karga",
+   "pt": "Corvo"
+  },
+  "Crt": {
+   "en": "Crater",
+   "de": "Becher",
+   "es": "Copa",
+   "fr": "Coupe",
+   "it": "Coppa",
+   "tr": "Kupa",
+   "pt": "Taça"
+  },
+  "Cru": {
+   "en": "Crux",
+   "de": "Kreuz des Südens",
+   "es": "Cruz del Sur",
+   "fr": "Croix du Sud",
+   "it": "Croce del Sud",
+   "tr": "Güney Haçı",
+   "pt": "Cruzeiro do Sul"
+  },
+  "Cyg": {
+   "en": "Cygnus",
+   "de": "Schwan",
+   "es": "Cisne",
+   "fr": "Cygne",
+   "it": "Cigno",
+   "tr": "Kuğu",
+   "pt": "Cisne"
+  },
+  "Del": {
+   "en": "Delphinus",
+   "de": "Delphin",
+   "es": "Delfín",
+   "fr": "Dauphin",
+   "it": "Delfino",
+   "tr": "Yunus",
+   "pt": "Golfinho"
+  },
+  "Dor": {
+   "en": "Dorado",
+   "de": "Goldfisch",
+   "es": "Pez dorado",
+   "fr": "Dorade",
+   "it": "Pesce Dorato",
+   "tr": "Kılıçbalığı",
+   "pt": "Dourado"
+  },
+  "Dra": {
+   "en": "Draco",
+   "de": "Drache",
+   "es": "Dragón",
+   "fr": "Dragon",
+   "it": "Dragone",
+   "tr": "Ejderha",
+   "pt": "Dragão"
+  },
+  "Equ": {
+   "en": "Equuleus",
+   "de": "Füllen",
+   "es": "Caballito",
+   "fr": "Petit Cheval",
+   "it": "Cavallo",
+   "tr": "Tay",
+   "pt": "Cavalo Menor"
+  },
+  "Eri": {
+   "en": "Eridanus",
+   "de": "Eridanus",
+   "es": "Erídano",
+   "fr": "Eridan",
+   "it": "Fiume Eridano",
+   "tr": "Irmak",
+   "pt": "Erídano"
+  },
+  "For": {
+   "en": "Fornax",
+   "de": "Chemischer Ofen",
+   "es": "Horno",
+   "fr": "Fourneau",
+   "it": "Fornace",
+   "tr": "Ocak",
+   "pt": "Fornalha"
+  },
+  "Gem": {
+   "en": "Gemini",
+   "de": "Zwillinge",
+   "es": "Gemelos",
+   "fr": "Gémeaux",
+   "it": "Gemelli",
+   "tr": "İkizler",
+   "pt": "Gêmeos"
+  },
+  "Gru": {
+   "en": "Grus",
+   "de": "Kranich",
+   "es": "Grulla",
+   "fr": "Grue",
+   "it": "Gru",
+   "tr": "Turna",
+   "pt": "Grou"
+  },
+  "Her": {
+   "en": "Hercules",
+   "de": "Herkules",
+   "es": "Hércules",
+   "fr": "Hercule",
+   "it": "Ercole",
+   "tr": "Herkül",
+   "pt": "Hércules"
+  },
+  "Hor": {
+   "en": "Horologium",
+   "de": "Pendeluhr",
+   "es": "Reloj",
+   "fr": "Horloge",
+   "it": "Orologio",
+   "tr": "Saat",
+   "pt": "Relógio"
+  },
+  "Hya": {
+   "en": "Hydra",
+   "de": "Wasserschlange",
+   "es": "Hidra",
+   "fr": "Hydre Femelle",
+   "it": "Idra femmina",
+   "tr": "Su Yılanı",
+   "pt": "Hidra"
+  },
+  "Hyi": {
+   "en": "Hydrus",
+   "de": "Kleine Männliche Wasserschlange",
+   "es": "Hidra Macho",
+   "fr": "Hydre Mâle",
+   "it": "Idra maschio",
+   "tr": "Küçük Su Yılanı",
+   "pt": "Hidra Macho"
+  },
+  "Ind": {
+   "en": "Indus",
+   "de": "Inder",
+   "es": "Indio",
+   "fr": "Indien",
+   "it": "Indiano",
+   "tr": "Hintli",
+   "pt": "Índio"
+  },
+  "Lac": {
+   "en": "Lacerta",
+   "de": "Eidechse",
+   "es": "Lagarto",
+   "fr": "Lézard",
+   "it": "Lucertola",
+   "tr": "Kertenkele",
+   "pt": "Lagarto"
+  },
+  "Leo": {
+   "en": "Leo",
+   "de": "Löwe",
+   "es": "León",
+   "fr": "Lion",
+   "it": "Leone",
+   "tr": "Aslan",
+   "pt": "Leão"
+  },
+  "LMi": {
+   "en": "Leo Minor",
+   "de": "Kleiner Löwe",
+   "es": "León Menor",
+   "fr": "Petit Lion",
+   "it": "Leone Minore",
+   "tr": "Küçük Aslan",
+   "pt": "Leão Menor"
+  },
+  "Lep": {
+   "en": "Lepus",
+   "de": "Hase",
+   "es": "Liebre",
+   "fr": "Lièvre",
+   "it": "Lepre",
+   "tr": "Tavşan",
+   "pt": "Lebre"
+  },
+  "Lib": {
+   "en": "Libra",
+   "de": "Waage",
+   "es": "Balanza",
+   "fr": "Balance",
+   "it": "Bilancia",
+   "tr": "Terazi",
+   "pt": "Balança"
+  },
+  "Lup": {
+   "en": "Lupus",
+   "de": "Wolf",
+   "es": "Lobo",
+   "fr": "Loup",
+   "it": "Lupo",
+   "tr": "Kurt",
+   "pt": "Lobo"
+  },
+  "Lyn": {
+   "en": "Lynx",
+   "de": "Luchs",
+   "es": "Lince",
+   "fr": "Lynx",
+   "it": "Lince",
+   "tr": "Vaşak",
+   "pt": "Lince"
+  },
+  "Lyr": {
+   "en": "Lyra",
+   "de": "Leier",
+   "es": "Lira",
+   "fr": "Lyre",
+   "it": "Lira",
+   "tr": "Çalgı",
+   "pt": "Lira"
+  },
+  "Men": {
+   "en": "Mensa",
+   "de": "Tafelberg",
+   "es": "Mesa",
+   "fr": "Table",
+   "it": "Mensa",
+   "tr": "Masa",
+   "pt": "Mesa"
+  },
+  "Mic": {
+   "en": "Microscopium",
+   "de": "Mikroskop",
+   "es": "Microscopio",
+   "fr": "Microscope",
+   "it": "Microscopio",
+   "tr": "Mikroskop",
+   "pt": "Microscópio"
+  },
+  "Mon": {
+   "en": "Monoceros",
+   "de": "Einhorn",
+   "es": "Unicornio",
+   "fr": "Licorne",
+   "it": "Unicorno",
+   "tr": "Tekboynuz",
+   "pt": "Unicórnio"
+  },
+  "Mus": {
+   "en": "Musca",
+   "de": "Fliege",
+   "es": "Mosca",
+   "fr": "Mouche",
+   "it": "Mosca",
+   "tr": "Sinek",
+   "pt": "Mosca"
+  },
+  "Nor": {
+   "en": "Norma",
+   "de": "Winkelmaß",
+   "es": "Escuadra",
+   "fr": "Règle",
+   "it": "Squadra",
+   "tr": "Cetvel",
+   "pt": "Régua"
+  },
+  "Oct": {
+   "en": "Octans",
+   "de": "Oktant",
+   "es": "Octante",
+   "fr": "Octant",
+   "it": "Ottante",
+   "tr": "Sekizlik",
+   "pt": "Oitante"
+  },
+  "Oph": {
+   "en": "Ophiuchus",
+   "de": "Schlangenträger",
+   "es": "Ofiuco",
+   "fr": "Ophiuchus",
+   "it": "Ofiucho",
+   "tr": "Yılancı",
+   "pt": "Serpentário"
+  },
+  "Ori": {
+   "en": "Orion",
+   "de": "Orion",
+   "es": "Orión",
+   "fr": "Orion",
+   "it": "Orione",
+   "tr": "Avcı",
+   "pt": "Órion"
+  },
+  "Pav": {
+   "en": "Pavo",
+   "de": "Pfau",
+   "es": "Pavo",
+   "fr": "Paon",
+   "it": "Pavone",
+   "tr": "Tavus",
+   "pt": "Pavão"
+  },
+  "Peg": {
+   "en": "Pegasus",
+   "de": "Pegasus",
+   "es": "Pegaso",
+   "fr": "Pégase",
+   "it": "Pegaso",
+   "tr": "Kanatlı At",
+   "pt": "Pégaso"
+  },
+  "Per": {
+   "en": "Perseus",
+   "de": "Perseus",
+   "es": "Perseo",
+   "fr": "Persée",
+   "it": "Perseo",
+   "tr": "Kahraman",
+   "pt": "Perseu"
+  },
+  "Phe": {
+   "en": "Phoenix",
+   "de": "Phoenix",
+   "es": "Fénix",
+   "fr": "Phénix",
+   "it": "Fenice",
+   "tr": "Anka",
+   "pt": "Fênix"
+  },
+  "Pic": {
+   "en": "Pictor",
+   "de": "Maler",
+   "es": "Paleta del Pintor",
+   "fr": "Peintre",
+   "it": "Pittore",
+   "tr": "Ressam",
+   "pt": "Pintor"
+  },
+  "Psc": {
+   "en": "Pisces",
+   "de": "Fische",
+   "es": "Peces",
+   "fr": "Poissons",
+   "it": "Pesci",
+   "tr": "Balık",
+   "pt": "Peixes"
+  },
+  "PsA": {
+   "en": "Piscis Austrinus",
+   "de": "Südlicher Fisch",
+   "es": "Pez Austral",
+   "fr": "Poisson Austral",
+   "it": "Pesce Australe",
+   "tr": "Güneybalığı",
+   "pt": "Peixe Austral"
+  },
+  "Pup": {
+   "en": "Puppis",
+   "de": "Achterdeck",
+   "es": "Popa",
+   "fr": "Poupe",
+   "it": "Poppa",
+   "tr": "Pupa",
+   "pt": "Popa"
+  },
+  "Pyx": {
+   "en": "Pyxis",
+   "de": "Schiffskompass",
+   "es": "Brújula",
+   "fr": "Boussole",
+   "it": "Bussola",
+   "tr": "Kumpas",
+   "pt": "Bússola"
+  },
+  "Ret": {
+   "en": "Reticulum",
+   "de": "Netz",
+   "es": "Retículo",
+   "fr": "Réticule",
+   "it": "Reticolo",
+   "tr": "Ağcık",
+   "pt": "Retículo"
+  },
+  "Sge": {
+   "en": "Sagitta",
+   "de": "Pfeil",
+   "es": "Flecha",
+   "fr": "Flèche",
+   "it": "Freccia",
+   "tr": "Okçuk",
+   "pt": "Flecha"
+  },
+  "Sgr": {
+   "en": "Sagittarius",
+   "de": "Schütze",
+   "es": "Sagitario",
+   "fr": "Sagittaire",
+   "it": "Sagittario",
+   "tr": "Yay",
+   "pt": "Sagitário"
+  },
+  "Sco": {
+   "en": "Scorpius",
+   "de": "Skorpion",
+   "es": "Escorpión",
+   "fr": "Scorpion",
+   "it": "Scorpione",
+   "tr": "Akrep",
+   "pt": "Escorpião"
+  },
+  "Scl": {
+   "en": "Sculptor",
+   "de": "Bildhauer",
+   "es": "Escultor",
+   "fr": "Sculpteur",
+   "it": "Scultore",
+   "tr": "Heykeltraş",
+   "pt": "Escultor"
+  },
+  "Sct": {
+   "en": "Scutum",
+   "de": "Schild",
+   "es": "Escudo",
+   "fr": "Écu de Sobieski",
+   "it": "Scudo",
+   "tr": "Kalkan",
+   "pt": "Escudo"
+  },
+  "Ser": {
+   "en": "Serpens",
+   "de": "Schlange",
+   "es": "Serpiente",
+   "fr": "Serpent",
+   "it": "Serpente",
+   "tr": "Yılan",
+   "pt": "Serpente"
+  },
+  "Sex": {
+   "en": "Sextans",
+   "de": "Sextant",
+   "es": "Sextante",
+   "fr": "Sextant",
+   "it": "Sestante",
+   "tr": "Altılık",
+   "pt": "Sextante"
+  },
+  "Tau": {
+   "en": "Taurus",
+   "de": "Stier",
+   "es": "Toro",
+   "fr": "Taureau",
+   "it": "Toro",
+   "tr": "Boğa",
+   "pt": "Touro"
+  },
+  "Tel": {
+   "en": "Telescopium",
+   "de": "Teleskop",
+   "es": "Telescopio",
+   "fr": "Télescope",
+   "it": "Telescopio",
+   "tr": "Dürbün",
+   "pt": "Telescópio"
+  },
+  "Tri": {
+   "en": "Triangulum",
+   "de": "Dreieck",
+   "es": "Triángulo",
+   "fr": "Triangle",
+   "it": "Triangolo",
+   "tr": "Üçgen",
+   "pt": "Triângulo"
+  },
+  "TrA": {
+   "en": "Triangulum Australe",
+   "de": "Südliches Dreieck",
+   "es": "Triángulo Austral",
+   "fr": "Triangle Austral",
+   "it": "Triangolo Australe",
+   "tr": "Güney Üçgeni",
+   "pt": "Triângulo Austral"
+  },
+  "Tuc": {
+   "en": "Tucana",
+   "de": "Tukan",
+   "es": "Tucán",
+   "fr": "Toucan",
+   "it": "Tucano",
+   "tr": "Tukan",
+   "pt": "Tucano"
+  },
+  "UMa": {
+   "en": "Ursa Major",
+   "de": "Großer Bär",
+   "es": "Osa Mayor",
+   "fr": "Grande Ourse",
+   "it": "Orsa Maggiore",
+   "tr": "Büyük Ayı",
+   "pt": "Ursa Maior"
+  },
+  "UMi": {
+   "en": "Ursa Minor",
+   "de": "Kleiner Bär",
+   "es": "Osa Menor",
+   "fr": "Petite Ourse",
+   "it": "Orsa Minore",
+   "tr": "Küçük Ayı",
+   "pt": "Ursa Menor"
+  },
+  "Vel": {
+   "en": "Vela",
+   "de": "Segel",
+   "es": "Vela",
+   "fr": "Voiles",
+   "it": "Vela",
+   "tr": "Yelken",
+   "pt": "Vela"
+  },
+  "Vir": {
+   "en": "Virgo",
+   "de": "Jungfrau",
+   "es": "Virgen",
+   "fr": "Vierge",
+   "it": "Vergine",
+   "tr": "Başak",
+   "pt": "Virgem"
+  },
+  "Vol": {
+   "en": "Volans",
+   "de": "Fliegender Fisch",
+   "es": "Pez Volador",
+   "fr": "Poisson Volant",
+   "it": "Pesce volante",
+   "tr": "Uçanbalık",
+   "pt": "Peixe Voador"
+  },
+  "Vul": {
+   "en": "Vulpecula",
+   "de": "Fuchs",
+   "es": "Zorra",
+   "fr": "Petit Renard",
+   "it": "Volpetta",
+   "tr": "Tilkicik",
+   "pt": "Raposa"
+  }
+ }
+}

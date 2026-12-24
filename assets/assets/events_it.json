@@ -1,0 +1,242 @@
+{
+  "events": [
+    {
+      "id": "geminids-2026",
+      "title": "Sciame meteorico delle Geminidi",
+      "start": "2026-12-14T02:00:00Z",
+      "end": "2026-12-14T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 7.47,
+        "dec": 32.3
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Uno degli sciami più intensi dell'anno, fino a 100 meteore all'ora. Guarda verso i Gemelli da un luogo buio.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "quadrantids-2027",
+      "title": "Sciame meteorico delle Quadrantidi",
+      "start": "2027-01-03T20:00:00Z",
+      "end": "2027-01-04T02:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 15.3,
+        "dec": 49.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Uno sciame invernale con un picco breve e netto. Guarda verso nord-est intorno a mezzanotte.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "penumbral-lunar-eclipse-2027",
+      "title": "Eclissi lunare di penombra",
+      "start": "2027-02-20T21:00:00Z",
+      "end": "2027-02-21T01:00:00Z",
+      "target": {
+        "kind": "body",
+        "body": "moon"
+      },
+      "minAltitude": 5,
+      "maxSunAltitude": -6,
+      "kind": "eclipse",
+      "description": "La Luna attraversa la penombra terrestre. L'oscuramento è sottile; osserva con pazienza.",
+      "source": "NASA GSFC Eclipse Catalog"
+    },
+    {
+      "id": "lyrids-2027",
+      "title": "Sciame meteorico delle Liridi",
+      "start": "2027-04-22T22:00:00Z",
+      "end": "2027-04-23T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 18.1,
+        "dec": 34.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Uno sciame primaverile noto per le meteore veloci e luminose. Guarda verso la Lira dopo mezzanotte.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "eta-aquariids-2027",
+      "title": "Sciame meteorico delle Eta Aquaridi",
+      "start": "2027-05-06T02:00:00Z",
+      "end": "2027-05-06T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 22.5,
+        "dec": -1.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteore veloci dalla polvere della cometa di Halley. Guarda verso l'orizzonte est prima dell'alba.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "delta-aquariids-2027",
+      "title": "Sciame meteorico delle Delta Aquaridi",
+      "start": "2027-07-30T01:00:00Z",
+      "end": "2027-07-30T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 22.67,
+        "dec": -16.4
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Uno sciame debole distribuito a fine luglio. Esplora l'orizzonte sud dopo mezzanotte.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "solar-eclipse-2027",
+      "title": "Eclissi solare parziale",
+      "start": "2027-08-02T10:00:00Z",
+      "end": "2027-08-02T12:00:00Z",
+      "target": {
+        "kind": "body",
+        "body": "sun"
+      },
+      "minAltitude": 10,
+      "maxSunAltitude": 90,
+      "kind": "eclipse",
+      "description": "Un'eclissi solare parziale visibile dalla Turchia. Non guardare mai il Sole direttamente; usa un filtro certificato.",
+      "source": "NASA GSFC Eclipse Catalog"
+    },
+    {
+      "id": "perseids-2027",
+      "title": "Sciame meteorico delle Perseidi",
+      "start": "2027-08-12T22:00:00Z",
+      "end": "2027-08-13T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.1,
+        "dec": 58.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Lo sciame estivo più amato. Da un luogo buio si vedono decine di meteore all'ora.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "draconids-2027",
+      "title": "Sciame meteorico delle Draconidi",
+      "start": "2027-10-08T18:00:00Z",
+      "end": "2027-10-08T22:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 17.47,
+        "dec": 54.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Un picco serale breve e variabile verso nord-ovest. Alcuni anni portano improvvise esplosioni.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "orionids-2027",
+      "title": "Sciame meteorico delle Orionidi",
+      "start": "2027-10-21T20:00:00Z",
+      "end": "2027-10-22T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 6.35,
+        "dec": 15.5
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteore dalla polvere della cometa di Halley. Guarda verso Orione dopo mezzanotte.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "southern-taurids-2027",
+      "title": "Tauridi meridionali",
+      "start": "2027-11-05T00:00:00Z",
+      "end": "2027-11-05T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.53,
+        "dec": 13.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteore lente e luminose del ramo sud delle Tauridi; sorgono a est verso mezzanotte.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "northern-taurids-2027",
+      "title": "Tauridi settentrionali",
+      "start": "2027-11-12T00:00:00Z",
+      "end": "2027-11-12T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 3.87,
+        "dec": 22.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteore lente e luminose insieme alle Tauridi meridionali; guarda verso est-sud-est dopo mezzanotte.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "leonids-2027",
+      "title": "Sciame meteorico delle Leonidi",
+      "start": "2027-11-17T23:00:00Z",
+      "end": "2027-11-18T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 10.2,
+        "dec": 21.6
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Meteore veloci che irradiano dal Leone. Guarda a est dopo mezzanotte.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "geminids-2027",
+      "title": "Sciame meteorico delle Geminidi",
+      "start": "2027-12-14T02:00:00Z",
+      "end": "2027-12-14T05:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 7.47,
+        "dec": 32.3
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Uno degli sciami più intensi dell'anno. Guarda verso i Gemelli da un luogo buio.",
+      "source": "IMO Meteor Shower Calendar"
+    },
+    {
+      "id": "ursids-2027",
+      "title": "Sciame meteorico delle Ursidi",
+      "start": "2027-12-22T00:00:00Z",
+      "end": "2027-12-22T04:00:00Z",
+      "target": {
+        "kind": "radec",
+        "ra": 14.47,
+        "dec": 75.0
+      },
+      "minAltitude": 20,
+      "maxSunAltitude": -12,
+      "kind": "meteor",
+      "description": "Un piccolo e nitido sciame invernale intorno all'Orsa Maggiore. Guarda a nord per tutta la notte.",
+      "source": "IMO Meteor Shower Calendar"
+    }
+  ]
+}

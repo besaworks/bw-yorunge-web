@@ -1,0 +1,4606 @@
+{
+  "journeys": [
+    {
+      "id": "solar-system",
+      "title": "Tour do sistema solar",
+      "subtitle": "Da nossa estrela aos gigantes com anéis",
+      "stops": [
+        {
+          "targetId": "body-sun",
+          "title": "Sol",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "body-moon",
+          "title": "Lua",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "body-mercury",
+          "title": "Mercúrio",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "body-venus",
+          "title": "Vênus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "body-mars",
+          "title": "Marte",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "body-jupiter",
+          "title": "Júpiter",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "body-saturn",
+          "title": "Saturno",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "body-uranus",
+          "title": "Urano",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "body-neptune",
+          "title": "Netuno",
+          "text": "",
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "orion",
+      "title": "Na trilha de Órion",
+      "subtitle": "A constelação mais conhecida do inverno",
+      "stops": [
+        {
+          "targetId": "hyg-6",
+          "title": "Rigel",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-9",
+          "title": "Betelgeuse",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-27",
+          "title": "Bellatrix",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-30",
+          "title": "Alnilam",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-32",
+          "title": "Alnitak",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-57",
+          "title": "Saiph",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-74",
+          "title": "Mintaka",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-123",
+          "title": "Hatysa",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-210",
+          "title": "Tabit",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-254",
+          "title": "Meissa",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1980",
+          "title": "Lower Sword",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m42",
+          "title": "Great Orion Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1981",
+          "title": "Upper Sword",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1788",
+          "title": "NGC 1788",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2169",
+          "title": "NGC 2169",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1662",
+          "title": "NGC 1662",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2175",
+          "title": "NGC 2175",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1973",
+          "title": "NGC 1973",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1975",
+          "title": "NGC 1975",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m78",
+          "title": "M78",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2071",
+          "title": "NGC 2071",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m43",
+          "title": "Mairan's Nebula",
+          "text": "",
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "milky-way",
+      "title": "Um olhar sobre a Via Láctea",
+      "subtitle": "Nuvens estelares e berçários de estrelas",
+      "stops": [
+        {
+          "targetId": "deep-ic2391",
+          "title": "omi Vel Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1980",
+          "title": "Lower Sword",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6231",
+          "title": "NGC 6231",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3372",
+          "title": "Carina Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3532",
+          "title": "Wishing Well Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m44",
+          "title": "Beehive",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m7",
+          "title": "Ptolemy's Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0869",
+          "title": "h Persei Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0884",
+          "title": "chi Persei Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2516",
+          "title": "NGC 2516",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4592",
+          "title": "IC 4592",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2232",
+          "title": "NGC 2232",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2264",
+          "title": "Christmas Tree Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m42",
+          "title": "Great Orion Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7000",
+          "title": "North America Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0104",
+          "title": "47 Tuc Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m6",
+          "title": "Butterfly Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4665",
+          "title": "IC 4665",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1981",
+          "title": "Upper Sword",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3114",
+          "title": "NGC 3114",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2581",
+          "title": "IC 2581",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m47",
+          "title": "M47",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m41",
+          "title": "M41",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2944",
+          "title": "lam Cen Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m25",
+          "title": "M25",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m39",
+          "title": "M39",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2395",
+          "title": "IC 2395",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4756",
+          "title": "IC 4756",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6530",
+          "title": "NGC 6530",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6633",
+          "title": "NGC 6633",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4605",
+          "title": "IC 4605",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2547",
+          "title": "NGC 2547",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3293",
+          "title": "NGC 3293",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2239",
+          "title": "NGC 2239",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m10",
+          "title": "M10",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1499",
+          "title": "California Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4604",
+          "title": "rho Oph Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6025",
+          "title": "NGC 6025",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6397",
+          "title": "NGC 6397",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m34",
+          "title": "M34",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6871",
+          "title": "NGC 6871",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3766",
+          "title": "Pearl Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5138",
+          "title": "NGC 5138",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5139",
+          "title": "Omega Centauri",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m4",
+          "title": "M4",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2281",
+          "title": "NGC 2281",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6087",
+          "title": "S Nor Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6281",
+          "title": "NGC 6281",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m23",
+          "title": "M23",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5662",
+          "title": "NGC 5662",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6374",
+          "title": "NGC 6374",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m19",
+          "title": "M19",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m37",
+          "title": "M37",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5460",
+          "title": "NGC 5460",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6067",
+          "title": "NGC 6067",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7686",
+          "title": "NGC 7686",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0752",
+          "title": "NGC 752",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m14",
+          "title": "M14",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m48",
+          "title": "M48",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m13",
+          "title": "Hercules Globular Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m8",
+          "title": "Lagoon Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m11",
+          "title": "Amas de l'Ecu de Sobieski",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1788",
+          "title": "NGC 1788",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2477",
+          "title": "NGC 2477",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6124",
+          "title": "NGC 6124",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m50",
+          "title": "M50",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m21",
+          "title": "M21",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2169",
+          "title": "NGC 2169",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5281",
+          "title": "NGC 5281",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6250",
+          "title": "NGC 6250",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m5",
+          "title": "M5",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m36",
+          "title": "M36",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m16",
+          "title": "Eagle Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4703",
+          "title": "Eagle Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2238",
+          "title": "Rosette Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2301",
+          "title": "Great Bird Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3228",
+          "title": "NGC 3228",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5316",
+          "title": "NGC 5316",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6322",
+          "title": "NGC 6322",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6605",
+          "title": "NGC 6605",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m12",
+          "title": "M12",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m46",
+          "title": "M46",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic1287",
+          "title": "IC 1287",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1746",
+          "title": "NGC 1746",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2669",
+          "title": "NGC 2669",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7160",
+          "title": "NGC 7160",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m93",
+          "title": "M93",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1545",
+          "title": "NGC 1545",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m2",
+          "title": "M2",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6752",
+          "title": "NGC 6752",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m15",
+          "title": "M15",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2546",
+          "title": "NGC 2546",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5617",
+          "title": "NGC 5617",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6940",
+          "title": "NGC 6940",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m3",
+          "title": "M3",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m38",
+          "title": "M38",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0457",
+          "title": "Owl Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1528",
+          "title": "NGC 1528",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1647",
+          "title": "NGC 1647",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1662",
+          "title": "NGC 1662",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6242",
+          "title": "NGC 6242",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7243",
+          "title": "NGC 7243",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m55",
+          "title": "M55",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic1805",
+          "title": "IC 1805",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic1848",
+          "title": "IC 1848",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0129",
+          "title": "NGC 129",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0654",
+          "title": "NGC 654",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2354",
+          "title": "NGC 2354",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2520",
+          "title": "NGC 2520",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2539",
+          "title": "NGC 2539",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5822",
+          "title": "NGC 5822",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m92",
+          "title": "M92",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0362",
+          "title": "NGC 362",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m29",
+          "title": "M29",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1444",
+          "title": "NGC 1444",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3572",
+          "title": "NGC 3572",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6169",
+          "title": "NGC 6169",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1027",
+          "title": "NGC 1027",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1342",
+          "title": "NGC 1342",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2129",
+          "title": "NGC 2129",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2343",
+          "title": "NGC 2343",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2423",
+          "title": "NGC 2423",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3324",
+          "title": "NGC 3324",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6167",
+          "title": "NGC 6167",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6709",
+          "title": "NGC 6709",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7789",
+          "title": "NGC 7789",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6164",
+          "title": "NGC 6164",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6165",
+          "title": "NGC 6165",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2175",
+          "title": "NGC 2175",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6811",
+          "title": "NGC 6811",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0405",
+          "title": "NGC 405",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m67",
+          "title": "M67",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m18",
+          "title": "M18",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m28",
+          "title": "M28",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m52",
+          "title": "M52",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4651",
+          "title": "IC 4651",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1502",
+          "title": "NGC 1502",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2439",
+          "title": "NGC 2439",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc4609",
+          "title": "Coalsack Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5986",
+          "title": "NGC 5986",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m17",
+          "title": "Checkmark Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0225",
+          "title": "NGC 225",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1582",
+          "title": "NGC 1582",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1807",
+          "title": "NGC 1807",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1857",
+          "title": "NGC 1857",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1973",
+          "title": "NGC 1973",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1975",
+          "title": "NGC 1975",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2571",
+          "title": "NGC 2571",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6960",
+          "title": "Veil Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6992",
+          "title": "Eastern Veil",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6995",
+          "title": "Eastern Veil",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7063",
+          "title": "NGC 7063",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic0444",
+          "title": "IC 444",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m30",
+          "title": "M30",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0663",
+          "title": "NGC 663",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2353",
+          "title": "NGC 2353",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6823",
+          "title": "NGC 6823",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic5146",
+          "title": "Cocoon Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2335",
+          "title": "NGC 2335",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2360",
+          "title": "Caroline's Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2910",
+          "title": "NGC 2910",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc4463",
+          "title": "NGC 4463",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6134",
+          "title": "NGC 6134",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6178",
+          "title": "NGC 6178",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6208",
+          "title": "NGC 6208",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6235",
+          "title": "NGC 6235",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6425",
+          "title": "NGC 6425",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7023",
+          "title": "Iris Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7082",
+          "title": "NGC 7082",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7380",
+          "title": "NGC 7380",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2070",
+          "title": "30 Dor Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m80",
+          "title": "M80",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4996",
+          "title": "IC 4996",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2251",
+          "title": "NGC 2251",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2409",
+          "title": "NGC 2409",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2482",
+          "title": "NGC 2482",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6819",
+          "title": "Foxhead Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7293",
+          "title": "Helix Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2645",
+          "title": "NGC 2645",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m103",
+          "title": "M103",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m27",
+          "title": "Dumbbell Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2488",
+          "title": "IC 2488",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2384",
+          "title": "NGC 2384",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2396",
+          "title": "NGC 2396",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2567",
+          "title": "NGC 2567",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3330",
+          "title": "NGC 3330",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc4103",
+          "title": "NGC 4103",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc4349",
+          "title": "NGC 4349",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6200",
+          "title": "NGC 6200",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6910",
+          "title": "NGC 6910",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6356",
+          "title": "NGC 6356",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6284",
+          "title": "NGC 6284",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6888",
+          "title": "Crescent Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1893",
+          "title": "NGC 1893",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2286",
+          "title": "NGC 2286",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6716",
+          "title": "NGC 6716",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6755",
+          "title": "NGC 6755",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0957",
+          "title": "NGC 957",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1664",
+          "title": "NGC 1664",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2483",
+          "title": "NGC 2483",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2506",
+          "title": "NGC 2506",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2533",
+          "title": "NGC 2533",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3247",
+          "title": "NGC 3247",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3680",
+          "title": "NGC 3680",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6520",
+          "title": "NGC 6520",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6866",
+          "title": "NGC 6866",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7039",
+          "title": "NGC 7039",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m54",
+          "title": "M54",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic0447",
+          "title": "IC 447",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic1284",
+          "title": "IC 1284",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1778",
+          "title": "NGC 1778",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1817",
+          "title": "NGC 1817",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2252",
+          "title": "NGC 2252",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2345",
+          "title": "NGC 2345",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3242",
+          "title": "Jupiter's Ghost Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3519",
+          "title": "NGC 3519",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7209",
+          "title": "NGC 7209",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7234",
+          "title": "NGC 7234",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m53",
+          "title": "M53",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2670",
+          "title": "NGC 2670",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6664",
+          "title": "NGC 6664",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6834",
+          "title": "NGC 6834",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6939",
+          "title": "NGC 6939",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0659",
+          "title": "NGC 659",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0744",
+          "title": "NGC 744",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2367",
+          "title": "NGC 2367",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2414",
+          "title": "NGC 2414",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2489",
+          "title": "NGC 2489",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5823",
+          "title": "NGC 5823",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6830",
+          "title": "NGC 6830",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7510",
+          "title": "NGC 7510",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m68",
+          "title": "M68",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m78",
+          "title": "M78",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic5070",
+          "title": "Pelican Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2071",
+          "title": "NGC 2071",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2374",
+          "title": "NGC 2374",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2395",
+          "title": "NGC 2395",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6259",
+          "title": "NGC 6259",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6546",
+          "title": "NGC 6546",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6647",
+          "title": "NGC 6647",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6883",
+          "title": "NGC 6883",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7009",
+          "title": "Saturn Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0188",
+          "title": "NGC 188",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3918",
+          "title": "Blue Planetary",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6152",
+          "title": "NGC 6152",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m79",
+          "title": "M79",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m75",
+          "title": "M75",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m1",
+          "title": "Crab Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m56",
+          "title": "M56",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m9",
+          "title": "M9",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m20",
+          "title": "Trifid Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m57",
+          "title": "Ring Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m26",
+          "title": "M26",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m73",
+          "title": "M73",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m72",
+          "title": "M72",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m43",
+          "title": "Mairan's Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m97",
+          "title": "Owl Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m76",
+          "title": "Barbell Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m35",
+          "title": "M35",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m107",
+          "title": "M107",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m62",
+          "title": "M62",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m69",
+          "title": "M69",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m22",
+          "title": "M22",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m70",
+          "title": "M70",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m71",
+          "title": "M71",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m45",
+          "title": "Pleiades",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m24",
+          "title": "Sagittarius Star Cloud",
+          "text": "",
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "deep-sky",
+      "title": "Tesouros do céu profundo",
+      "subtitle": "De galáxias a nebulosas planetárias",
+      "stops": [
+        {
+          "targetId": "deep-ngc0292",
+          "title": "Small Magellanic Cloud",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2391",
+          "title": "omi Vel Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1980",
+          "title": "Lower Sword",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6231",
+          "title": "NGC 6231",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3372",
+          "title": "Carina Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3532",
+          "title": "Wishing Well Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m44",
+          "title": "Beehive",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m7",
+          "title": "Ptolemy's Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m31",
+          "title": "Andromeda Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0869",
+          "title": "h Persei Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0884",
+          "title": "chi Persei Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2516",
+          "title": "NGC 2516",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4592",
+          "title": "IC 4592",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2232",
+          "title": "NGC 2232",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2264",
+          "title": "Christmas Tree Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m42",
+          "title": "Great Orion Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7000",
+          "title": "North America Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0104",
+          "title": "47 Tuc Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m6",
+          "title": "Butterfly Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4665",
+          "title": "IC 4665",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1981",
+          "title": "Upper Sword",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3114",
+          "title": "NGC 3114",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2581",
+          "title": "IC 2581",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m47",
+          "title": "M47",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m41",
+          "title": "M41",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2944",
+          "title": "lam Cen Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m25",
+          "title": "M25",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m39",
+          "title": "M39",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2395",
+          "title": "IC 2395",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4756",
+          "title": "IC 4756",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6530",
+          "title": "NGC 6530",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6633",
+          "title": "NGC 6633",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4605",
+          "title": "IC 4605",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2547",
+          "title": "NGC 2547",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3293",
+          "title": "NGC 3293",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2239",
+          "title": "NGC 2239",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m10",
+          "title": "M10",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1499",
+          "title": "California Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4604",
+          "title": "rho Oph Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6025",
+          "title": "NGC 6025",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6397",
+          "title": "NGC 6397",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m34",
+          "title": "M34",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6871",
+          "title": "NGC 6871",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3766",
+          "title": "Pearl Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5138",
+          "title": "NGC 5138",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5139",
+          "title": "Omega Centauri",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m4",
+          "title": "M4",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2281",
+          "title": "NGC 2281",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6087",
+          "title": "S Nor Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6281",
+          "title": "NGC 6281",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m23",
+          "title": "M23",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5662",
+          "title": "NGC 5662",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6374",
+          "title": "NGC 6374",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m19",
+          "title": "M19",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m37",
+          "title": "M37",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5460",
+          "title": "NGC 5460",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6067",
+          "title": "NGC 6067",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7686",
+          "title": "NGC 7686",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0752",
+          "title": "NGC 752",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m14",
+          "title": "M14",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m33",
+          "title": "Triangulum Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m48",
+          "title": "M48",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m13",
+          "title": "Hercules Globular Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m8",
+          "title": "Lagoon Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m11",
+          "title": "Amas de l'Ecu de Sobieski",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1788",
+          "title": "NGC 1788",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2477",
+          "title": "NGC 2477",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6124",
+          "title": "NGC 6124",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m50",
+          "title": "M50",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m21",
+          "title": "M21",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2169",
+          "title": "NGC 2169",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5281",
+          "title": "NGC 5281",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6250",
+          "title": "NGC 6250",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m5",
+          "title": "M5",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m36",
+          "title": "M36",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m16",
+          "title": "Eagle Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4703",
+          "title": "Eagle Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2238",
+          "title": "Rosette Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2301",
+          "title": "Great Bird Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3228",
+          "title": "NGC 3228",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5316",
+          "title": "NGC 5316",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6322",
+          "title": "NGC 6322",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6605",
+          "title": "NGC 6605",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m12",
+          "title": "M12",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m46",
+          "title": "M46",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic1287",
+          "title": "IC 1287",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1746",
+          "title": "NGC 1746",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2669",
+          "title": "NGC 2669",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7160",
+          "title": "NGC 7160",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m93",
+          "title": "M93",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1545",
+          "title": "NGC 1545",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m2",
+          "title": "M2",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6752",
+          "title": "NGC 6752",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m15",
+          "title": "M15",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2546",
+          "title": "NGC 2546",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5617",
+          "title": "NGC 5617",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6940",
+          "title": "NGC 6940",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m3",
+          "title": "M3",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m38",
+          "title": "M38",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0457",
+          "title": "Owl Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1528",
+          "title": "NGC 1528",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1647",
+          "title": "NGC 1647",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1662",
+          "title": "NGC 1662",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6242",
+          "title": "NGC 6242",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7243",
+          "title": "NGC 7243",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m55",
+          "title": "M55",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic1805",
+          "title": "IC 1805",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic1848",
+          "title": "IC 1848",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0129",
+          "title": "NGC 129",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0654",
+          "title": "NGC 654",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2354",
+          "title": "NGC 2354",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2520",
+          "title": "NGC 2520",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2539",
+          "title": "NGC 2539",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5822",
+          "title": "NGC 5822",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m92",
+          "title": "M92",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0362",
+          "title": "NGC 362",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m29",
+          "title": "M29",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1444",
+          "title": "NGC 1444",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3572",
+          "title": "NGC 3572",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6169",
+          "title": "NGC 6169",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1027",
+          "title": "NGC 1027",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1342",
+          "title": "NGC 1342",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2129",
+          "title": "NGC 2129",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2343",
+          "title": "NGC 2343",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2423",
+          "title": "NGC 2423",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3324",
+          "title": "NGC 3324",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6167",
+          "title": "NGC 6167",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6709",
+          "title": "NGC 6709",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7789",
+          "title": "NGC 7789",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6164",
+          "title": "NGC 6164",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6165",
+          "title": "NGC 6165",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2175",
+          "title": "NGC 2175",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6811",
+          "title": "NGC 6811",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0405",
+          "title": "NGC 405",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m67",
+          "title": "M67",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m18",
+          "title": "M18",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m28",
+          "title": "M28",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m52",
+          "title": "M52",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4651",
+          "title": "IC 4651",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1502",
+          "title": "NGC 1502",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2439",
+          "title": "NGC 2439",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc4609",
+          "title": "Coalsack Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m81",
+          "title": "Bode's Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5986",
+          "title": "NGC 5986",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m17",
+          "title": "Checkmark Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0225",
+          "title": "NGC 225",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1582",
+          "title": "NGC 1582",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1807",
+          "title": "NGC 1807",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1857",
+          "title": "NGC 1857",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1973",
+          "title": "NGC 1973",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1975",
+          "title": "NGC 1975",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2571",
+          "title": "NGC 2571",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6960",
+          "title": "Veil Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6992",
+          "title": "Eastern Veil",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6995",
+          "title": "Eastern Veil",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7063",
+          "title": "NGC 7063",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic0444",
+          "title": "IC 444",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m30",
+          "title": "M30",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0663",
+          "title": "NGC 663",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2353",
+          "title": "NGC 2353",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6823",
+          "title": "NGC 6823",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic5146",
+          "title": "Cocoon Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2335",
+          "title": "NGC 2335",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2360",
+          "title": "Caroline's Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2910",
+          "title": "NGC 2910",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc4463",
+          "title": "NGC 4463",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6134",
+          "title": "NGC 6134",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6178",
+          "title": "NGC 6178",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6208",
+          "title": "NGC 6208",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6235",
+          "title": "NGC 6235",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6425",
+          "title": "NGC 6425",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7023",
+          "title": "Iris Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7082",
+          "title": "NGC 7082",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7380",
+          "title": "NGC 7380",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m83",
+          "title": "Southern Pinwheel Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5128",
+          "title": "Centaurus A",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2070",
+          "title": "30 Dor Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m80",
+          "title": "M80",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic4996",
+          "title": "IC 4996",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2251",
+          "title": "NGC 2251",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2409",
+          "title": "NGC 2409",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2482",
+          "title": "NGC 2482",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6819",
+          "title": "Foxhead Cluster",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7293",
+          "title": "Helix Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2645",
+          "title": "NGC 2645",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m103",
+          "title": "M103",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m27",
+          "title": "Dumbbell Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic2488",
+          "title": "IC 2488",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2384",
+          "title": "NGC 2384",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2396",
+          "title": "NGC 2396",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2567",
+          "title": "NGC 2567",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3330",
+          "title": "NGC 3330",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc4103",
+          "title": "NGC 4103",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc4349",
+          "title": "NGC 4349",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6200",
+          "title": "NGC 6200",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6910",
+          "title": "NGC 6910",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6356",
+          "title": "NGC 6356",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6284",
+          "title": "NGC 6284",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6888",
+          "title": "Crescent Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1893",
+          "title": "NGC 1893",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2286",
+          "title": "NGC 2286",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6716",
+          "title": "NGC 6716",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6755",
+          "title": "NGC 6755",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0957",
+          "title": "NGC 957",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1664",
+          "title": "NGC 1664",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2483",
+          "title": "NGC 2483",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2506",
+          "title": "NGC 2506",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2533",
+          "title": "NGC 2533",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3247",
+          "title": "NGC 3247",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3680",
+          "title": "NGC 3680",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6520",
+          "title": "NGC 6520",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6866",
+          "title": "NGC 6866",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7039",
+          "title": "NGC 7039",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m54",
+          "title": "M54",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic0447",
+          "title": "IC 447",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic1284",
+          "title": "IC 1284",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1778",
+          "title": "NGC 1778",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc1817",
+          "title": "NGC 1817",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2252",
+          "title": "NGC 2252",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2345",
+          "title": "NGC 2345",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3242",
+          "title": "Jupiter's Ghost Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3519",
+          "title": "NGC 3519",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7209",
+          "title": "NGC 7209",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7234",
+          "title": "NGC 7234",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m53",
+          "title": "M53",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2670",
+          "title": "NGC 2670",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6664",
+          "title": "NGC 6664",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6834",
+          "title": "NGC 6834",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6939",
+          "title": "NGC 6939",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m101",
+          "title": "M101",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0659",
+          "title": "NGC 659",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0744",
+          "title": "NGC 744",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2367",
+          "title": "NGC 2367",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2414",
+          "title": "NGC 2414",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2489",
+          "title": "NGC 2489",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5823",
+          "title": "NGC 5823",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6830",
+          "title": "NGC 6830",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7510",
+          "title": "NGC 7510",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m68",
+          "title": "M68",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m78",
+          "title": "M78",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ic5070",
+          "title": "Pelican Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2071",
+          "title": "NGC 2071",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2374",
+          "title": "NGC 2374",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc2395",
+          "title": "NGC 2395",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6259",
+          "title": "NGC 6259",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6546",
+          "title": "NGC 6546",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6647",
+          "title": "NGC 6647",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6883",
+          "title": "NGC 6883",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc7009",
+          "title": "Saturn Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc0188",
+          "title": "NGC 188",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc3918",
+          "title": "Blue Planetary",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc6152",
+          "title": "NGC 6152",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m32",
+          "title": "M32",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m110",
+          "title": "M110",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m79",
+          "title": "M79",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m94",
+          "title": "M94",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m75",
+          "title": "M75",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m49",
+          "title": "M49",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m82",
+          "title": "Cigar Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m51",
+          "title": "Whirlpool Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m1",
+          "title": "Crab Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m56",
+          "title": "M56",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m9",
+          "title": "M9",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m20",
+          "title": "Trifid Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m64",
+          "title": "Black Eye Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m104",
+          "title": "Sombrero Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m63",
+          "title": "Sunflower Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m60",
+          "title": "M60",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m57",
+          "title": "Ring Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m86",
+          "title": "M86",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m26",
+          "title": "M26",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m73",
+          "title": "M73",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m66",
+          "title": "M66",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m72",
+          "title": "M72",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m43",
+          "title": "Mairan's Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m87",
+          "title": "Virgo Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m85",
+          "title": "M85",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m96",
+          "title": "M96",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m105",
+          "title": "M105",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m77",
+          "title": "M77",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m106",
+          "title": "M106",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m74",
+          "title": "M74",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m65",
+          "title": "M65",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m100",
+          "title": "M100",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m90",
+          "title": "M90",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m59",
+          "title": "M59",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m95",
+          "title": "M95",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m84",
+          "title": "M84",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m99",
+          "title": "Coma Pinwheel",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m109",
+          "title": "M109",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-ngc5866",
+          "title": "Spindle Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m97",
+          "title": "Owl Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m108",
+          "title": "M108",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m89",
+          "title": "M89",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m76",
+          "title": "Barbell Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m61",
+          "title": "M61",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m58",
+          "title": "M58",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m88",
+          "title": "M88",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m98",
+          "title": "M98",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m91",
+          "title": "M91",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m35",
+          "title": "M35",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m107",
+          "title": "M107",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m62",
+          "title": "M62",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m69",
+          "title": "M69",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m22",
+          "title": "M22",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m70",
+          "title": "M70",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m71",
+          "title": "M71",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m45",
+          "title": "Pleiades",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m24",
+          "title": "Sagittarius Star Cloud",
+          "text": "",
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "constellations",
+      "title": "Guia das constelações",
+      "subtitle": "Estrelas-guia do céu boreal",
+      "stops": [
+        {
+          "targetId": "hyg-55",
+          "title": "Andromeda",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-701",
+          "title": "Antlia",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-425",
+          "title": "Apus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-160",
+          "title": "Aquarius",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-11",
+          "title": "Aquila",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-142",
+          "title": "Ara",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-50",
+          "title": "Aries",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-5",
+          "title": "Auriga",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-2",
+          "title": "Bootes",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-850",
+          "title": "Caelum",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-537",
+          "title": "Camelopardalis",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-301",
+          "title": "Cancer",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-156",
+          "title": "Canes Venatici",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-0",
+          "title": "Canis Maior",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-7",
+          "title": "Canis Minor",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-146",
+          "title": "Capricornus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-1",
+          "title": "Carina",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-64",
+          "title": "Cassiopeia",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-3",
+          "title": "Centaurus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-90",
+          "title": "Cepheus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-52",
+          "title": "Cetus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-548",
+          "title": "Chamaeleon",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-209",
+          "title": "Circinus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-106",
+          "title": "Columba",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-654",
+          "title": "Coma Berenices",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-582",
+          "title": "Corona Australis",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-68",
+          "title": "Corona Borealis",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-101",
+          "title": "Corvus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-312",
+          "title": "Crater",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-12",
+          "title": "Crux",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-20",
+          "title": "Cygnus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-342",
+          "title": "Delphinus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-233",
+          "title": "Dorado",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-73",
+          "title": "Draco",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-479",
+          "title": "Equuleus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-8",
+          "title": "Eridanus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-409",
+          "title": "Fornax",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-17",
+          "title": "Gemini",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-31",
+          "title": "Grus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-128",
+          "title": "Hercules",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-436",
+          "title": "Horologium",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-49",
+          "title": "Hydra",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-135",
+          "title": "Hydrus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-195",
+          "title": "Indus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-390",
+          "title": "Lacerta",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-22",
+          "title": "Leo",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-408",
+          "title": "Leo Minor",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-99",
+          "title": "Lepus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-103",
+          "title": "Libra",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-79",
+          "title": "Lupus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-201",
+          "title": "Lynx",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-4",
+          "title": "Lyra",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-1778",
+          "title": "Mensa",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-1107",
+          "title": "Microscopium",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-387",
+          "title": "Monoceros",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-114",
+          "title": "Musca",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-529",
+          "title": "Norma",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-378",
+          "title": "Octans",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-60",
+          "title": "Ophiuchus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-6",
+          "title": "Orion",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-46",
+          "title": "Pavo",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-83",
+          "title": "Pegasus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-35",
+          "title": "Perseus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-85",
+          "title": "Phoenix",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-220",
+          "title": "Pictor",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-336",
+          "title": "Pisces",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-18",
+          "title": "Piscis Austrinus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-66",
+          "title": "Puppis",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-353",
+          "title": "Pyxis",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-243",
+          "title": "Reticulum",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-291",
+          "title": "Sagitta",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-36",
+          "title": "Sagittarius",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-16",
+          "title": "Scorpius",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-716",
+          "title": "Sculptor",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-444",
+          "title": "Scutum",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-104",
+          "title": "Serpens",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-895",
+          "title": "Sextans",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-13",
+          "title": "Taurus",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-286",
+          "title": "Telescopium",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-174",
+          "title": "Triangulum",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-43",
+          "title": "Triangulum Australe",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-152",
+          "title": "Tucana",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-34",
+          "title": "Ursa Maior",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-47",
+          "title": "Ursa Minor",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-33",
+          "title": "Vela",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-15",
+          "title": "Virgo",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-395",
+          "title": "Volans",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-856",
+          "title": "Vulpecula",
+          "text": "",
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "winter-sky",
+      "title": "Céu de inverno",
+      "subtitle": "Estrelas brilhantes do inverno, de Sírius a Órion",
+      "stops": [
+        {
+          "targetId": "hyg-0",
+          "title": "Sirius",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-5",
+          "title": "Capella",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-6",
+          "title": "Rigel",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-7",
+          "title": "Procyon",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-8",
+          "title": "Achernar",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-9",
+          "title": "Betelgeuse",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-13",
+          "title": "Aldebaran",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-17",
+          "title": "Pollux",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-23",
+          "title": "Adhara",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-24",
+          "title": "Castor",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-27",
+          "title": "Bellatrix",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-28",
+          "title": "Elnath",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-30",
+          "title": "Alnilam",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-32",
+          "title": "Alnitak",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-35",
+          "title": "Mirfak",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-38",
+          "title": "Wezen",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-42",
+          "title": "Menkalinan",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-44",
+          "title": "Alhena",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-48",
+          "title": "Mirzam",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-49",
+          "title": "Alphard",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-50",
+          "title": "Hamal",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-57",
+          "title": "Saiph",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-61",
+          "title": "Algol",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-66",
+          "title": "Naos",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-74",
+          "title": "Mintaka",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-89",
+          "title": "Aludra",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-99",
+          "title": "Arneb",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-105",
+          "title": "Sheratan",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-106",
+          "title": "Phact",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-107",
+          "title": "Mahasim",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-112",
+          "title": "Hassaleh",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-123",
+          "title": "Hatysa",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-127",
+          "title": "Cursa",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-133",
+          "title": "Nihal",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-139",
+          "title": "Tureis",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-144",
+          "title": "Alcyone",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-147",
+          "title": "Castor B",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-150",
+          "title": "Tejat",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-153",
+          "title": "Acamar",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-155",
+          "title": "Gomeisa",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-167",
+          "title": "Zaurak",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "hyg-168",
+          "title": "Tianguan",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m44",
+          "title": "Beehive",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m42",
+          "title": "Great Orion Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m47",
+          "title": "M47",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m41",
+          "title": "M41",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m34",
+          "title": "M34",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m37",
+          "title": "M37",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m33",
+          "title": "Triangulum Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m48",
+          "title": "M48",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m50",
+          "title": "M50",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m36",
+          "title": "M36",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m46",
+          "title": "M46",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m93",
+          "title": "M93",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m38",
+          "title": "M38",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m67",
+          "title": "M67",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m83",
+          "title": "Southern Pinwheel Galaxy",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m68",
+          "title": "M68",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m78",
+          "title": "M78",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m79",
+          "title": "M79",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m1",
+          "title": "Crab Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m43",
+          "title": "Mairan's Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m76",
+          "title": "Barbell Nebula",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m35",
+          "title": "M35",
+          "text": "",
+          "seconds": 9
+        },
+        {
+          "targetId": "deep-m45",
+          "title": "Pleiades",
+          "text": "",
+          "seconds": 9
+        }
+      ]
+    }
+  ]
+}

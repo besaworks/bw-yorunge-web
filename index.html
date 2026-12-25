@@ -6,7 +6,7 @@
   <meta charset="UTF-8">
   <meta name="description" content="The sky around you in 3D and through the camera.">
   <meta name="theme-color" content="#030611">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Yörünge">
@@ -46,6 +46,17 @@
 </head>
 <body>
   <script>
+    // The page never zooms: iOS pinches past the viewport tag, and computers
+    // zoom with a trackpad pinch or Ctrl and the wheel.
+    addEventListener('gesturestart', (event) => event.preventDefault(), { passive: false });
+    addEventListener('wheel', (event) => {
+      if (event.ctrlKey) event.preventDefault();
+    }, { passive: false });
+    // Safari goes back a page on a swipe from the left edge, unless the touch
+    // is taken as it starts. The app still gets it as a pointer event.
+    addEventListener('touchstart', (event) => {
+      if (event.cancelable && event.touches[0].clientX < 24) event.preventDefault();
+    }, { passive: false });
     // iOS tells an app opened from the home screen that the screen is shorter
     // by the status bar, which leaves an empty strip at the bottom. Flutter
     // takes its height from the root element, so that reports the whole screen.

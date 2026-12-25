@@ -32086,20 +32086,20 @@ r.push(0)
 return new A.oC(null,null,r,B.mS)},
 aAO(a,b){var s=b*0.017453292519943295/2,r=a.a2(0,Math.sin(s))
 return new A.ej(Math.cos(s),r.a,r.b,r.c)},
-qk(a6){var s=0,r=A.r(t.ZN),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5
-var $async$qk=A.t(function(a7,a8){if(a7===1){o.push(a8)
-s=p}for(;;)switch(s){case 0:a0=a6.a
-a1="images/"+(a0==="deep-m31"?"model":"sky")+"_"+a0+".webp"
-a2=null
+qk(a7){var s=0,r=A.r(t.ZN),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6
+var $async$qk=A.t(function(a8,a9){if(a8===1){o.push(a9)
+s=p}for(;;)switch(s){case 0:a1=a7.a
+a2="images/"+(a1==="deep-m31"?"model":"sky")+"_"+a1+".webp"
+a3=null
 p=4
 s=7
-return A.k(A.iU(a1,null),$async$qk)
-case 7:a2=a8
+return A.k(A.iU(a2,null),$async$qk)
+case 7:a3=a9
 p=2
 s=6
 break
 case 4:p=3
-a3=o.pop()
+a4=o.pop()
 q=null
 s=1
 break
@@ -32107,43 +32107,44 @@ s=6
 break
 case 3:s=2
 break
-case 6:a4=A
-a5=J
+case 6:a5=A
+a6=J
 s=8
 return A.k(A.iV("photo_turns.json"),$async$qk)
-case 8:m=a4.v4(a5.f2(a8,a0))
-l=(m==null?0:m)*0.017453292519943295/2
+case 8:m=a5.v4(a6.f2(a9,a1))
+if(m==null)m=0
+l=(a1==="deep-m51"?m-90:m)*0.017453292519943295/2
 k=new A.ej(Math.cos(l),0,0,Math.sin(l))
 s=9
-return A.k(A.iU(a1,480),$async$qk)
-case 9:j=a8
+return A.k(A.iU(a2,480),$async$qk)
+case 9:j=a9
 s=10
 return A.k(j.UP(),$async$qk)
-case 10:m=a8
-m.toString
-i=A.bbX(J.ii(J.ac4(m)),j.c,j.d)
+case 10:i=a9
+i.toString
+h=A.bbX(J.ii(J.ac4(i)),j.c,j.d)
 j.k()
-s=a6.Q==="galaxy"&&!B.aq1.m(0,a0)?11:12
+s=a7.Q==="galaxy"&&!B.aq1.m(0,a1)?11:12
 break
 case 11:s=13
-return A.k(A.wk(a0,a1,a2,i),$async$qk)
-case 13:h=a8
-q=new A.zF(h.geT(),h.gcN(),k)
+return A.k(A.wk(a1,a2,a3,h),$async$qk)
+case 13:g=a9
+q=new A.zF(g.geT(),g.gcN(),k)
 s=1
 break
-case 12:a0=a2
-m=A.akU(61)
-g=t.n
-f=A.b([],g)
-e=A.b([],g)
-d=t.t
-c=A.b([],d)
-b=A.b([],g)
-g=A.b([],g)
+case 12:a1=a3
+i=A.akU(61)
+f=t.n
+e=A.b([],f)
+d=A.b([],f)
+c=t.t
+b=A.b([],c)
+a=A.b([],f)
+f=A.b([],f)
 s=14
-return A.k(new A.a1j(a6,a0,i,m,new A.Kb(c,f,e),new A.Kb(A.b([],d),b,g)).hB(),$async$qk)
-case 14:a=a8
-q=new A.zF(a.geT(),a.gcN(),k)
+return A.k(new A.a1j(a7,a1,h,i,new A.Kb(b,e,d),new A.Kb(A.b([],c),a,f)).hB(),$async$qk)
+case 14:a0=a9
+q=new A.zF(a0.geT(),a0.gcN(),k)
 s=1
 break
 case 1:return A.p(q,r)

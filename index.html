@@ -32,8 +32,15 @@
     .standalone body { position: absolute !important; bottom: auto !important; }
     #galaxy {
       position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2147482000;
-      background: #030611; transition: opacity 320ms ease-out; pointer-events: none;
+      display: grid; place-items: center; background: #00040a; transition: opacity 320ms ease-out; pointer-events: none;
     }
+    #galaxy img, #galaxy video {
+      grid-area: 1 / 1; width: min(100vw, 100vh, 900px); height: auto;
+      aspect-ratio: 5 / 3; mask-image: radial-gradient(ellipse, black 87%, transparent 100%);
+    }
+    #galaxy img { z-index: 1; opacity: 0; transition: opacity 240ms ease-out; }
+    #galaxy.complete img { opacity: 1; }
+    @media (prefers-reduced-motion: reduce) { #galaxy img { transition: none; opacity: 1; } }
     @media (prefers-reduced-motion: reduce) { #galaxy { transition: none; } }
   </style>
 </head>
@@ -61,7 +68,10 @@
       root.classList.add('standalone');
     }
   </script>
-  <canvas id="galaxy" aria-hidden="true" hidden></canvas>
+  <div id="galaxy" aria-hidden="true">
+    <img src="andromeda.webp" alt="">
+    <video muted playsinline disablepictureinpicture></video>
+  </div>
   <script src="galaxy.js"></script>
   <script src="flutter_bootstrap.js" async></script>
 </body>

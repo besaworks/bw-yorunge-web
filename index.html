@@ -5,7 +5,7 @@
   <base href="./">
   <meta charset="UTF-8">
   <meta name="description" content="The sky around you in 3D and through the camera.">
-  <meta name="theme-color" content="#030611">
+  <meta name="theme-color" content="#00040a">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -26,7 +26,7 @@
     }[navigator.language.split('-')[0]] ?? document.title;
   </script>
   <style>
-    html, body { margin: 0; height: 100%; background: #030611; }
+    html, body { margin: 0; height: 100%; background: #00040a; }
     /* In the flow of the page: iOS cuts fixed content off at the short height. */
     .standalone, .standalone body { height: var(--app-height) !important; }
     .standalone body { position: absolute !important; bottom: auto !important; }
@@ -34,9 +34,14 @@
       position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2147482000;
       display: grid; place-items: center; background: #00040a; transition: opacity 320ms ease-out; pointer-events: none;
     }
-    #galaxy img, #galaxy video {
-      grid-area: 1 / 1; width: min(100vw, 100vh, 900px); height: auto;
-      aspect-ratio: 5 / 3; mask-image: radial-gradient(ellipse, black 87%, transparent 100%);
+    #galaxy img, #galaxy video, #galaxy::after {
+      grid-area: 1 / 1; width: min(100vw, 100vh, 900px); height: auto; aspect-ratio: 5 / 3;
+    }
+    /* Phones may show the black of a video a little lighter. The page's own
+       color lies over its edges, or the video would stand out as a box. */
+    #galaxy::after {
+      content: ''; z-index: 2; box-shadow: 0 0 0 2px #00040a;
+      background: radial-gradient(ellipse closest-side, transparent 72%, #00040a 100%);
     }
     #galaxy img { z-index: 1; opacity: 0; transition: opacity 240ms ease-out; }
     #galaxy.complete img { opacity: 1; }

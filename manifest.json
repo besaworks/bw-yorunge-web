@@ -3,8 +3,8 @@
     "short_name": "Yörünge",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#030611",
-    "theme_color": "#030611",
+    "background_color": "#00040a",
+    "theme_color": "#00040a",
     "description": "The sky around you in 3D and through the camera.",
     "prefer_related_applications": false,
     "icons": [

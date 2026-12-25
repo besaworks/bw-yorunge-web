@@ -30,6 +30,11 @@
     /* In the flow of the page: iOS cuts fixed content off at the short height. */
     .standalone, .standalone body { height: var(--app-height) !important; }
     .standalone body { position: absolute !important; bottom: auto !important; }
+    #galaxy {
+      position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2147482000;
+      background: #030611; transition: opacity 320ms ease-out; pointer-events: none;
+    }
+    @media (prefers-reduced-motion: reduce) { #galaxy { transition: none; } }
   </style>
 </head>
 <body>
@@ -56,6 +61,8 @@
       root.classList.add('standalone');
     }
   </script>
+  <canvas id="galaxy" aria-hidden="true" hidden></canvas>
+  <script src="galaxy.js"></script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

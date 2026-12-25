@@ -13,6 +13,12 @@
       "url": "https://pub.dev/packages/async"
     },
     {
+      "name": "bsy_canvas_flutter",
+      "version": "0.3.0",
+      "license": "Private",
+      "url": "https://github.com/besaworks/bsy_canvas_flutter"
+    },
+    {
       "name": "camera",
       "version": "0.12.2",
       "license": "BSD-3-Clause",
@@ -473,6 +479,11 @@
       "name": "BSD 3-Clause License · async, collection, crypto, mime, typed_data",
       "url": "https://opensource.org/license/bsd-3-clause",
       "text": "Copyright 2015, the Dart project authors. \n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are\nmet:\n\n    * Redistributions of source code must retain the above copyright\n      notice, this list of conditions and the following disclaimer.\n    * Redistributions in binary form must reproduce the above\n      copyright notice, this list of conditions and the following\n      disclaimer in the documentation and/or other materials provided\n      with the distribution.\n    * Neither the name of Google LLC nor the names of its\n      contributors may be used to endorse or promote products derived\n      from this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n\"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\nLIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\nA PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\nOWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\nSPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\nLIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\nDATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\nTHEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+    },
+    "Private bsy_canvas_flutter": {
+      "name": "Besa Works · bsy_canvas_flutter",
+      "url": "https://github.com/besaworks/bsy_canvas_flutter",
+      "text": "bsy_canvas_flutter · Besa Works\n"
     },
     "BSD-3-Clause camera, camera_android_camerax, camera_avfoundation, camera_platform_interface, camera_web, cross_file, cupertino_ui, flutter_plugin_android_lifecycle, listen, material_ui, path_provider, path_provider_android, path_provider_foundation, path_provider_platform_interface, shared_preferences, shared_preferences_android, shared_preferences_foundation, shared_preferences_platform_interface, url_launcher, url_launcher_android, url_launcher_ios, url_launcher_web, vector_math": {
       "name": "BSD 3-Clause License · camera, camera_android_camerax, camera_avfoundation, camera_platform_interface, camera_web, cross_file, cupertino_ui, flutter_plugin_android_lifecycle, listen, material_ui, path_provider, path_provider_android, path_provider_foundation, path_provider_platform_interface, shared_preferences, shared_preferences_android, shared_preferences_foundation, shared_preferences_platform_interface, url_launcher, url_launcher_android, url_launcher_ios, url_launcher_web, vector_math",

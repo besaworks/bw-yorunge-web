@@ -43,10 +43,26 @@
       content: ''; z-index: 2; box-shadow: 0 0 0 2px #00040a;
       background: radial-gradient(ellipse closest-side, transparent 72%, #00040a 100%);
     }
-    #galaxy img { z-index: 1; opacity: 0; transition: opacity 240ms ease-out; }
-    #galaxy.complete img { opacity: 1; }
-    @media (prefers-reduced-motion: reduce) { #galaxy img { transition: none; opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { #galaxy { transition: none; } }
+    #galaxy img { z-index: 1; opacity: 0; }
+    /* Two copies of the tilted disc turn a little way each, half a round
+       apart. One starts over while the other one hides it. */
+    #galaxy.spinning img {
+      animation: 240ms linear calc(var(--wait) - 240ms) forwards appear,
+        2.2s linear calc(var(--wait) - 1.1s) infinite turn;
+    }
+    #galaxy.spinning img + img {
+      animation: 2.2s linear var(--wait) infinite turn, 2.2s linear var(--wait) infinite cover;
+    }
+    @keyframes appear { to { opacity: 1; } }
+    @keyframes cover { 50% { opacity: 1; } }
+    @keyframes turn {
+      from { transform: rotate(-12.7deg) scaleY(.3) rotate(14.85deg) scaleY(3.3333) rotate(12.7deg); }
+      to { transform: rotate(-12.7deg) scaleY(.3) rotate(-14.85deg) scaleY(3.3333) rotate(12.7deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #galaxy { transition: none; }
+      #galaxy img { opacity: 1; }
+    }
   </style>
 </head>
 <body>
@@ -85,6 +101,7 @@
     }
   </script>
   <div id="galaxy" aria-hidden="true">
+    <img src="andromeda.webp" alt="">
     <img src="andromeda.webp" alt="">
     <video muted playsinline disablepictureinpicture></video>
   </div>

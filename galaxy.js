@@ -8,7 +8,14 @@
   function showStill() {
     clearTimeout(fallback);
     video.pause();
-    layer.classList.add('complete');
+    spin(0);
+  }
+
+  // The still galaxy takes over as the video ends and turns on at its pace.
+  // The browser runs this by itself, also while the app keeps the page busy.
+  function spin(seconds) {
+    layer.style.setProperty('--wait', `${seconds}s`);
+    layer.classList.add('spinning');
   }
 
   function remove() {
@@ -31,11 +38,16 @@
   if (reduced) return;
 
   video.muted = true;
-  video.addEventListener('playing', () => clearTimeout(fallback), { once: true });
+  video.addEventListener('playing', () => {
+    clearTimeout(fallback);
+    if (!layer.classList.contains('spinning')) {
+      spin((video.duration - video.currentTime) / video.playbackRate);
+    }
+  }, { once: true });
   video.addEventListener('error', showStill, { once: true });
   fallback = setTimeout(showStill, 1500);
   video.src = 'andromeda.mp4';
-  // Keep a steady rotation across engine startup and hold the last frame on slow loads.
+  // Keep a steady rotation across engine startup.
   video.defaultPlaybackRate = 1.5;
   video.playbackRate = 1.5;
   video.play().catch(showStill);

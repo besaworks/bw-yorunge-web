@@ -49,10 +49,7 @@ _flutter.loader.load({
     canvasKitBaseUrl: new URL('canvaskit/', document.baseURI).href,
   },
   onEntrypointLoaded: async (initializer) => {
-    window.galaxyStage?.(0.66);
     const runner = await initializer.initializeEngine();
-    window.galaxyStage?.(0.84);
     await runner.runApp();
-    window.galaxyStage?.(0.94);
   },
 });

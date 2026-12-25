@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html>
+<!-- The app speaks the user's language itself; no browser shall offer to translate it. -->
+<html lang="en" translate="no" class="notranslate">
 <head>
   <!-- Relative, so the site works under any address. -->
   <base href="./">
   <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
   <meta name="description" content="The sky around you in 3D and through the camera.">
   <meta name="theme-color" content="#00040a">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
@@ -16,14 +18,20 @@
   <title>The Sky in Your Pocket</title>
   <script>
     // Until the app has loaded; the same as browserTitle in lib/l10n.
-    document.title = {
+    const language = navigator.language.split('-')[0];
+    const title = {
       tr: 'Cebindeki Gökyüzü',
       de: 'Der Himmel in deiner Tasche',
       fr: 'Le ciel dans votre poche',
       es: 'El cielo en tu bolsillo',
       it: 'Il cielo in tasca',
       pt: 'O céu no seu bolso',
-    }[navigator.language.split('-')[0]] ?? document.title;
+    }[language];
+    if (title) {
+      document.title = title;
+      // Browsers offer to translate a page in a foreign language.
+      document.documentElement.lang = language;
+    }
   </script>
   <style>
     html, body { margin: 0; height: 100%; background: #00040a; }

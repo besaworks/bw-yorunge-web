@@ -86,6 +86,12 @@
     addEventListener('touchstart', (event) => {
       if (event.cancelable && event.touches[0].clientX < 24) event.preventDefault();
     }, { passive: false });
+    // iOS brings up the keyboard only for a focus given while it handles the
+    // end of a touch. Flutter gives it a moment earlier, so it is given again.
+    addEventListener('touchend', () => {
+      const field = document.activeElement;
+      if (field?.classList.contains('flt-text-editing')) field.focus({ preventScroll: true });
+    });
     // iOS tells an app opened from the home screen that the screen is shorter
     // by the status bar, which leaves an empty strip at the bottom. Flutter
     // takes its height from the root element, so that reports the whole screen.

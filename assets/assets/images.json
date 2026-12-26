@@ -65,10 +65,10 @@
       "file": "images/saturn.jpg",
       "label": "Satürn",
       "kind": "solar",
-      "credit": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+      "credit": "BESA Works / Solar System Scope",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/",
       "modified": true
     },
     "body-uranus": {

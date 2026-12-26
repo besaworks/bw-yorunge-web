@@ -82,18 +82,25 @@
       const root = document.documentElement;
       const reported = Object.getOwnPropertyDescriptor(Element.prototype, 'clientHeight').get;
       const probe = document.body.appendChild(document.createElement('div'));
-      probe.style.cssText = 'display: none; padding-top: env(safe-area-inset-top)';
+      probe.style.cssText = 'position: absolute; visibility: hidden; height: env(safe-area-inset-top)';
       const wholeHeight = () => {
         const height = reported.call(root);
         const missing = screen.height - height;
-        const statusBar = parseFloat(getComputedStyle(probe).paddingTop);
+        const statusBar = probe.getBoundingClientRect().height;
         const upright = innerWidth < height;
         return upright && missing > 0 && Math.abs(missing - statusBar) <= 1 ? screen.height : height;
       };
-      Object.defineProperty(root, 'clientHeight', { get: wholeHeight });
-      const fit = () => root.style.setProperty('--app-height', `${wholeHeight()}px`);
+      // The page is always as high as the app was told. The height of the status
+      // bar can come late, and no resize event tells of it.
+      const fit = () => {
+        const height = wholeHeight();
+        root.style.setProperty('--app-height', `${height}px`);
+        return height;
+      };
+      Object.defineProperty(root, 'clientHeight', { get: fit });
       fit();
       addEventListener('resize', fit);
+      new ResizeObserver(fit).observe(probe);
       root.classList.add('standalone');
     }
   </script>

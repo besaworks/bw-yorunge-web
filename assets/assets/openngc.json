@@ -3610,7 +3610,7 @@
       "typeLabel": "Açık küme",
       "ra": 6.15140556,
       "dec": 24.33863889,
-      "mag": null,
+      "mag": 5.3,
       "sizeArcmin": 24.0,
       "const": "Gem"
     },
@@ -3622,7 +3622,7 @@
       "typeLabel": "Küresel küme",
       "ra": 16.5422,
       "dec": -13.05363889,
-      "mag": null,
+      "mag": 7.93,
       "sizeArcmin": 7.8,
       "const": "Oph"
     },
@@ -3634,7 +3634,7 @@
       "typeLabel": "Küresel küme",
       "ra": 17.02016667,
       "dec": -30.11236111,
-      "mag": null,
+      "mag": 6.45,
       "sizeArcmin": 7.8,
       "const": "Oph"
     },
@@ -3646,7 +3646,7 @@
       "typeLabel": "Küresel küme",
       "ra": 18.52311944,
       "dec": -32.34797222,
-      "mag": null,
+      "mag": 7.64,
       "sizeArcmin": 5.7,
       "const": "Sgr"
     },
@@ -3658,7 +3658,7 @@
       "typeLabel": "Küresel küme",
       "ra": 18.60672222,
       "dec": -23.90341667,
-      "mag": null,
+      "mag": 5.1,
       "sizeArcmin": 12.6,
       "const": "Sgr"
     },
@@ -3670,7 +3670,7 @@
       "typeLabel": "Küresel küme",
       "ra": 18.72017778,
       "dec": -32.29188889,
-      "mag": null,
+      "mag": 7.87,
       "sizeArcmin": 6.6,
       "const": "Sgr"
     },
@@ -3682,7 +3682,7 @@
       "typeLabel": "Küresel küme",
       "ra": 19.89614167,
       "dec": 18.77838889,
-      "mag": null,
+      "mag": 8.19,
       "sizeArcmin": 6.9,
       "const": "Sge"
     },

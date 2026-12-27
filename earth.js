@@ -238,8 +238,8 @@ void main() {
     return stars;
   }
 
-  /** Returns what changes the size of the picture. */
-  function start({ canvas, base, still, width, height }) {
+  /** Returns what changes the size of the picture. The brand takes up its `foot`. */
+  function start({ canvas, base, still, ...size }) {
     const gl = canvas.getContext('webgl2', { antialias: false, powerPreference: 'high-performance' });
     const star = build(gl, starVertex, starFragment);
     const tail = build(gl, tailVertex, tailFragment);
@@ -267,7 +267,7 @@ void main() {
       canvas.height = Math.round(size.height * share);
       unit = Math.min(canvas.width, canvas.height) / 1080;
     };
-    resize({ width, height });
+    resize(size);
 
     // The app starts on the same graphics chip. A picture that takes long to
     // draw is made smaller, and the chip rests as long as it worked.
@@ -330,6 +330,10 @@ void main() {
       use(star);
       gl.drawArrays(gl.POINTS, 0, STARS);
       gl.bindVertexArray(plain);
+      // The Earth and its light move up where they would touch the brand.
+      const reach = (wide ? 330 : 280) * unit;
+      const lift = Math.max(0, reach + whole.foot * share * 1.15 - canvas.height / 2);
+      gl.viewport(0, lift, canvas.width, canvas.height);
       drawLight(false);
       gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
       use(earth);

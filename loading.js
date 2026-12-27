@@ -4,6 +4,7 @@
   const mostPixels = 4e6;
   const layer = document.getElementById('loading');
   const canvas = layer.firstElementChild;
+  const brand = layer.lastElementChild;
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let worker;
   let resize = () => {};
@@ -11,7 +12,11 @@
   function size() {
     const { clientWidth, clientHeight } = layer;
     const scale = Math.min(devicePixelRatio, Math.sqrt(mostPixels / (clientWidth * clientHeight)));
-    return { width: Math.round(clientWidth * scale), height: Math.round(clientHeight * scale) };
+    return {
+      width: Math.round(clientWidth * scale),
+      height: Math.round(clientHeight * scale),
+      foot: (clientHeight - brand.offsetTop) * scale,
+    };
   }
 
   function drawsInWorkers() {

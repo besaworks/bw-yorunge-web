@@ -19,6 +19,10 @@
     };
   }
 
+  function showBrand() {
+    brand.classList.add('shown');
+  }
+
   function drawsInWorkers() {
     try {
       return !!canvas.transferControlToOffscreen && !!new OffscreenCanvas(1, 1).getContext('webgl2');
@@ -37,6 +41,7 @@
   const settings = { base: document.baseURI, still, ...size() };
   if (drawsInWorkers()) {
     worker = new Worker('earth.js');
+    worker.onmessage = showBrand;
     const picture = canvas.transferControlToOffscreen();
     worker.postMessage({ canvas: picture, ...settings }, [picture]);
     resize = (pixels) => worker.postMessage(pixels);
@@ -44,7 +49,7 @@
     const script = document.createElement('script');
     script.src = 'earth.js';
     script.onload = () => {
-      if (layer.isConnected) resize = startEarth({ canvas, ...settings, ...size() });
+      if (layer.isConnected) resize = startEarth({ canvas, ...settings, ...size() }, showBrand);
     };
     document.head.append(script);
   }

@@ -238,8 +238,11 @@ void main() {
     return stars;
   }
 
-  /** Returns what changes the size of the picture. The brand takes up its `foot`. */
-  function start({ canvas, base, still, ...size }) {
+  /**
+   * Returns what changes the size of the picture. The brand takes up its `foot`.
+   * Calls `onEarth` as the Earth begins to appear.
+   */
+  function start({ canvas, base, still, ...size }, onEarth) {
     const gl = canvas.getContext('webgl2', { antialias: false, powerPreference: 'high-performance' });
     const star = build(gl, starVertex, starFragment);
     const tail = build(gl, tailVertex, tailFragment);
@@ -249,7 +252,10 @@ void main() {
     const plain = gl.createVertexArray();
     const began = performance.now();
     let mapsAt = Infinity;
-    loadMaps(gl, earth.program, base).then(() => { mapsAt = performance.now(); }, () => {});
+    loadMaps(gl, earth.program, base).then(() => {
+      mapsAt = performance.now();
+      onEarth();
+    }, () => {});
     gl.enable(gl.BLEND);
     gl.clearColor(0, 0.0157, 0.0392, 1);
 
@@ -353,7 +359,7 @@ void main() {
   if (typeof importScripts === 'function') {
     let resize;
     onmessage = ({ data }) => {
-      if (data.canvas) resize = start(data);
+      if (data.canvas) resize = start(data, () => postMessage('earth'));
       else resize(data);
     };
   } else {

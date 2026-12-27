@@ -48,8 +48,12 @@
     #loading img {
       --u: min(1px, calc(100vh / 540));
       position: absolute; left: 50%; bottom: calc(60 * var(--u));
-      width: calc(200 * var(--u)); height: calc(80 * var(--u)); transform: translateX(-50%);
+      width: calc(200 * var(--u)); height: calc(80 * var(--u));
+      opacity: 0; transform: translateX(-50%) scale(.92);
+      transition: opacity 1.6s cubic-bezier(.4, 0, .6, 1), transform 2.6s cubic-bezier(.4, 0, .6, 1);
     }
+    /* Comes up together with the Earth, at the pace set in earth.js. */
+    #loading img.shown { opacity: 1; transform: translateX(-50%); }
     /* The turning Earth leaves less room than their icon on an upright phone. */
     @media (orientation: portrait) and (max-width: 599px) {
       #loading img { width: calc(160 * var(--u)); height: calc(64 * var(--u)); }

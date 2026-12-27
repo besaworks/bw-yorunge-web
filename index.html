@@ -43,7 +43,7 @@
       transition: opacity 1s cubic-bezier(.4, 0, .3, 1);
     }
     #loading canvas { display: block; width: 100%; height: 100%; transition: transform 1.1s cubic-bezier(.4, 0, .8, .7); }
-    /* As in the splash of the phone apps: 200 x 80, 60 up from the foot. On a
+    /* 200 x 80, 60 up from the foot as in the splash of the phone apps. On a
        screen less than 540 tall, such as a phone on its side, it is smaller. */
     #loading img {
       --u: min(1px, calc(100vh / 540));
@@ -54,7 +54,7 @@
     }
     /* Comes up together with the Earth, at the pace set in earth.js. */
     #loading img.shown { opacity: 1; transform: translateX(-50%); }
-    /* The turning Earth leaves less room than their icon on an upright phone. */
+    /* The size in the phone apps. */
     @media (orientation: portrait) and (max-width: 599px) {
       #loading img { width: calc(160 * var(--u)); height: calc(64 * var(--u)); }
     }
@@ -124,7 +124,7 @@
       root.classList.add('standalone');
     }
   </script>
-  <div id="loading" aria-hidden="true"><canvas></canvas><img src="icons/besa_works.webp" alt=""></div>
+  <div id="loading" aria-hidden="true"><canvas></canvas><img src="assets/assets/besa_works.webp" alt=""></div>
   <script src="loading.js"></script>
   <script src="flutter_bootstrap.js" async></script>
 </body>

@@ -1,5 +1,6 @@
 // The turning Earth of the loading page, drawn in a worker so that it keeps
 // moving while the app starts. Browsers without that run it on the page.
+// lib/ui/opening.dart shows the same in the phone apps.
 (() => {
   const TURN = Math.PI * 2;
   const SEGMENTS = 420;
@@ -198,7 +199,7 @@ void main() {
     const sharp = gl.getExtension('EXT_texture_filter_anisotropic');
     const names = ['day', 'night', 'clouds', 'water', 'height'];
     const images = await Promise.all(names.map(async (name) => {
-      const answer = await fetch(new URL(`earth/${name}.webp`, base));
+      const answer = await fetch(new URL(`assets/assets/earth/${name}.webp`, base));
       if (!answer.ok) throw Error(name);
       return createImageBitmap(await answer.blob());
     }));

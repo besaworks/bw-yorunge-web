@@ -1676,10 +1676,10 @@
       "file": "images/ngc2374.jpg",
       "label": "NGC 2374",
       "kind": "deep-sky",
-      "credit": "Sloan Digital Sky Survey",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC2374_-_SDSS_DR14_(panorama).jpg",
+      "credit": "ESA/Gaia/DPAC",
+      "license": "CC BY-SA 3.0 IGO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "sourceUrl": "https://www.cosmos.esa.int/gaia",
       "modified": true
     },
     "deep-ngc2423": {
@@ -2096,10 +2096,10 @@
       "file": "images/ngc6152.jpg",
       "label": "NGC 6152",
       "kind": "deep-sky",
-      "credit": "Wikimedia Commons",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ngc_6152.jpg",
+      "credit": "ESA/Gaia/DPAC",
+      "license": "CC BY-SA 3.0 IGO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "sourceUrl": "https://www.cosmos.esa.int/gaia",
       "modified": true
     },
     "deep-ngc6164": {
@@ -3056,10 +3056,10 @@
       "file": "images/ngc3330.jpg",
       "label": "NGC 3330",
       "kind": "deep-sky",
-      "credit": "Donald Pelletier",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_3330_DSS_Positioin.jpg",
+      "credit": "ESA/Gaia/DPAC",
+      "license": "CC BY-SA 3.0 IGO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "sourceUrl": "https://www.cosmos.esa.int/gaia",
       "modified": true
     },
     "deep-ngc3519": {
@@ -3086,20 +3086,20 @@
       "file": "images/ngc6259.jpg",
       "label": "NGC 6259",
       "kind": "deep-sky",
-      "credit": "Donald Pelletier",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6250_59_DSS_Position.png",
+      "credit": "ESA/Gaia/DPAC",
+      "license": "CC BY-SA 3.0 IGO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "sourceUrl": "https://www.cosmos.esa.int/gaia",
       "modified": true
     },
     "deep-ngc6546": {
       "file": "images/ngc6546.jpg",
       "label": "NGC 6546",
       "kind": "deep-sky",
-      "credit": "Donald Pelletier",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NGC_6546_PanS.jpg",
+      "credit": "ESA/Gaia/DPAC",
+      "license": "CC BY-SA 3.0 IGO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "sourceUrl": "https://www.cosmos.esa.int/gaia",
       "modified": true
     },
     "deep-ngc6647": {

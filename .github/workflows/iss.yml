@@ -1,0 +1,29 @@
+name: Space station path
+
+on:
+  schedule:
+    - cron: "23 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/iss.py iss.json
+      - name: Publish when it is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add iss.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the path of the space station"
+          git push
+          # A push by this job does not rebuild the site by itself.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"

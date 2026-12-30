@@ -1,0 +1,742 @@
+{
+ "texts": {
+  "starBright": {
+   "tr": "Parlak bir yıldız",
+   "en": "A bright star",
+   "de": "Ein heller Stern",
+   "es": "Una estrella brillante",
+   "fr": "Une étoile brillante",
+   "it": "Una stella luminosa",
+   "pt": "Uma estrela brilhante"
+  },
+  "starFaint": {
+   "tr": "Soluk bir yıldız",
+   "en": "A faint star",
+   "de": "Ein schwacher Stern",
+   "es": "Una estrella débil",
+   "fr": "Une étoile faible",
+   "it": "Una stella debole",
+   "pt": "Uma estrela fraca"
+  },
+  "starPoint": {
+   "tr": "Daha parlak bir nokta",
+   "en": "A brighter point",
+   "de": "Ein hellerer Punkt",
+   "es": "Un punto más brillante",
+   "fr": "Un point plus brillant",
+   "it": "Un punto più luminoso",
+   "pt": "Um ponto mais brilhante"
+  },
+  "mizarEye": {
+   "tr": "Yanında soluk Alcor",
+   "en": "With faint Alcor beside it",
+   "de": "Daneben der schwache Alkor",
+   "es": "Con la débil Alcor al lado",
+   "fr": "Avec la faible Alcor à côté",
+   "it": "Con la debole Alcor accanto",
+   "pt": "Com a fraca Alcor ao lado"
+  },
+  "twoStars": {
+   "tr": "İki ayrı yıldız",
+   "en": "Two separate stars",
+   "de": "Zwei getrennte Sterne",
+   "es": "Dos estrellas separadas",
+   "fr": "Deux étoiles séparées",
+   "it": "Due stelle separate",
+   "pt": "Duas estrelas separadas"
+  },
+  "albireo": {
+   "tr": "Biri altın, biri mavi iki yıldız",
+   "en": "Two stars, one gold, one blue",
+   "de": "Zwei Sterne, golden und blau",
+   "es": "Dos estrellas, dorada y azul",
+   "fr": "Deux étoiles, dorée et bleue",
+   "it": "Due stelle, dorata e blu",
+   "pt": "Duas estrelas, dourada e azul"
+  },
+  "clusterHaze": {
+   "tr": "Puslu, küçük bir leke",
+   "en": "A small hazy patch",
+   "de": "Ein kleiner, diesiger Fleck",
+   "es": "Una pequeña mancha difusa",
+   "fr": "Une petite tache diffuse",
+   "it": "Una piccola macchia sfocata",
+   "pt": "Uma pequena mancha difusa"
+  },
+  "clusterSome": {
+   "tr": "Yıldızları seçilmeye başlar",
+   "en": "Its stars begin to show",
+   "de": "Erste Sterne werden sichtbar",
+   "es": "Empiezan a verse sus estrellas",
+   "fr": "Ses étoiles commencent à se voir",
+   "it": "Si cominciano a vedere le stelle",
+   "pt": "As estrelas começam a aparecer"
+  },
+  "clusterMany": {
+   "tr": "Çok sayıda ayrı yıldız",
+   "en": "Many separate stars",
+   "de": "Viele einzelne Sterne",
+   "es": "Muchas estrellas separadas",
+   "fr": "De nombreuses étoiles séparées",
+   "it": "Molte stelle separate",
+   "pt": "Muitas estrelas separadas"
+  },
+  "clusterPart": {
+   "tr": "Yalnızca bir bölümü sığar",
+   "en": "Only a part of it fits",
+   "de": "Nur ein Teil passt ins Bild",
+   "es": "Solo cabe una parte",
+   "fr": "Seule une partie tient dans la vue",
+   "it": "Ne entra solo una parte",
+   "pt": "Só cabe uma parte"
+  },
+  "pleiades": {
+   "tr": "Altı yedi yıldızlı küçük bir grup",
+   "en": "A small group of six or seven stars",
+   "de": "Eine kleine Gruppe aus sechs, sieben Sternen",
+   "es": "Un grupito de seis o siete estrellas",
+   "fr": "Un petit groupe de six ou sept étoiles",
+   "it": "Un gruppetto di sei o sette stelle",
+   "pt": "Um grupinho de seis ou sete estrelas"
+  },
+  "doubleCluster": {
+   "tr": "Yan yana iki küme",
+   "en": "Two clusters side by side",
+   "de": "Zwei Haufen nebeneinander",
+   "es": "Dos cúmulos juntos",
+   "fr": "Deux amas côte à côte",
+   "it": "Due ammassi affiancati",
+   "pt": "Dois aglomerados lado a lado"
+  },
+  "starCloud": {
+   "tr": "Samanyolu’nda parlak bir bölge",
+   "en": "A bright patch of the Milky Way",
+   "de": "Eine helle Stelle der Milchstraße",
+   "es": "Una zona brillante de la Vía Láctea",
+   "fr": "Une zone brillante de la Voie lactée",
+   "it": "Una zona luminosa della Via Lattea",
+   "pt": "Uma zona brilhante da Via Láctea"
+  },
+  "fuzzyStar": {
+   "tr": "Bulanık bir yıldız gibi",
+   "en": "Like a blurred star",
+   "de": "Wie ein verschwommener Stern",
+   "es": "Como una estrella borrosa",
+   "fr": "Comme une étoile floue",
+   "it": "Come una stella sfocata",
+   "pt": "Como uma estrela desfocada"
+  },
+  "roundHaze": {
+   "tr": "Yuvarlak, puslu bir top",
+   "en": "A round, hazy ball",
+   "de": "Eine runde, diesige Kugel",
+   "es": "Una bola redonda y difusa",
+   "fr": "Une boule ronde et diffuse",
+   "it": "Una palla rotonda e sfocata",
+   "pt": "Uma bola redonda e difusa"
+  },
+  "globular": {
+   "tr": "Kenarında yıldızlar seçilir",
+   "en": "Stars show at its edge",
+   "de": "Am Rand sind Sterne zu sehen",
+   "es": "Se ven estrellas en el borde",
+   "fr": "Des étoiles se voient au bord",
+   "it": "Si vedono stelle al bordo",
+   "pt": "Dá para ver estrelas na borda"
+  },
+  "globularGreat": {
+   "tr": "Binlerce yıldızlı bir top",
+   "en": "A ball of thousands of stars",
+   "de": "Eine Kugel aus Tausenden Sternen",
+   "es": "Una bola de miles de estrellas",
+   "fr": "Une boule de milliers d’étoiles",
+   "it": "Una palla di migliaia di stelle",
+   "pt": "Uma bola de milhares de estrelas"
+  },
+  "roundCloud": {
+   "tr": "Soluk, yuvarlak bir bulut",
+   "en": "A faint, round cloud",
+   "de": "Eine schwache, runde Wolke",
+   "es": "Una nube débil y redonda",
+   "fr": "Un nuage pâle et rond",
+   "it": "Una nube debole e rotonda",
+   "pt": "Uma nuvem fraca e redonda"
+  },
+  "smudge": {
+   "tr": "Silik, küçük bir leke",
+   "en": "A small, faint smudge",
+   "de": "Ein kleiner, blasser Fleck",
+   "es": "Una mancha pequeña y tenue",
+   "fr": "Une petite tache pâle",
+   "it": "Una piccola macchia tenue",
+   "pt": "Uma mancha pequena e tênue"
+  },
+  "ovalCloud": {
+   "tr": "Oval, soluk bir bulut",
+   "en": "A faint, oval cloud",
+   "de": "Eine schwache, ovale Wolke",
+   "es": "Una nube débil y ovalada",
+   "fr": "Un nuage pâle et ovale",
+   "it": "Una nube debole e ovale",
+   "pt": "Uma nuvem fraca e oval"
+  },
+  "edgeOn": {
+   "tr": "İnce, uzun bir çizgi",
+   "en": "A long, thin streak",
+   "de": "Ein langer, dünner Strich",
+   "es": "Una línea larga y fina",
+   "fr": "Un long trait fin",
+   "it": "Una linea lunga e sottile",
+   "pt": "Um traço longo e fino"
+  },
+  "twoCores": {
+   "tr": "Yan yana iki soluk göbek",
+   "en": "Two faint cores side by side",
+   "de": "Zwei schwache Kerne nebeneinander",
+   "es": "Dos núcleos débiles juntos",
+   "fr": "Deux noyaux pâles côte à côte",
+   "it": "Due nuclei deboli affiancati",
+   "pt": "Dois núcleos fracos lado a lado"
+  },
+  "andromedaEye": {
+   "tr": "Uzun, silik bir leke",
+   "en": "A long, faint smudge",
+   "de": "Ein länglicher, blasser Fleck",
+   "es": "Una mancha alargada y tenue",
+   "fr": "Une tache allongée et pâle",
+   "it": "Una macchia allungata e tenue",
+   "pt": "Uma mancha alongada e tênue"
+  },
+  "andromedaBinoculars": {
+   "tr": "Parlak göbekli, uzun bir bulut",
+   "en": "A long cloud with a bright core",
+   "de": "Eine lange Wolke mit hellem Kern",
+   "es": "Una nube larga de núcleo brillante",
+   "fr": "Un long nuage au noyau brillant",
+   "it": "Una lunga nube dal nucleo luminoso",
+   "pt": "Uma nuvem longa de núcleo brilhante"
+  },
+  "andromedaTelescope": {
+   "tr": "Parlak göbeği ve soluk diski",
+   "en": "Its bright core and faint disc",
+   "de": "Heller Kern und schwache Scheibe",
+   "es": "Su núcleo brillante y su disco débil",
+   "fr": "Son noyau brillant et son disque pâle",
+   "it": "Il nucleo luminoso e il disco debole",
+   "pt": "O núcleo brilhante e o disco fraco"
+  },
+  "magellanic": {
+   "tr": "Samanyolu’ndan kopmuş bir parça gibi",
+   "en": "Like a piece of the Milky Way",
+   "de": "Wie ein Stück der Milchstraße",
+   "es": "Como un trozo de la Vía Láctea",
+   "fr": "Comme un morceau de Voie lactée",
+   "it": "Come un pezzo di Via Lattea",
+   "pt": "Como um pedaço da Via Láctea"
+  },
+  "haze": {
+   "tr": "Soluk bir pus",
+   "en": "A faint haze",
+   "de": "Ein schwacher Dunst",
+   "es": "Una bruma tenue",
+   "fr": "Une brume pâle",
+   "it": "Una foschia tenue",
+   "pt": "Uma névoa tênue"
+  },
+  "greyCloud": {
+   "tr": "Grimsi, dağınık bir bulut",
+   "en": "A greyish, ragged cloud",
+   "de": "Eine gräuliche, zerzauste Wolke",
+   "es": "Una nube grisácea e irregular",
+   "fr": "Un nuage grisâtre et irrégulier",
+   "it": "Una nube grigiastra e irregolare",
+   "pt": "Uma nuvem acinzentada e irregular"
+  },
+  "orion": {
+   "tr": "Kanat gibi açılan bir bulut",
+   "en": "A cloud that opens like wings",
+   "de": "Eine Wolke wie offene Flügel",
+   "es": "Una nube que se abre como alas",
+   "fr": "Un nuage ouvert comme des ailes",
+   "it": "Una nube aperta come ali",
+   "pt": "Uma nuvem aberta como asas"
+  },
+  "hard": {
+   "tr": "Çok soluk, seçmesi zor",
+   "en": "Very faint, hard to make out",
+   "de": "Sehr schwach, kaum zu erkennen",
+   "es": "Muy débil, difícil de distinguir",
+   "fr": "Très pâle, difficile à distinguer",
+   "it": "Debolissima, difficile da distinguere",
+   "pt": "Muito fraca, difícil de distinguir"
+  },
+  "likeStar": {
+   "tr": "Yıldız gibi bir nokta",
+   "en": "A point, like a star",
+   "de": "Ein Punkt wie ein Stern",
+   "es": "Un punto, como una estrella",
+   "fr": "Un point, comme une étoile",
+   "it": "Un punto, come una stella",
+   "pt": "Um ponto, como uma estrela"
+  },
+  "smallCloud": {
+   "tr": "Küçük, yuvarlak bir bulut",
+   "en": "A small, round cloud",
+   "de": "Eine kleine, runde Wolke",
+   "es": "Una nube pequeña y redonda",
+   "fr": "Un petit nuage rond",
+   "it": "Una piccola nube rotonda",
+   "pt": "Uma pequena nuvem redonda"
+  },
+  "smokeRing": {
+   "tr": "Küçük bir duman halkası",
+   "en": "A small smoke ring",
+   "de": "Ein kleiner Rauchring",
+   "es": "Un pequeño anillo de humo",
+   "fr": "Un petit rond de fumée",
+   "it": "Un piccolo anello di fumo",
+   "pt": "Um pequeno anel de fumaça"
+  },
+  "hourglass": {
+   "tr": "Kum saatine benzer bir bulut",
+   "en": "A cloud like an hourglass",
+   "de": "Eine Wolke wie eine Sanduhr",
+   "es": "Una nube como un reloj de arena",
+   "fr": "Un nuage en forme de sablier",
+   "it": "Una nube a forma di clessidra",
+   "pt": "Uma nuvem em forma de ampulheta"
+  },
+  "sunEye": {
+   "tr": "Yalnızca tutulma gözlüğüyle bak",
+   "en": "Only with eclipse glasses",
+   "de": "Nur mit Sonnenfinsternisbrille",
+   "es": "Solo con gafas de eclipse",
+   "fr": "Seulement avec des lunettes d’éclipse",
+   "it": "Solo con occhiali da eclissi",
+   "pt": "Só com óculos de eclipse"
+  },
+  "sunFilter": {
+   "tr": "Güneş filtresi yoksa asla bakma",
+   "en": "Never without a solar filter",
+   "de": "Nie ohne Sonnenfilter",
+   "es": "Nunca sin filtro solar",
+   "fr": "Jamais sans filtre solaire",
+   "it": "Mai senza filtro solare",
+   "pt": "Nunca sem filtro solar"
+  },
+  "moonEye": {
+   "tr": "Koyu lekeleriyle birlikte",
+   "en": "With its dark patches",
+   "de": "Mit seinen dunklen Flecken",
+   "es": "Con sus manchas oscuras",
+   "fr": "Avec ses taches sombres",
+   "it": "Con le sue macchie scure",
+   "pt": "Com suas manchas escuras"
+  },
+  "moonBinoculars": {
+   "tr": "Büyük kraterler seçilir",
+   "en": "Large craters show",
+   "de": "Große Krater sind zu sehen",
+   "es": "Se ven los cráteres grandes",
+   "fr": "Les grands cratères se voient",
+   "it": "Si vedono i grandi crateri",
+   "pt": "Dá para ver as grandes crateras"
+  },
+  "moonTelescope": {
+   "tr": "Kraterler ve dağlar",
+   "en": "Craters and mountains",
+   "de": "Krater und Berge",
+   "es": "Cráteres y montañas",
+   "fr": "Des cratères et des montagnes",
+   "it": "Crateri e montagne",
+   "pt": "Crateras e montanhas"
+  },
+  "mercuryEye": {
+   "tr": "Ufka yakın bir nokta",
+   "en": "A point near the horizon",
+   "de": "Ein Punkt nahe am Horizont",
+   "es": "Un punto cerca del horizonte",
+   "fr": "Un point près de l’horizon",
+   "it": "Un punto vicino all’orizzonte",
+   "pt": "Um ponto perto do horizonte"
+  },
+  "brightPoint": {
+   "tr": "Parlak bir nokta",
+   "en": "A bright point",
+   "de": "Ein heller Punkt",
+   "es": "Un punto brillante",
+   "fr": "Un point brillant",
+   "it": "Un punto luminoso",
+   "pt": "Um ponto brilhante"
+  },
+  "phases": {
+   "tr": "Ay gibi evreleri",
+   "en": "Phases like the Moon’s",
+   "de": "Phasen wie beim Mond",
+   "es": "Fases como las de la Luna",
+   "fr": "Des phases comme la Lune",
+   "it": "Fasi come quelle della Luna",
+   "pt": "Fases como as da Lua"
+  },
+  "veryBright": {
+   "tr": "Çok parlak bir nokta",
+   "en": "A very bright point",
+   "de": "Ein sehr heller Punkt",
+   "es": "Un punto muy brillante",
+   "fr": "Un point très brillant",
+   "it": "Un punto molto luminoso",
+   "pt": "Um ponto muito brilhante"
+  },
+  "venusBinoculars": {
+   "tr": "İnceldiğinde küçük bir hilal",
+   "en": "A tiny crescent when it is thin",
+   "de": "Zeitweise eine winzige Sichel",
+   "es": "A veces, un pequeño creciente",
+   "fr": "Parfois un minuscule croissant",
+   "it": "A volte una piccola falce",
+   "pt": "Por vezes, um pequeno crescente"
+  },
+  "marsEye": {
+   "tr": "Turuncu bir nokta",
+   "en": "An orange point",
+   "de": "Ein orangefarbener Punkt",
+   "es": "Un punto anaranjado",
+   "fr": "Un point orangé",
+   "it": "Un punto arancione",
+   "pt": "Um ponto alaranjado"
+  },
+  "marsTelescope": {
+   "tr": "Küçük, turuncu bir disk",
+   "en": "A small, orange disc",
+   "de": "Eine kleine, orange Scheibe",
+   "es": "Un pequeño disco anaranjado",
+   "fr": "Un petit disque orangé",
+   "it": "Un piccolo disco arancione",
+   "pt": "Um pequeno disco alaranjado"
+  },
+  "jupiterBinoculars": {
+   "tr": "Yanında dört uydusu",
+   "en": "With four moons beside it",
+   "de": "Daneben vier Monde",
+   "es": "Con cuatro lunas al lado",
+   "fr": "Avec quatre lunes à côté",
+   "it": "Con quattro lune accanto",
+   "pt": "Com quatro luas ao lado"
+  },
+  "jupiterTelescope": {
+   "tr": "Bulut kuşakları ve uyduları",
+   "en": "Its cloud belts and moons",
+   "de": "Wolkenbänder und Monde",
+   "es": "Sus bandas de nubes y sus lunas",
+   "fr": "Ses bandes nuageuses et ses lunes",
+   "it": "Le fasce di nubi e le lune",
+   "pt": "As faixas de nuvens e as luas"
+  },
+  "saturnBinoculars": {
+   "tr": "Küçük bir oval",
+   "en": "A small oval",
+   "de": "Ein kleines Oval",
+   "es": "Un pequeño óvalo",
+   "fr": "Un petit ovale",
+   "it": "Un piccolo ovale",
+   "pt": "Um pequeno oval"
+  },
+  "saturnTelescope": {
+   "tr": "Halkasıyla birlikte",
+   "en": "With its rings",
+   "de": "Mit seinen Ringen",
+   "es": "Con sus anillos",
+   "fr": "Avec ses anneaux",
+   "it": "Con i suoi anelli",
+   "pt": "Com seus anéis"
+  },
+  "uranusEye": {
+   "tr": "Çok karanlıkta sönük bir nokta",
+   "en": "A dim point under a very dark sky",
+   "de": "Nur im Dunkeln ein matter Punkt",
+   "es": "Un punto tenue con mucha oscuridad",
+   "fr": "Un point pâle par ciel très noir",
+   "it": "Un punto fioco con cielo molto buio",
+   "pt": "Um ponto tênue em céu muito escuro"
+  },
+  "blueDisc": {
+   "tr": "Küçük, mavimsi bir disk",
+   "en": "A small, bluish disc",
+   "de": "Eine kleine, bläuliche Scheibe",
+   "es": "Un pequeño disco azulado",
+   "fr": "Un petit disque bleuté",
+   "it": "Un piccolo disco azzurrino",
+   "pt": "Um pequeno disco azulado"
+  },
+  "issEye": {
+   "tr": "Kayan parlak bir nokta",
+   "en": "A bright point gliding by",
+   "de": "Ein heller, ziehender Punkt",
+   "es": "Un punto brillante que se desliza",
+   "fr": "Un point brillant qui glisse",
+   "it": "Un punto luminoso che scivola",
+   "pt": "Um ponto brilhante que desliza"
+  },
+  "issTelescope": {
+   "tr": "Şekli seçilir, takibi zor",
+   "en": "Its shape, but hard to follow",
+   "de": "Seine Form, aber schwer zu verfolgen",
+   "es": "Su forma, pero difícil de seguir",
+   "fr": "Sa forme, mais difficile à suivre",
+   "it": "La sua forma, ma difficile da seguire",
+   "pt": "A sua forma, mas difícil de seguir"
+  }
+ },
+ "objects": {
+  "iss": [
+   "issEye",
+   "issEye",
+   "issTelescope"
+  ],
+  "body-sun": [
+   "sunEye",
+   "sunFilter",
+   "sunFilter"
+  ],
+  "body-moon": [
+   "moonEye",
+   "moonBinoculars",
+   "moonTelescope"
+  ],
+  "body-mercury": [
+   "mercuryEye",
+   "brightPoint",
+   "phases"
+  ],
+  "body-venus": [
+   "veryBright",
+   "venusBinoculars",
+   "phases"
+  ],
+  "body-mars": [
+   "marsEye",
+   "marsEye",
+   "marsTelescope"
+  ],
+  "body-jupiter": [
+   "veryBright",
+   "jupiterBinoculars",
+   "jupiterTelescope"
+  ],
+  "body-saturn": [
+   "brightPoint",
+   "saturnBinoculars",
+   "saturnTelescope"
+  ],
+  "body-uranus": [
+   "uranusEye",
+   "likeStar",
+   "blueDisc"
+  ],
+  "body-neptune": [
+   null,
+   "likeStar",
+   "blueDisc"
+  ],
+  "hyg-70": [
+   "mizarEye",
+   "twoStars",
+   "twoStars"
+  ],
+  "hyg-186": [
+   "starBright",
+   "starPoint",
+   "albireo"
+  ],
+  "deep-m45": [
+   "pleiades",
+   "clusterMany",
+   "clusterPart"
+  ],
+  "deep-m42": [
+   "fuzzyStar",
+   "greyCloud",
+   "orion"
+  ],
+  "deep-m31": [
+   "andromedaEye",
+   "andromedaBinoculars",
+   "andromedaTelescope"
+  ],
+  "deep-m44": [
+   "clusterHaze",
+   "clusterMany",
+   "clusterPart"
+  ],
+  "deep-m13": [
+   "fuzzyStar",
+   "roundHaze",
+   "globularGreat"
+  ],
+  "deep-ngc0869": [
+   "clusterHaze",
+   "doubleCluster",
+   "clusterMany"
+  ],
+  "deep-m8": [
+   "haze",
+   "greyCloud",
+   "greyCloud"
+  ],
+  "deep-m22": [
+   "fuzzyStar",
+   "roundHaze",
+   "globularGreat"
+  ],
+  "deep-ngc5139": [
+   "fuzzyStar",
+   "roundHaze",
+   "globularGreat"
+  ],
+  "deep-ngc0104": [
+   "fuzzyStar",
+   "roundHaze",
+   "globularGreat"
+  ],
+  "deep-ngc3372": [
+   "haze",
+   "greyCloud",
+   "greyCloud"
+  ],
+  "deep-ngc0292": [
+   "magellanic",
+   "haze",
+   "clusterSome"
+  ],
+  "deep-ngc2070": [
+   "fuzzyStar",
+   "greyCloud",
+   "greyCloud"
+  ],
+  "deep-m24": [
+   "starCloud",
+   "clusterMany",
+   "clusterMany"
+  ],
+  "deep-m5": [
+   "fuzzyStar",
+   "roundHaze",
+   "globularGreat"
+  ],
+  "deep-ngc6397": [
+   "fuzzyStar",
+   "roundHaze",
+   "globularGreat"
+  ],
+  "deep-ngc0884": [
+   "clusterHaze",
+   "doubleCluster",
+   "clusterMany"
+  ],
+  "deep-m27": [
+   null,
+   "smudge",
+   "hourglass"
+  ],
+  "deep-m17": [
+   null,
+   "haze",
+   "greyCloud"
+  ],
+  "deep-m51": [
+   null,
+   "smudge",
+   "twoCores"
+  ],
+  "deep-m82": [
+   null,
+   "smudge",
+   "edgeOn"
+  ],
+  "deep-m16": [
+   null,
+   "haze",
+   "greyCloud"
+  ],
+  "deep-m20": [
+   null,
+   "haze",
+   "greyCloud"
+  ],
+  "deep-m57": [
+   null,
+   null,
+   "smokeRing"
+  ],
+  "deep-m104": [
+   null,
+   null,
+   "edgeOn"
+  ],
+  "deep-m1": [
+   null,
+   null,
+   "ovalCloud"
+  ],
+  "deep-m108": [
+   null,
+   null,
+   "edgeOn"
+  ],
+  "deep-m78": [
+   null,
+   null,
+   "haze"
+  ],
+  "deep-ngc5866": [
+   null,
+   null,
+   "edgeOn"
+  ],
+  "deep-m43": [
+   null,
+   null,
+   "smallCloud"
+  ],
+  "deep-m33": [
+   null,
+   "haze",
+   "hard"
+  ],
+  "deep-m101": [
+   null,
+   "hard",
+   "hard"
+  ],
+  "deep-m74": [
+   null,
+   null,
+   "hard"
+  ],
+  "deep-ngc7000": [
+   null,
+   "haze",
+   "hard"
+  ],
+  "deep-ngc6992": [
+   null,
+   "hard",
+   "haze"
+  ],
+  "deep-ngc6995": [
+   null,
+   "hard",
+   "haze"
+  ],
+  "deep-ngc6960": [
+   null,
+   "hard",
+   "haze"
+  ],
+  "deep-ngc7293": [
+   null,
+   "smudge",
+   "hard"
+  ]
+ }
+}

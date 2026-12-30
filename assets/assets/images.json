@@ -685,10 +685,10 @@
       "file": "images/m63.jpg",
       "label": "M63",
       "kind": "messier",
-      "credit": "NASA/ESA - The Hubble Legacy Archive (HLA): Space Telescope Science Institute (STScI), the Space Telescope European Coordinating Facility (ST-ECF), and the Canadian Astronomy Data Centre (CADC) - zoranknez (Aladin software)",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M63_(NGC_5055).jpg",
+      "credit": "KPNO/NOIRLab/NSF/AURA/Bruce Hugo and Leslie Gaul/Adam Block",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://noirlab.edu/public/images/noao-m63hugo/",
       "modified": true
     },
     "deep-m64": {
